@@ -1,0 +1,5 @@
+rule,division,product,level,origin_week,lead_time,protected_week_demand,safety_stock_working,demand_lr,ss,rop,module_rop
+forecast_range,Dhaka,saline,base,2026-05-31,2,382 + 438 + 645,"z 1.65 x root sum of squares of P90 minus P50 over 1.28: 244.4, 394.7, 499.4",1465.2,1125.0,2590.2,2590.2
+forecast_rmse,Dhaka,saline,base,2026-05-31,2,382 + 438 + 645,"z 1.65 x RMSE of 52 past errors: 2,849.9",1465.2,4702.4,6167.6,6167.6
+repeat_last_week,Dhaka,saline,base,2026-05-31,2,344 + 344 + 344,"z 1.65 x RMSE of 52 past errors: 5,234.1",1032.0,8636.2,9668.2,9668.2
+same_week_last_year,Dhaka,saline,base,2026-05-31,2,"540 + 1,828 + 2,584","z 1.65 x RMSE of 52 past errors: 7,050.4",4952.0,11633.2,16585.2,16585.2

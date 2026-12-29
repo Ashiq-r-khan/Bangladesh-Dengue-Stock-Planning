@@ -1,0 +1,577 @@
+rule,lead_time,division,product,level,order_week,on_hand,on_order,position,demand_lr,ss,rop,order_now,order_qty,used_filled_forecast,unit,basis
+forecast_range,1,Barishal,ors,base,2026-09-27,172554.0,0.0,172554.0,153909.0,135561.0,289470.0,1,116916.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,1,Barishal,ors,high,2026-09-27,500396.0,0.0,500396.0,425668.0,389005.0,814673.0,1,314277.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,1,Barishal,ors,low,2026-09-27,43254.0,0.0,43254.0,40784.0,34454.0,75238.0,1,31984.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,1,Barishal,repellent,base,2026-09-27,617107.0,0.0,617107.0,578827.0,338371.0,917197.0,1,300090.0,1,coil packets,simulated stock and demand
+forecast_range,1,Barishal,repellent,high,2026-09-27,1509059.0,0.0,1509059.0,1033579.0,1024599.0,2058178.0,1,549119.0,1,coil packets,simulated stock and demand
+forecast_range,1,Barishal,repellent,low,2026-09-27,244040.0,0.0,244040.0,334855.0,80014.0,414869.0,1,170829.0,1,coil packets,simulated stock and demand
+forecast_range,1,Barishal,saline,base,2026-09-27,12883.0,0.0,12883.0,10390.0,9910.0,20300.0,1,7417.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,1,Barishal,saline,high,2026-09-27,19325.0,0.0,19325.0,15584.0,14866.0,30450.0,1,11125.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,1,Barishal,saline,low,2026-09-27,9663.0,0.0,9663.0,7792.0,7433.0,15225.0,1,5562.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,1,Chattogram,ors,base,2026-09-27,158464.0,0.0,158464.0,223070.0,157570.0,380640.0,1,222176.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,1,Chattogram,ors,high,2026-09-27,456192.0,0.0,456192.0,614565.0,450923.0,1065488.0,1,609296.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,1,Chattogram,ors,low,2026-09-27,40079.0,0.0,40079.0,59366.0,40200.0,99566.0,1,59486.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,1,Chattogram,repellent,base,2026-09-27,1725869.0,0.0,1725869.0,2116871.0,1018629.0,3135500.0,1,1409631.0,1,coil packets,simulated stock and demand
+forecast_range,1,Chattogram,repellent,high,2026-09-27,4003547.0,0.0,4003547.0,3965065.0,3084447.0,7049512.0,1,3045966.0,1,coil packets,simulated stock and demand
+forecast_range,1,Chattogram,repellent,low,2026-09-27,711427.0,0.0,711427.0,1185777.0,230687.0,1416465.0,1,705038.0,1,coil packets,simulated stock and demand
+forecast_range,1,Chattogram,saline,base,2026-09-27,11653.0,0.0,11653.0,14931.0,11458.0,26390.0,1,14737.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,1,Chattogram,saline,high,2026-09-27,17480.0,0.0,17480.0,22397.0,17188.0,39584.0,1,22105.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,1,Chattogram,saline,low,2026-09-27,8740.0,0.0,8740.0,11198.0,8594.0,19792.0,1,11052.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,1,Dhaka,ors,base,2026-09-27,507522.0,0.0,507522.0,590329.0,381928.0,972257.0,1,464734.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,1,Dhaka,ors,high,2026-09-27,1460887.0,0.0,1460887.0,1632328.0,1097209.0,2729538.0,1,1268651.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,1,Dhaka,ors,low,2026-09-27,128385.0,0.0,128385.0,156469.0,96925.0,253394.0,1,125009.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,1,Dhaka,repellent,base,2026-09-27,3131551.0,0.0,3131551.0,3024728.0,1737286.0,4762014.0,1,1630463.0,1,coil packets,simulated stock and demand
+forecast_range,1,Dhaka,repellent,high,2026-09-27,7597495.0,0.0,7597495.0,5389070.0,5260568.0,10649638.0,1,3052143.0,1,coil packets,simulated stock and demand
+forecast_range,1,Dhaka,repellent,low,2026-09-27,1246442.0,0.0,1246442.0,1752346.0,422085.0,2174431.0,1,927989.0,1,coil packets,simulated stock and demand
+forecast_range,1,Dhaka,saline,base,2026-09-27,37312.0,0.0,37312.0,39831.0,27984.0,67815.0,1,30503.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,1,Dhaka,saline,high,2026-09-27,55968.0,0.0,55968.0,59747.0,41975.0,101722.0,1,45754.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,1,Dhaka,saline,low,2026-09-27,27984.0,0.0,27984.0,29873.0,20988.0,50861.0,1,22877.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,1,Khulna,ors,base,2026-09-27,259574.0,0.0,259574.0,232935.0,162708.0,395643.0,1,136068.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,1,Khulna,ors,high,2026-09-27,751617.0,0.0,751617.0,643590.0,464842.0,1108432.0,1,356815.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,1,Khulna,ors,low,2026-09-27,65189.0,0.0,65189.0,61794.0,41618.0,103412.0,1,38223.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,1,Khulna,repellent,base,2026-09-27,1266823.0,0.0,1266823.0,1088277.0,750446.0,1838724.0,1,571900.0,1,coil packets,simulated stock and demand
+forecast_range,1,Khulna,repellent,high,2026-09-27,3112528.0,0.0,3112528.0,1848423.0,2272380.0,4120802.0,1,1008274.0,1,coil packets,simulated stock and demand
+forecast_range,1,Khulna,repellent,low,2026-09-27,499019.0,0.0,499019.0,649483.0,183118.0,832601.0,1,333582.0,1,coil packets,simulated stock and demand
+forecast_range,1,Khulna,saline,base,2026-09-27,19320.0,0.0,19320.0,15690.0,11796.0,27486.0,1,8166.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,1,Khulna,saline,high,2026-09-27,28980.0,0.0,28980.0,23535.0,17694.0,41229.0,1,12249.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,1,Khulna,saline,low,2026-09-27,14490.0,0.0,14490.0,11768.0,8847.0,20615.0,1,6124.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,1,Mymensingh,ors,base,2026-09-27,82714.0,0.0,82714.0,76062.0,54272.0,130334.0,1,47620.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,1,Mymensingh,ors,high,2026-09-27,239473.0,0.0,239473.0,209890.0,155126.0,365017.0,1,125543.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,1,Mymensingh,ors,low,2026-09-27,20776.0,0.0,20776.0,20206.0,13871.0,34078.0,1,13301.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,1,Mymensingh,repellent,base,2026-09-27,866200.0,0.0,866200.0,737042.0,520551.0,1257592.0,1,391392.0,1,coil packets,simulated stock and demand
+forecast_range,1,Mymensingh,repellent,high,2026-09-27,2127753.0,0.0,2127753.0,1241525.0,1576246.0,2817771.0,1,690018.0,1,coil packets,simulated stock and demand
+forecast_range,1,Mymensingh,repellent,low,2026-09-27,341270.0,0.0,341270.0,442034.0,127521.0,569554.0,1,228285.0,1,coil packets,simulated stock and demand
+forecast_range,1,Mymensingh,saline,base,2026-09-27,6155.0,0.0,6155.0,5109.0,3938.0,9047.0,1,2892.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,1,Mymensingh,saline,high,2026-09-27,9232.0,0.0,9232.0,7664.0,5907.0,13571.0,1,4339.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,1,Mymensingh,saline,low,2026-09-27,4616.0,0.0,4616.0,3832.0,2954.0,6785.0,1,2169.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,1,Rajshahi,ors,base,2026-09-27,123364.0,0.0,123364.0,107672.0,91685.0,199357.0,1,75993.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,1,Rajshahi,ors,high,2026-09-27,359248.0,0.0,359248.0,298286.0,262338.0,560623.0,1,201375.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,1,Rajshahi,ors,low,2026-09-27,30764.0,0.0,30764.0,28479.0,23396.0,51876.0,1,21111.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,1,Rajshahi,repellent,base,2026-09-27,1431736.0,0.0,1431736.0,1447073.0,770527.0,2217600.0,1,785864.0,1,coil packets,simulated stock and demand
+forecast_range,1,Rajshahi,repellent,high,2026-09-27,3467666.0,0.0,3467666.0,2646420.0,2333185.0,4979605.0,1,1511939.0,1,coil packets,simulated stock and demand
+forecast_range,1,Rajshahi,repellent,low,2026-09-27,570655.0,0.0,570655.0,824031.0,178444.0,1002476.0,1,431821.0,1,coil packets,simulated stock and demand
+forecast_range,1,Rajshahi,saline,base,2026-09-27,9291.0,0.0,9291.0,7295.0,6665.0,13960.0,1,4669.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,1,Rajshahi,saline,high,2026-09-27,13936.0,0.0,13936.0,10942.0,9998.0,20940.0,1,7004.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,1,Rajshahi,saline,low,2026-09-27,6968.0,0.0,6968.0,5471.0,4999.0,10470.0,1,3502.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,1,Rangpur,ors,base,2026-09-27,67115.0,0.0,67115.0,51354.0,59588.0,110942.0,1,43827.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,1,Rangpur,ors,high,2026-09-27,195179.0,0.0,195179.0,141741.0,171160.0,312901.0,1,117721.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,1,Rangpur,ors,low,2026-09-27,16765.0,0.0,16765.0,13639.0,15125.0,28764.0,1,11999.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,1,Rangpur,repellent,base,2026-09-27,1135427.0,0.0,1135427.0,1174211.0,696032.0,1870243.0,1,734817.0,1,coil packets,simulated stock and demand
+forecast_range,1,Rangpur,repellent,high,2026-09-27,2706582.0,0.0,2706582.0,2092491.0,2107611.0,4200103.0,1,1493520.0,1,coil packets,simulated stock and demand
+forecast_range,1,Rangpur,repellent,low,2026-09-27,458343.0,0.0,458343.0,680177.0,165694.0,845871.0,1,387527.0,1,coil packets,simulated stock and demand
+forecast_range,1,Rangpur,saline,base,2026-09-27,5040.0,0.0,5040.0,3451.0,4365.0,7816.0,1,2776.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,1,Rangpur,saline,high,2026-09-27,7561.0,0.0,7561.0,5177.0,6547.0,11724.0,1,4163.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,1,Rangpur,saline,low,2026-09-27,3780.0,0.0,3780.0,2588.0,3274.0,5862.0,1,2082.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,1,Sylhet,ors,base,2026-09-27,6811.0,0.0,6811.0,6569.0,6517.0,13086.0,1,6276.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,1,Sylhet,ors,high,2026-09-27,19477.0,0.0,19477.0,18104.0,18693.0,36796.0,1,17319.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,1,Sylhet,ors,low,2026-09-27,1738.0,0.0,1738.0,1748.0,1658.0,3405.0,1,1667.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,1,Sylhet,repellent,base,2026-09-27,527340.0,0.0,527340.0,568143.0,344869.0,913012.0,1,385672.0,1,coil packets,simulated stock and demand
+forecast_range,1,Sylhet,repellent,high,2026-09-27,1239274.0,0.0,1239274.0,1005298.0,1044277.0,2049574.0,1,810300.0,1,coil packets,simulated stock and demand
+forecast_range,1,Sylhet,repellent,low,2026-09-27,215244.0,0.0,215244.0,330605.0,82410.0,413015.0,1,197771.0,1,coil packets,simulated stock and demand
+forecast_range,1,Sylhet,saline,base,2026-09-27,494.0,0.0,494.0,440.0,476.0,916.0,1,422.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,1,Sylhet,saline,high,2026-09-27,742.0,0.0,742.0,660.0,714.0,1374.0,1,632.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,1,Sylhet,saline,low,2026-09-27,371.0,0.0,371.0,330.0,357.0,687.0,1,316.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,2,Barishal,ors,base,2026-09-27,206714.0,59934.0,266647.0,235449.0,193874.0,429323.0,1,162676.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,2,Barishal,ors,high,2026-09-27,584236.0,181175.0,765411.0,650046.0,547271.0,1197317.0,1,431905.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,2,Barishal,ors,low,2026-09-27,53463.0,14216.0,67679.0,62513.0,50234.0,112747.0,1,45068.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,2,Barishal,repellent,base,2026-09-27,626768.0,374265.0,1001033.0,842427.0,434444.0,1276871.0,1,275839.0,1,coil packets,simulated stock and demand
+forecast_range,2,Barishal,repellent,high,2026-09-27,1538311.0,773723.0,2312034.0,1472207.0,1315512.0,2787719.0,1,475684.0,1,coil packets,simulated stock and demand
+forecast_range,2,Barishal,repellent,low,2026-09-27,241031.0,194284.0,435316.0,494080.0,104443.0,598523.0,1,163207.0,1,coil packets,simulated stock and demand
+forecast_range,2,Barishal,saline,base,2026-09-27,14628.0,4862.0,19490.0,15833.0,13688.0,29522.0,1,10031.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,2,Barishal,saline,high,2026-09-27,21942.0,7294.0,29235.0,23750.0,20532.0,44282.0,1,15047.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,2,Barishal,saline,low,2026-09-27,10971.0,3647.0,14618.0,11875.0,10266.0,22141.0,1,7524.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,2,Chattogram,ors,base,2026-09-27,219013.0,43817.0,262830.0,346353.0,212630.0,558983.0,1,296153.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,2,Chattogram,ors,high,2026-09-27,613226.0,136864.0,750090.0,955707.0,599236.0,1554943.0,1,804853.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,2,Chattogram,ors,low,2026-09-27,57269.0,9906.0,67175.0,92016.0,55218.0,147233.0,1,80058.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,2,Chattogram,repellent,base,2026-09-27,1886372.0,1135807.0,3022179.0,3100826.0,1303450.0,4404276.0,1,1382097.0,1,coil packets,simulated stock and demand
+forecast_range,2,Chattogram,repellent,high,2026-09-27,4489556.0,2216817.0,6706373.0,5722068.0,3946896.0,9668964.0,1,2962591.0,1,coil packets,simulated stock and demand
+forecast_range,2,Chattogram,repellent,low,2026-09-27,741767.0,617111.0,1358879.0,1754999.0,300308.0,2055307.0,1,696429.0,1,coil packets,simulated stock and demand
+forecast_range,2,Chattogram,saline,base,2026-09-27,15193.0,3786.0,18978.0,23263.0,14966.0,38228.0,1,19250.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,2,Chattogram,saline,high,2026-09-27,22789.0,5679.0,28468.0,34894.0,22448.0,57343.0,1,28875.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,2,Chattogram,saline,low,2026-09-27,11394.0,2839.0,14234.0,17447.0,11224.0,28671.0,1,14438.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,2,Dhaka,ors,base,2026-09-27,710350.0,117165.0,827515.0,911028.0,564576.0,1475604.0,1,648089.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,2,Dhaka,ors,high,2026-09-27,2007227.0,351959.0,2359186.0,2515917.0,1595743.0,4111660.0,1,1752474.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,2,Dhaka,ors,low,2026-09-27,183735.0,28027.0,211762.0,241811.0,146046.0,387858.0,1,176095.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,2,Dhaka,repellent,base,2026-09-27,3364856.0,1785193.0,5150049.0,4462546.0,2204046.0,6666593.0,1,1516544.0,1,coil packets,simulated stock and demand
+forecast_range,2,Dhaka,repellent,high,2026-09-27,8303949.0,3520672.0,11824621.0,7857877.0,6673935.0,14531812.0,1,2707191.0,1,coil packets,simulated stock and demand
+forecast_range,2,Dhaka,repellent,low,2026-09-27,1290262.0,960763.0,2251025.0,2604832.0,535156.0,3139988.0,1,888963.0,1,coil packets,simulated stock and demand
+forecast_range,2,Dhaka,saline,base,2026-09-27,50235.0,9387.0,59622.0,61300.0,39965.0,101265.0,1,41643.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,2,Dhaka,saline,high,2026-09-27,75352.0,14081.0,89433.0,91950.0,59948.0,151898.0,1,62465.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,2,Dhaka,saline,low,2026-09-27,37676.0,7040.0,44717.0,45975.0,29974.0,75949.0,1,31232.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,2,Khulna,ors,base,2026-09-27,335155.0,69421.0,404576.0,358360.0,217204.0,575564.0,1,170987.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,2,Khulna,ors,high,2026-09-27,943927.0,215591.0,1159519.0,989032.0,612658.0,1601690.0,1,442171.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,2,Khulna,ors,low,2026-09-27,87055.0,15826.0,102881.0,95185.0,56362.0,151546.0,1,48666.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,2,Khulna,repellent,base,2026-09-27,1327278.0,691679.0,2018957.0,1619715.0,928572.0,2548287.0,1,529330.0,1,coil packets,simulated stock and demand
+forecast_range,2,Khulna,repellent,high,2026-09-27,3295586.0,1370969.0,4666555.0,2734174.0,2811751.0,5545925.0,1,879370.0,1,coil packets,simulated stock and demand
+forecast_range,2,Khulna,repellent,low,2026-09-27,506154.0,371256.0,877410.0,970188.0,227282.0,1197470.0,1,320060.0,1,coil packets,simulated stock and demand
+forecast_range,2,Khulna,saline,base,2026-09-27,23544.0,5931.0,29475.0,24080.0,15319.0,39399.0,1,9924.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,2,Khulna,saline,high,2026-09-27,35316.0,8896.0,44212.0,36119.0,22979.0,59098.0,1,14886.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,2,Khulna,saline,low,2026-09-27,17658.0,4448.0,22106.0,18060.0,11489.0,29549.0,1,7443.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,2,Mymensingh,ors,base,2026-09-27,111630.0,17587.0,129216.0,117908.0,70578.0,188486.0,1,59270.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,2,Mymensingh,ors,high,2026-09-27,314209.0,56099.0,370308.0,325564.0,198750.0,524314.0,1,154006.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,2,Mymensingh,ors,low,2026-09-27,29013.0,3848.0,32861.0,31302.0,18351.0,49652.0,1,16791.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,2,Mymensingh,repellent,base,2026-09-27,930720.0,440385.0,1371105.0,1112863.0,632154.0,1745017.0,1,373912.0,1,coil packets,simulated stock and demand
+forecast_range,2,Mymensingh,repellent,high,2026-09-27,2323123.0,838369.0,3161492.0,1884393.0,1914186.0,3798579.0,1,637087.0,1,coil packets,simulated stock and demand
+forecast_range,2,Mymensingh,repellent,low,2026-09-27,353503.0,243605.0,597108.0,665370.0,154473.0,819843.0,1,222735.0,1,coil packets,simulated stock and demand
+forecast_range,2,Mymensingh,saline,base,2026-09-27,7832.0,1581.0,9412.0,7931.0,4961.0,12892.0,1,3479.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,2,Mymensingh,saline,high,2026-09-27,11748.0,2371.0,14119.0,11896.0,7441.0,19337.0,1,5219.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,2,Mymensingh,saline,low,2026-09-27,5874.0,1186.0,7059.0,5948.0,3721.0,9669.0,1,2609.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,2,Rajshahi,ors,base,2026-09-27,175025.0,12086.0,187111.0,166932.0,131535.0,298467.0,1,111356.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,2,Rajshahi,ors,high,2026-09-27,495293.0,44350.0,539642.0,461620.0,371790.0,833411.0,1,293769.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,2,Rajshahi,ors,low,2026-09-27,45203.0,2017.0,47220.0,44242.0,34032.0,78275.0,1,31055.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,2,Rajshahi,repellent,base,2026-09-27,1536533.0,833196.0,2369729.0,2129425.0,975312.0,3104737.0,1,735008.0,1,coil packets,simulated stock and demand
+forecast_range,2,Rajshahi,repellent,high,2026-09-27,3784994.0,1655264.0,5440258.0,3844923.0,2953281.0,6798204.0,1,1357946.0,1,coil packets,simulated stock and demand
+forecast_range,2,Rajshahi,repellent,low,2026-09-27,615694.0,420200.0,1035893.0,1222960.0,228703.0,1451663.0,1,415770.0,1,coil packets,simulated stock and demand
+forecast_range,2,Rajshahi,saline,base,2026-09-27,12419.0,1393.0,13812.0,11265.0,9314.0,20579.0,1,6767.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,2,Rajshahi,saline,high,2026-09-27,18628.0,2090.0,20718.0,16898.0,13971.0,30869.0,1,10151.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,2,Rajshahi,saline,low,2026-09-27,9314.0,1045.0,10359.0,8449.0,6986.0,15434.0,1,5075.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,2,Rangpur,ors,base,2026-09-27,79071.0,24582.0,103653.0,77543.0,85230.0,162773.0,1,59120.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,2,Rangpur,ors,high,2026-09-27,222086.0,74574.0,296660.0,213657.0,240542.0,454199.0,1,157539.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,2,Rangpur,ors,low,2026-09-27,20593.0,5803.0,26396.0,20634.0,22088.0,42722.0,1,16326.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,2,Rangpur,repellent,base,2026-09-27,1117489.0,1015526.0,2133015.0,1676009.0,918182.0,2594191.0,1,461176.0,1,coil packets,simulated stock and demand
+forecast_range,2,Rangpur,repellent,high,2026-09-27,2652267.0,2343518.0,4995786.0,2880422.0,2780289.0,5660711.0,1,664926.0,1,coil packets,simulated stock and demand
+forecast_range,2,Rangpur,repellent,low,2026-09-27,481525.0,441692.0,923217.0,993158.0,223975.0,1217133.0,1,293917.0,1,coil packets,simulated stock and demand
+forecast_range,2,Rangpur,saline,base,2026-09-27,5519.0,2009.0,7528.0,5192.0,6015.0,11207.0,1,3679.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,2,Rangpur,saline,high,2026-09-27,8279.0,3013.0,11292.0,7787.0,9023.0,16810.0,1,5518.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,2,Rangpur,saline,low,2026-09-27,4140.0,1506.0,5646.0,3894.0,4511.0,8405.0,1,2759.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,2,Sylhet,ors,base,2026-09-27,11870.0,0.0,11870.0,9900.0,9461.0,19361.0,1,7491.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,2,Sylhet,ors,high,2026-09-27,33501.0,0.0,33501.0,27255.0,26728.0,53983.0,1,20482.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,2,Sylhet,ors,low,2026-09-27,3075.0,0.0,3075.0,2637.0,2449.0,5086.0,1,2010.0,1,sachets,"simulated stock, assumption based demand"
+forecast_range,2,Sylhet,repellent,base,2026-09-27,596715.0,305665.0,902380.0,824662.0,443056.0,1267718.0,1,365339.0,1,coil packets,simulated stock and demand
+forecast_range,2,Sylhet,repellent,high,2026-09-27,1449346.0,568035.0,2017381.0,1424519.0,1341592.0,2766110.0,1,748729.0,1,coil packets,simulated stock and demand
+forecast_range,2,Sylhet,repellent,low,2026-09-27,233238.0,170066.0,403304.0,487153.0,107506.0,594659.0,1,191355.0,1,coil packets,simulated stock and demand
+forecast_range,2,Sylhet,saline,base,2026-09-27,838.0,0.0,838.0,662.0,669.0,1331.0,1,493.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,2,Sylhet,saline,high,2026-09-27,1256.0,0.0,1256.0,992.0,1004.0,1996.0,1,740.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_range,2,Sylhet,saline,low,2026-09-27,628.0,0.0,628.0,496.0,502.0,998.0,1,370.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,1,Barishal,ors,base,2026-09-27,86709.0,0.0,86709.0,153909.0,11506.0,165415.0,1,78706.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,1,Barishal,ors,high,2026-09-27,241311.0,0.0,241311.0,425668.0,32900.0,458568.0,1,217258.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,1,Barishal,ors,low,2026-09-27,22820.0,0.0,22820.0,40784.0,2936.0,43721.0,1,20901.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,1,Barishal,repellent,base,2026-09-27,539299.0,0.0,539299.0,578827.0,202417.0,781244.0,1,241945.0,1,coil packets,simulated stock and demand
+forecast_rmse,1,Barishal,repellent,high,2026-09-27,1273452.0,0.0,1273452.0,1033579.0,612927.0,1646506.0,1,373054.0,1,coil packets,simulated stock and demand
+forecast_rmse,1,Barishal,repellent,low,2026-09-27,237137.0,0.0,237137.0,334855.0,54571.0,389426.0,1,152288.0,1,coil packets,simulated stock and demand
+forecast_rmse,1,Barishal,saline,base,2026-09-27,5934.0,0.0,5934.0,10390.0,835.0,11224.0,1,5291.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,1,Barishal,saline,high,2026-09-27,8901.0,0.0,8901.0,15584.0,1252.0,16836.0,1,7936.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,1,Barishal,saline,low,2026-09-27,4450.0,0.0,4450.0,7792.0,626.0,8418.0,1,3968.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,1,Chattogram,ors,base,2026-09-27,83521.0,0.0,83521.0,223070.0,13899.0,236969.0,1,153449.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,1,Chattogram,ors,high,2026-09-27,231109.0,0.0,231109.0,614565.0,40285.0,654850.0,1,423741.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,1,Chattogram,ors,low,2026-09-27,22120.0,0.0,22120.0,59366.0,3489.0,62855.0,1,40735.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,1,Chattogram,repellent,base,2026-09-27,1145464.0,0.0,1145464.0,2116871.0,409105.0,2525976.0,1,1380512.0,1,coil packets,simulated stock and demand
+forecast_rmse,1,Chattogram,repellent,high,2026-09-27,2246059.0,0.0,2246059.0,3965065.0,1238786.0,5203851.0,1,2957792.0,1,coil packets,simulated stock and demand
+forecast_rmse,1,Chattogram,repellent,low,2026-09-27,606651.0,0.0,606651.0,1185777.0,116324.0,1302101.0,1,695450.0,1,coil packets,simulated stock and demand
+forecast_rmse,1,Chattogram,saline,base,2026-09-27,5644.0,0.0,5644.0,14931.0,1037.0,15968.0,1,10324.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,1,Chattogram,saline,high,2026-09-27,8466.0,0.0,8466.0,22397.0,1556.0,23952.0,1,15486.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,1,Chattogram,saline,low,2026-09-27,4233.0,0.0,4233.0,11198.0,778.0,11976.0,1,7743.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,1,Dhaka,ors,base,2026-09-27,307842.0,0.0,307842.0,590329.0,44915.0,635244.0,1,327401.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,1,Dhaka,ors,high,2026-09-27,856854.0,0.0,856854.0,1632328.0,129761.0,1762090.0,1,905236.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,1,Dhaka,ors,low,2026-09-27,80998.0,0.0,80998.0,156469.0,11315.0,167784.0,1,86786.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,1,Dhaka,repellent,base,2026-09-27,2462848.0,0.0,2462848.0,3024728.0,787468.0,3812196.0,1,1349348.0,1,coil packets,simulated stock and demand
+forecast_rmse,1,Dhaka,repellent,high,2026-09-27,5572635.0,0.0,5572635.0,5389070.0,2384481.0,7773552.0,1,2200916.0,1,coil packets,simulated stock and demand
+forecast_rmse,1,Dhaka,repellent,low,2026-09-27,1144088.0,0.0,1144088.0,1752346.0,216115.0,1968461.0,1,824373.0,1,coil packets,simulated stock and demand
+forecast_rmse,1,Dhaka,saline,base,2026-09-27,21072.0,0.0,21072.0,39831.0,3328.0,43160.0,1,22087.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,1,Dhaka,saline,high,2026-09-27,31609.0,0.0,31609.0,59747.0,4993.0,64739.0,1,33131.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,1,Dhaka,saline,low,2026-09-27,15804.0,0.0,15804.0,29873.0,2496.0,32370.0,1,16565.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,1,Khulna,ors,base,2026-09-27,134322.0,0.0,134322.0,232935.0,17086.0,250021.0,1,115699.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,1,Khulna,ors,high,2026-09-27,374057.0,0.0,374057.0,643590.0,49440.0,693030.0,1,318973.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,1,Khulna,ors,low,2026-09-27,35322.0,0.0,35322.0,61794.0,4296.0,66090.0,1,30767.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,1,Khulna,repellent,base,2026-09-27,1048008.0,0.0,1048008.0,1088277.0,408525.0,1496802.0,1,448795.0,1,coil packets,simulated stock and demand
+forecast_rmse,1,Khulna,repellent,high,2026-09-27,2449946.0,0.0,2449946.0,1848423.0,1237029.0,3085452.0,1,635506.0,1,coil packets,simulated stock and demand
+forecast_rmse,1,Khulna,repellent,low,2026-09-27,470113.0,0.0,470113.0,649483.0,115023.0,764506.0,1,294393.0,1,coil packets,simulated stock and demand
+forecast_rmse,1,Khulna,saline,base,2026-09-27,9204.0,0.0,9204.0,15690.0,1270.0,16960.0,1,7756.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,1,Khulna,saline,high,2026-09-27,13806.0,0.0,13806.0,23535.0,1905.0,25440.0,1,11634.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,1,Khulna,saline,low,2026-09-27,6903.0,0.0,6903.0,11768.0,953.0,12720.0,1,5817.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,1,Mymensingh,ors,base,2026-09-27,43596.0,0.0,43596.0,76062.0,7175.0,83237.0,1,39641.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,1,Mymensingh,ors,high,2026-09-27,121270.0,0.0,121270.0,209890.0,20681.0,230571.0,1,109302.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,1,Mymensingh,ors,low,2026-09-27,11479.0,0.0,11479.0,20206.0,1813.0,22019.0,1,10540.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,1,Mymensingh,repellent,base,2026-09-27,643854.0,0.0,643854.0,737042.0,236399.0,973441.0,1,329587.0,1,coil packets,simulated stock and demand
+forecast_rmse,1,Mymensingh,repellent,high,2026-09-27,1454480.0,0.0,1454480.0,1241525.0,715826.0,1957351.0,1,502871.0,1,coil packets,simulated stock and demand
+forecast_rmse,1,Mymensingh,repellent,low,2026-09-27,300006.0,0.0,300006.0,442034.0,66541.0,508574.0,1,208568.0,1,coil packets,simulated stock and demand
+forecast_rmse,1,Mymensingh,saline,base,2026-09-27,2980.0,0.0,2980.0,5109.0,529.0,5638.0,1,2658.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,1,Mymensingh,saline,high,2026-09-27,4470.0,0.0,4470.0,7664.0,794.0,8458.0,1,3987.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,1,Mymensingh,saline,low,2026-09-27,2235.0,0.0,2235.0,3832.0,397.0,4229.0,1,1994.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,1,Rajshahi,ors,base,2026-09-27,55211.0,0.0,55211.0,107672.0,9062.0,116734.0,1,61523.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,1,Rajshahi,ors,high,2026-09-27,153646.0,0.0,153646.0,298286.0,26048.0,324334.0,1,170688.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,1,Rajshahi,ors,low,2026-09-27,14531.0,0.0,14531.0,28479.0,2298.0,30777.0,1,16246.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,1,Rajshahi,repellent,base,2026-09-27,1201245.0,0.0,1201245.0,1447073.0,412603.0,1859676.0,1,658431.0,1,coil packets,simulated stock and demand
+forecast_rmse,1,Rajshahi,repellent,high,2026-09-27,2769728.0,0.0,2769728.0,2646420.0,1249377.0,3895797.0,1,1126069.0,1,coil packets,simulated stock and demand
+forecast_rmse,1,Rajshahi,repellent,low,2026-09-27,545743.0,0.0,545743.0,824031.0,113043.0,937075.0,1,391332.0,1,coil packets,simulated stock and demand
+forecast_rmse,1,Rajshahi,saline,base,2026-09-27,3778.0,0.0,3778.0,7295.0,665.0,7959.0,1,4181.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,1,Rajshahi,saline,high,2026-09-27,5667.0,0.0,5667.0,10942.0,997.0,11939.0,1,6272.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,1,Rajshahi,saline,low,2026-09-27,2834.0,0.0,2834.0,5471.0,498.0,5970.0,1,3136.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,1,Rangpur,ors,base,2026-09-27,33184.0,0.0,33184.0,51354.0,8391.0,59745.0,1,26561.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,1,Rangpur,ors,high,2026-09-27,92479.0,0.0,92479.0,141741.0,24212.0,165953.0,1,73473.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,1,Rangpur,ors,low,2026-09-27,8720.0,0.0,8720.0,13639.0,2117.0,15757.0,1,7037.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,1,Rangpur,repellent,base,2026-09-27,1244109.0,0.0,1244109.0,1174211.0,445923.0,1620134.0,1,376026.0,1,coil packets,simulated stock and demand
+forecast_rmse,1,Rangpur,repellent,high,2026-09-27,3035676.0,0.0,3035676.0,2092491.0,1350272.0,3442764.0,1,407088.0,1,coil packets,simulated stock and demand
+forecast_rmse,1,Rangpur,repellent,low,2026-09-27,526124.0,0.0,526124.0,680177.0,118825.0,799001.0,1,272877.0,1,coil packets,simulated stock and demand
+forecast_rmse,1,Rangpur,saline,base,2026-09-27,2278.0,0.0,2278.0,3451.0,620.0,4071.0,1,1794.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,1,Rangpur,saline,high,2026-09-27,3417.0,0.0,3417.0,5177.0,930.0,6107.0,1,2691.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,1,Rangpur,saline,low,2026-09-27,1708.0,0.0,1708.0,2588.0,465.0,3054.0,1,1345.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,1,Sylhet,ors,base,2026-09-27,3048.0,0.0,3048.0,6569.0,1088.0,7657.0,1,4609.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,1,Sylhet,ors,high,2026-09-27,8379.0,0.0,8379.0,18104.0,3112.0,21215.0,1,12836.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,1,Sylhet,ors,low,2026-09-27,814.0,0.0,814.0,1748.0,278.0,2025.0,1,1212.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,1,Sylhet,repellent,base,2026-09-27,369143.0,0.0,369143.0,568143.0,139026.0,707169.0,1,338026.0,1,coil packets,simulated stock and demand
+forecast_rmse,1,Sylhet,repellent,high,2026-09-27,760251.0,0.0,760251.0,1005298.0,420977.0,1426275.0,1,666024.0,1,coil packets,simulated stock and demand
+forecast_rmse,1,Sylhet,repellent,low,2026-09-27,189005.0,0.0,189005.0,330605.0,40766.0,371371.0,1,182366.0,1,coil packets,simulated stock and demand
+forecast_rmse,1,Sylhet,saline,base,2026-09-27,203.0,0.0,203.0,440.0,79.0,519.0,1,316.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,1,Sylhet,saline,high,2026-09-27,305.0,0.0,305.0,660.0,119.0,779.0,1,474.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,1,Sylhet,saline,low,2026-09-27,152.0,0.0,152.0,330.0,59.0,389.0,1,237.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,2,Barishal,ors,base,2026-09-27,75751.0,89402.0,165153.0,235449.0,18279.0,253728.0,1,88575.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,2,Barishal,ors,high,2026-09-27,209057.0,248975.0,458032.0,650046.0,51817.0,701863.0,1,243832.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,2,Barishal,ors,low,2026-09-27,19883.0,23748.0,43631.0,62513.0,4711.0,67225.0,1,23593.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,2,Barishal,repellent,base,2026-09-27,495378.0,419826.0,915204.0,842427.0,258272.0,1100699.0,1,185496.0,1,coil packets,simulated stock and demand
+forecast_rmse,2,Barishal,repellent,high,2026-09-27,1140458.0,911683.0,2052141.0,1472207.0,782057.0,2254264.0,1,202123.0,1,coil packets,simulated stock and demand
+forecast_rmse,2,Barishal,repellent,low,2026-09-27,220507.0,208944.0,429451.0,494080.0,69760.0,563840.0,1,134389.0,1,coil packets,simulated stock and demand
+forecast_rmse,2,Barishal,saline,base,2026-09-27,5090.0,6127.0,11217.0,15833.0,1302.0,17135.0,1,5918.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,2,Barishal,saline,high,2026-09-27,7635.0,9190.0,16825.0,23750.0,1953.0,25703.0,1,8877.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,2,Barishal,saline,low,2026-09-27,3817.0,4595.0,8413.0,11875.0,976.0,12851.0,1,4439.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,2,Chattogram,ors,base,2026-09-27,108630.0,58760.0,167390.0,346353.0,24897.0,371250.0,1,203861.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,2,Chattogram,ors,high,2026-09-27,300692.0,162546.0,463237.0,955707.0,71230.0,1026937.0,1,563700.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,2,Chattogram,ors,low,2026-09-27,28761.0,15567.0,44327.0,92016.0,6346.0,98362.0,1,54034.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,2,Chattogram,repellent,base,2026-09-27,1470777.0,925910.0,2396687.0,3100826.0,600786.0,3701611.0,1,1304924.0,1,coil packets,simulated stock and demand
+forecast_rmse,2,Chattogram,repellent,high,2026-09-27,3231118.0,1581241.0,4812359.0,5722068.0,1819201.0,7541269.0,1,2728910.0,1,coil packets,simulated stock and demand
+forecast_rmse,2,Chattogram,repellent,low,2026-09-27,722947.0,532210.0,1255157.0,1754999.0,172146.0,1927145.0,1,671988.0,1,coil packets,simulated stock and demand
+forecast_rmse,2,Chattogram,saline,base,2026-09-27,7347.0,3968.0,11315.0,23263.0,1808.0,25070.0,1,13755.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,2,Chattogram,saline,high,2026-09-27,11020.0,5952.0,16973.0,34894.0,2711.0,37606.0,1,20633.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,2,Chattogram,saline,low,2026-09-27,5510.0,2976.0,8486.0,17447.0,1356.0,18803.0,1,10316.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,2,Dhaka,ors,base,2026-09-27,442692.0,155169.0,597862.0,911028.0,71082.0,982110.0,1,384248.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,2,Dhaka,ors,high,2026-09-27,1236316.0,422086.0,1658402.0,2515917.0,201275.0,2717192.0,1,1058790.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,2,Dhaka,ors,low,2026-09-27,116036.0,41877.0,157914.0,241811.0,18343.0,260155.0,1,102241.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,2,Dhaka,repellent,base,2026-09-27,2971997.0,1401188.0,4373186.0,4462546.0,1005912.0,5468458.0,1,1095272.0,1,coil packets,simulated stock and demand
+forecast_rmse,2,Dhaka,repellent,high,2026-09-27,7114359.0,2357891.0,9472250.0,7857877.0,3045939.0,10903816.0,1,1431566.0,1,coil packets,simulated stock and demand
+forecast_rmse,2,Dhaka,repellent,low,2026-09-27,1339636.0,793112.0,2132748.0,2604832.0,271517.0,2876349.0,1,743601.0,1,coil packets,simulated stock and demand
+forecast_rmse,2,Dhaka,saline,base,2026-09-27,30326.0,10295.0,40621.0,61300.0,5050.0,66350.0,1,25729.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,2,Dhaka,saline,high,2026-09-27,45489.0,15442.0,60931.0,91950.0,7575.0,99525.0,1,38593.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,2,Dhaka,saline,low,2026-09-27,22745.0,7721.0,30466.0,45975.0,3787.0,49762.0,1,19297.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,2,Khulna,ors,base,2026-09-27,146635.0,114816.0,261451.0,358360.0,31433.0,389793.0,1,128342.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,2,Khulna,ors,high,2026-09-27,408266.0,317306.0,725572.0,989032.0,89646.0,1078679.0,1,353106.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,2,Khulna,ors,low,2026-09-27,38569.0,30450.0,69019.0,95185.0,8041.0,103226.0,1,34207.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,2,Khulna,repellent,base,2026-09-27,1098047.0,695113.0,1793160.0,1619715.0,544200.0,2163915.0,1,370754.0,1,coil packets,simulated stock and demand
+forecast_rmse,2,Khulna,repellent,high,2026-09-27,2601467.0,1381368.0,3982836.0,2734174.0,1647859.0,4382033.0,1,399197.0,1,coil packets,simulated stock and demand
+forecast_rmse,2,Khulna,repellent,low,2026-09-27,479109.0,372533.0,851642.0,970188.0,151105.0,1121293.0,1,269651.0,1,coil packets,simulated stock and demand
+forecast_rmse,2,Khulna,saline,base,2026-09-27,10044.0,7738.0,17781.0,24080.0,2267.0,26346.0,1,8565.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,2,Khulna,saline,high,2026-09-27,15066.0,11606.0,26672.0,36119.0,3400.0,39520.0,1,12848.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,2,Khulna,saline,low,2026-09-27,7533.0,5803.0,13336.0,18060.0,1700.0,19760.0,1,6424.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,2,Mymensingh,ors,base,2026-09-27,49121.0,36095.0,85216.0,117908.0,12728.0,130636.0,1,45420.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,2,Mymensingh,ors,high,2026-09-27,136719.0,99660.0,236379.0,325564.0,36255.0,361819.0,1,125440.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,2,Mymensingh,ors,low,2026-09-27,12924.0,9584.0,22508.0,31302.0,3261.0,34563.0,1,12055.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,2,Mymensingh,repellent,base,2026-09-27,741524.0,434958.0,1176483.0,1112863.0,368581.0,1481444.0,1,304961.0,1,coil packets,simulated stock and demand
+forecast_rmse,2,Mymensingh,repellent,high,2026-09-27,1750231.0,821937.0,2572168.0,1884393.0,1116077.0,3000470.0,1,428301.0,1,coil packets,simulated stock and demand
+forecast_rmse,2,Mymensingh,repellent,low,2026-09-27,325336.0,242241.0,567577.0,665370.0,102985.0,768355.0,1,200778.0,1,coil packets,simulated stock and demand
+forecast_rmse,2,Mymensingh,saline,base,2026-09-27,3362.0,2428.0,5790.0,7931.0,916.0,8846.0,1,3057.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,2,Mymensingh,saline,high,2026-09-27,5043.0,3642.0,8685.0,11896.0,1373.0,13269.0,1,4585.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,2,Mymensingh,saline,low,2026-09-27,2522.0,1821.0,4342.0,5948.0,687.0,6635.0,1,2292.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,2,Rajshahi,ors,base,2026-09-27,89921.0,16319.0,106240.0,166932.0,14360.0,181292.0,1,75052.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,2,Rajshahi,ors,high,2026-09-27,252288.0,42503.0,294791.0,461620.0,40709.0,502329.0,1,207538.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,2,Rajshahi,ors,low,2026-09-27,23446.0,4606.0,28052.0,44242.0,3701.0,47943.0,1,19892.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,2,Rajshahi,repellent,base,2026-09-27,1699345.0,372216.0,2071561.0,2129425.0,491357.0,2620782.0,1,549222.0,1,coil packets,simulated stock and demand
+forecast_rmse,2,Rajshahi,repellent,high,2026-09-27,4277995.0,259397.0,4537392.0,3844923.0,1487847.0,5332770.0,1,795378.0,1,coil packets,simulated stock and demand
+forecast_rmse,2,Rajshahi,repellent,low,2026-09-27,705693.0,297019.0,1002712.0,1222960.0,136418.0,1359379.0,1,356667.0,1,coil packets,simulated stock and demand
+forecast_rmse,2,Rajshahi,saline,base,2026-09-27,6262.0,962.0,7223.0,11265.0,1023.0,12288.0,1,5065.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,2,Rajshahi,saline,high,2026-09-27,9393.0,1442.0,10835.0,16898.0,1534.0,18432.0,1,7597.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,2,Rajshahi,saline,low,2026-09-27,4696.0,721.0,5418.0,8449.0,767.0,9216.0,1,3798.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,2,Rangpur,ors,base,2026-09-27,47899.0,29499.0,77398.0,77543.0,13122.0,90665.0,1,13267.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,2,Rangpur,ors,high,2026-09-27,133305.0,80537.0,213842.0,213657.0,37239.0,250896.0,1,37054.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,2,Rangpur,ors,low,2026-09-27,12605.0,7930.0,20535.0,20634.0,3377.0,24011.0,1,3477.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,2,Rangpur,repellent,base,2026-09-27,1456207.0,994459.0,2450667.0,1676009.0,630664.0,2306673.0,0,0.0,1,coil packets,simulated stock and demand
+forecast_rmse,2,Rangpur,repellent,high,2026-09-27,3677918.0,2279728.0,5957646.0,2880422.0,1909674.0,4790096.0,0,0.0,1,coil packets,simulated stock and demand
+forecast_rmse,2,Rangpur,repellent,low,2026-09-27,584514.0,474555.0,1059069.0,993158.0,170931.0,1164089.0,1,105020.0,1,coil packets,simulated stock and demand
+forecast_rmse,2,Rangpur,saline,base,2026-09-27,3278.0,1936.0,5214.0,5192.0,937.0,6128.0,1,915.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,2,Rangpur,saline,high,2026-09-27,4917.0,2903.0,7820.0,7787.0,1405.0,9192.0,1,1372.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,2,Rangpur,saline,low,2026-09-27,2458.0,1452.0,3910.0,3894.0,703.0,4596.0,1,686.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,2,Sylhet,ors,base,2026-09-27,7069.0,0.0,7069.0,9900.0,1678.0,11578.0,1,4509.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,2,Sylhet,ors,high,2026-09-27,19764.0,0.0,19764.0,27255.0,4754.0,32009.0,1,12245.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,2,Sylhet,ors,low,2026-09-27,1851.0,0.0,1851.0,2637.0,433.0,3070.0,1,1219.0,1,sachets,"simulated stock, assumption based demand"
+forecast_rmse,2,Sylhet,repellent,base,2026-09-27,670812.0,41350.0,712162.0,824662.0,191819.0,1016481.0,1,304320.0,1,coil packets,simulated stock and demand
+forecast_rmse,2,Sylhet,repellent,high,2026-09-27,1673714.0,0.0,1673714.0,1424519.0,580836.0,2005355.0,1,331640.0,1,coil packets,simulated stock and demand
+forecast_rmse,2,Sylhet,repellent,low,2026-09-27,272356.0,100870.0,373226.0,487153.0,56780.0,543933.0,1,170707.0,1,coil packets,simulated stock and demand
+forecast_rmse,2,Sylhet,saline,base,2026-09-27,485.0,0.0,485.0,662.0,119.0,781.0,1,296.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,2,Sylhet,saline,high,2026-09-27,727.0,0.0,727.0,992.0,179.0,1171.0,1,444.0,1,bags,"simulated stock, actual admissions x assumed bags"
+forecast_rmse,2,Sylhet,saline,low,2026-09-27,364.0,0.0,364.0,496.0,90.0,586.0,1,222.0,1,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,1,Barishal,ors,base,2026-09-27,85364.0,0.0,85364.0,138620.0,21095.0,159715.0,1,74352.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,1,Barishal,ors,high,2026-09-27,241580.0,0.0,241580.0,381330.0,59328.0,440658.0,1,199078.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,1,Barishal,ors,low,2026-09-27,22062.0,0.0,22062.0,36952.0,5512.0,42464.0,1,20402.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,1,Barishal,repellent,base,2026-09-27,681968.0,0.0,681968.0,611105.0,266493.0,877598.0,1,195630.0,0,coil packets,simulated stock and demand
+repeat_last_week,1,Barishal,repellent,high,2026-09-27,1705460.0,0.0,1705460.0,1131319.0,806951.0,1938270.0,1,232810.0,0,coil packets,simulated stock and demand
+repeat_last_week,1,Barishal,repellent,low,2026-09-27,277335.0,0.0,277335.0,345111.0,69817.0,414929.0,1,137594.0,0,coil packets,simulated stock and demand
+repeat_last_week,1,Barishal,saline,base,2026-09-27,6062.0,0.0,6062.0,9248.0,1484.0,10732.0,1,4669.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,1,Barishal,saline,high,2026-09-27,9093.0,0.0,9093.0,13872.0,2226.0,16098.0,1,7004.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,1,Barishal,saline,low,2026-09-27,4547.0,0.0,4547.0,6936.0,1113.0,8049.0,1,3502.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,1,Chattogram,ors,base,2026-09-27,88925.0,0.0,88925.0,208000.0,23056.0,231056.0,1,142132.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,1,Chattogram,ors,high,2026-09-27,240732.0,0.0,240732.0,585600.0,64533.0,650133.0,1,409400.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,1,Chattogram,ors,low,2026-09-27,24121.0,0.0,24121.0,54016.0,6043.0,60059.0,1,35938.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,1,Chattogram,repellent,base,2026-09-27,1412652.0,0.0,1412652.0,2816609.0,486685.0,3303294.0,1,1890641.0,0,coil packets,simulated stock and demand
+repeat_last_week,1,Chattogram,repellent,high,2026-09-27,3055115.0,0.0,3055115.0,6083899.0,1473699.0,7557598.0,1,4502484.0,0,coil packets,simulated stock and demand
+repeat_last_week,1,Chattogram,repellent,low,2026-09-27,690450.0,0.0,690450.0,1408124.0,139228.0,1547352.0,1,856902.0,0,coil packets,simulated stock and demand
+repeat_last_week,1,Chattogram,saline,base,2026-09-27,5725.0,0.0,5725.0,14592.0,1601.0,16193.0,1,10468.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,1,Chattogram,saline,high,2026-09-27,8588.0,0.0,8588.0,21888.0,2402.0,24290.0,1,15702.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,1,Chattogram,saline,low,2026-09-27,4294.0,0.0,4294.0,10944.0,1201.0,12145.0,1,7851.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,1,Dhaka,ors,base,2026-09-27,303945.0,0.0,303945.0,534240.0,83249.0,617489.0,1,313544.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,1,Dhaka,ors,high,2026-09-27,840246.0,0.0,840246.0,1479360.0,232002.0,1711362.0,1,871116.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,1,Dhaka,ors,low,2026-09-27,80644.0,0.0,80644.0,141376.0,21937.0,163313.0,1,82669.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,1,Dhaka,repellent,base,2026-09-27,2959028.0,0.0,2959028.0,3414178.0,986995.0,4401173.0,1,1442146.0,0,coil packets,simulated stock and demand
+repeat_last_week,1,Dhaka,repellent,high,2026-09-27,7075087.0,0.0,7075087.0,6568340.0,2988658.0,9556998.0,1,2481911.0,0,coil packets,simulated stock and demand
+repeat_last_week,1,Dhaka,repellent,low,2026-09-27,1300753.0,0.0,1300753.0,1876097.0,278967.0,2155064.0,1,854311.0,0,coil packets,simulated stock and demand
+repeat_last_week,1,Dhaka,saline,base,2026-09-27,20514.0,0.0,20514.0,36160.0,5731.0,41891.0,1,21377.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,1,Dhaka,saline,high,2026-09-27,30771.0,0.0,30771.0,54240.0,8597.0,62837.0,1,32066.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,1,Dhaka,saline,low,2026-09-27,15386.0,0.0,15386.0,27120.0,4298.0,31418.0,1,16033.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,1,Khulna,ors,base,2026-09-27,128428.0,0.0,128428.0,217540.0,24950.0,242490.0,1,114062.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,1,Khulna,ors,high,2026-09-27,358974.0,0.0,358974.0,598410.0,69412.0,667822.0,1,308848.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,1,Khulna,ors,low,2026-09-27,33644.0,0.0,33644.0,57992.0,6583.0,64575.0,1,30931.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,1,Khulna,repellent,base,2026-09-27,1306567.0,0.0,1306567.0,1167020.0,493992.0,1661012.0,1,354445.0,0,coil packets,simulated stock and demand
+repeat_last_week,1,Khulna,repellent,high,2026-09-27,3232873.0,0.0,3232873.0,2086859.0,1495827.0,3582686.0,1,349813.0,0,coil packets,simulated stock and demand
+repeat_last_week,1,Khulna,repellent,low,2026-09-27,548585.0,0.0,548585.0,674504.0,138521.0,813025.0,1,264440.0,0,coil packets,simulated stock and demand
+repeat_last_week,1,Khulna,saline,base,2026-09-27,8875.0,0.0,8875.0,14512.0,1710.0,16222.0,1,7347.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,1,Khulna,saline,high,2026-09-27,13313.0,0.0,13313.0,21768.0,2565.0,24333.0,1,11020.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,1,Khulna,saline,low,2026-09-27,6656.0,0.0,6656.0,10884.0,1283.0,12167.0,1,5510.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,1,Mymensingh,ors,base,2026-09-27,43716.0,0.0,43716.0,71560.0,11121.0,82681.0,1,38965.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,1,Mymensingh,ors,high,2026-09-27,121643.0,0.0,121643.0,197340.0,31073.0,228413.0,1,106770.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,1,Mymensingh,ors,low,2026-09-27,11517.0,0.0,11517.0,19024.0,2924.0,21948.0,1,10431.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,1,Mymensingh,repellent,base,2026-09-27,712877.0,0.0,712877.0,794410.0,211402.0,1005812.0,1,292935.0,0,coil packets,simulated stock and demand
+repeat_last_week,1,Mymensingh,repellent,high,2026-09-27,1663485.0,0.0,1663485.0,1415238.0,640134.0,2055371.0,1,391886.0,0,coil packets,simulated stock and demand
+repeat_last_week,1,Mymensingh,repellent,low,2026-09-27,322647.0,0.0,322647.0,460263.0,59110.0,519373.0,1,196726.0,0,coil packets,simulated stock and demand
+repeat_last_week,1,Mymensingh,saline,base,2026-09-27,2993.0,0.0,2993.0,4800.0,770.0,5570.0,1,2577.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,1,Mymensingh,saline,high,2026-09-27,4490.0,0.0,4490.0,7200.0,1156.0,8356.0,1,3866.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,1,Mymensingh,saline,low,2026-09-27,2245.0,0.0,2245.0,3600.0,578.0,4178.0,1,1933.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,1,Rajshahi,ors,base,2026-09-27,52397.0,0.0,52397.0,93260.0,13251.0,106511.0,1,54114.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,1,Rajshahi,ors,high,2026-09-27,145515.0,0.0,145515.0,258090.0,37601.0,295691.0,1,150177.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,1,Rajshahi,ors,low,2026-09-27,13938.0,0.0,13938.0,24696.0,3433.0,28129.0,1,14190.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,1,Rajshahi,repellent,base,2026-09-27,1483626.0,0.0,1483626.0,1596478.0,531037.0,2127514.0,1,643888.0,0,coil packets,simulated stock and demand
+repeat_last_week,1,Rajshahi,repellent,high,2026-09-27,3624790.0,0.0,3624790.0,3098822.0,1607999.0,4706821.0,1,1082031.0,0,coil packets,simulated stock and demand
+repeat_last_week,1,Rajshahi,repellent,low,2026-09-27,626917.0,0.0,626917.0,871506.0,142452.0,1013958.0,1,387042.0,0,coil packets,simulated stock and demand
+repeat_last_week,1,Rajshahi,saline,base,2026-09-27,3574.0,0.0,3574.0,6304.0,951.0,7255.0,1,3681.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,1,Rajshahi,saline,high,2026-09-27,5362.0,0.0,5362.0,9456.0,1427.0,10883.0,1,5521.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,1,Rajshahi,saline,low,2026-09-27,2681.0,0.0,2681.0,4728.0,713.0,5441.0,1,2761.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,1,Rangpur,ors,base,2026-09-27,32376.0,0.0,32376.0,48420.0,8920.0,57340.0,1,24964.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,1,Rangpur,ors,high,2026-09-27,92150.0,0.0,92150.0,132930.0,25578.0,158508.0,1,66358.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,1,Rangpur,ors,low,2026-09-27,8312.0,0.0,8312.0,12936.0,2286.0,15222.0,1,6910.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,1,Rangpur,repellent,base,2026-09-27,1682553.0,0.0,1682553.0,1529412.0,511250.0,2040661.0,1,358109.0,0,coil packets,simulated stock and demand
+repeat_last_week,1,Rangpur,repellent,high,2026-09-27,4363301.0,0.0,4363301.0,3168052.0,1548083.0,4716135.0,1,352834.0,0,coil packets,simulated stock and demand
+repeat_last_week,1,Rangpur,repellent,low,2026-09-27,596839.0,0.0,596839.0,793044.0,132768.0,925812.0,1,328973.0,0,coil packets,simulated stock and demand
+repeat_last_week,1,Rangpur,saline,base,2026-09-27,2327.0,0.0,2327.0,3216.0,655.0,3871.0,1,1544.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,1,Rangpur,saline,high,2026-09-27,3491.0,0.0,3491.0,4824.0,983.0,5807.0,1,2317.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,1,Rangpur,saline,low,2026-09-27,1745.0,0.0,1745.0,2412.0,492.0,2904.0,1,1158.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,1,Sylhet,ors,base,2026-09-27,3366.0,0.0,3366.0,6120.0,1282.0,7402.0,1,4035.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,1,Sylhet,ors,high,2026-09-27,9037.0,0.0,9037.0,17130.0,3731.0,20861.0,1,11824.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,1,Sylhet,ors,low,2026-09-27,924.0,0.0,924.0,1600.0,323.0,1923.0,1,1000.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,1,Sylhet,repellent,base,2026-09-27,534802.0,0.0,534802.0,776170.0,199284.0,975454.0,1,440652.0,0,coil packets,simulated stock and demand
+repeat_last_week,1,Sylhet,repellent,high,2026-09-27,1261870.0,0.0,1261870.0,1635213.0,603439.0,2238652.0,1,976782.0,0,coil packets,simulated stock and demand
+repeat_last_week,1,Sylhet,repellent,low,2026-09-27,242151.0,0.0,242151.0,396708.0,59276.0,455984.0,1,213833.0,0,coil packets,simulated stock and demand
+repeat_last_week,1,Sylhet,saline,base,2026-09-27,213.0,0.0,213.0,424.0,97.0,521.0,1,308.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,1,Sylhet,saline,high,2026-09-27,320.0,0.0,320.0,636.0,146.0,782.0,1,462.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,1,Sylhet,saline,low,2026-09-27,160.0,0.0,160.0,318.0,73.0,391.0,1,231.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,2,Barishal,ors,base,2026-09-27,78612.0,95838.0,174451.0,207930.0,38824.0,246754.0,1,72304.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,2,Barishal,ors,high,2026-09-27,220961.0,268945.0,489906.0,571995.0,108411.0,680406.0,1,190500.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,2,Barishal,ors,low,2026-09-27,19874.0,25593.0,45467.0,55428.0,10208.0,65636.0,1,20168.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,2,Barishal,repellent,base,2026-09-27,730449.0,428625.0,1159075.0,916658.0,383402.0,1300060.0,1,140985.0,0,coil packets,simulated stock and demand
+repeat_last_week,2,Barishal,repellent,high,2026-09-27,1852263.0,938329.0,2790592.0,1696979.0,1160956.0,2857934.0,1,67342.0,0,coil packets,simulated stock and demand
+repeat_last_week,2,Barishal,repellent,low,2026-09-27,285836.0,211624.0,497461.0,517667.0,100027.0,617694.0,1,120234.0,0,coil packets,simulated stock and demand
+repeat_last_week,2,Barishal,saline,base,2026-09-27,5467.0,6713.0,12181.0,13872.0,2684.0,16556.0,1,4375.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,2,Barishal,saline,high,2026-09-27,8201.0,10070.0,18271.0,20808.0,4026.0,24834.0,1,6563.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,2,Barishal,saline,low,2026-09-27,4100.0,5035.0,9136.0,10404.0,2013.0,12417.0,1,3282.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,2,Chattogram,ors,base,2026-09-27,95728.0,73705.0,169433.0,312000.0,42660.0,354660.0,1,185227.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,2,Chattogram,ors,high,2026-09-27,261231.0,197584.0,458815.0,878400.0,118985.0,997385.0,1,538570.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,2,Chattogram,ors,low,2026-09-27,25777.0,20197.0,45974.0,81024.0,11214.0,92238.0,1,46264.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,2,Chattogram,repellent,base,2026-09-27,2215494.0,672863.0,2888357.0,4224914.0,812379.0,5037292.0,1,2148935.0,0,coil packets,simulated stock and demand
+repeat_last_week,2,Chattogram,repellent,high,2026-09-27,5486148.0,815007.0,6301154.0,9125848.0,2459913.0,11585762.0,1,5284607.0,0,coil packets,simulated stock and demand
+repeat_last_week,2,Chattogram,repellent,low,2026-09-27,941915.0,460096.0,1402011.0,2112186.0,229165.0,2341351.0,1,939340.0,0,coil packets,simulated stock and demand
+repeat_last_week,2,Chattogram,saline,base,2026-09-27,6292.0,4641.0,10933.0,21888.0,2938.0,24826.0,1,13893.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,2,Chattogram,saline,high,2026-09-27,9438.0,6961.0,16399.0,32832.0,4406.0,37238.0,1,20839.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,2,Chattogram,saline,low,2026-09-27,4719.0,3481.0,8199.0,16416.0,2203.0,18619.0,1,10420.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,2,Dhaka,ors,base,2026-09-27,392101.0,224808.0,616909.0,801360.0,157337.0,958697.0,1,341788.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,2,Dhaka,ors,high,2026-09-27,1107549.0,598258.0,1705807.0,2219040.0,436612.0,2655652.0,1,949845.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,2,Dhaka,ors,low,2026-09-27,101500.0,62075.0,163574.0,212064.0,41599.0,253663.0,1,90089.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,2,Dhaka,repellent,base,2026-09-27,4250184.0,1029717.0,5279901.0,5121268.0,1453461.0,6574728.0,1,1294827.0,0,coil packets,simulated stock and demand
+repeat_last_week,2,Dhaka,repellent,high,2026-09-27,10984758.0,1233061.0,12217818.0,9852510.0,4401133.0,14253644.0,1,2035826.0,0,coil packets,simulated stock and demand
+repeat_last_week,2,Dhaka,repellent,low,2026-09-27,1687727.0,723573.0,2411300.0,2814145.0,404295.0,3218440.0,1,807141.0,0,coil packets,simulated stock and demand
+repeat_last_week,2,Dhaka,saline,base,2026-09-27,27718.0,13921.0,41640.0,54240.0,10716.0,64956.0,1,23317.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,2,Dhaka,saline,high,2026-09-27,41578.0,20882.0,62459.0,81360.0,16074.0,97434.0,1,34975.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,2,Dhaka,saline,low,2026-09-27,20789.0,10441.0,31230.0,40680.0,8037.0,48717.0,1,17488.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,2,Khulna,ors,base,2026-09-27,130227.0,125429.0,255657.0,326310.0,47219.0,373529.0,1,117873.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,2,Khulna,ors,high,2026-09-27,355881.0,356242.0,712122.0,897615.0,130923.0,1028538.0,1,316415.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,2,Khulna,ors,low,2026-09-27,34982.0,32237.0,67219.0,86988.0,12494.0,99482.0,1,32262.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,2,Khulna,repellent,base,2026-09-27,1673350.0,535054.0,2208404.0,1750530.0,713103.0,2463633.0,1,255228.0,0,coil packets,simulated stock and demand
+repeat_last_week,2,Khulna,repellent,high,2026-09-27,4343506.0,896704.0,5240210.0,3130288.0,2159302.0,5289591.0,1,49381.0,0,coil packets,simulated stock and demand
+repeat_last_week,2,Khulna,repellent,low,2026-09-27,658148.0,321572.0,979720.0,1011755.0,199487.0,1211242.0,1,231522.0,0,coil packets,simulated stock and demand
+repeat_last_week,2,Khulna,saline,base,2026-09-27,8566.0,8964.0,17530.0,21768.0,3209.0,24977.0,1,7447.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,2,Khulna,saline,high,2026-09-27,12849.0,13446.0,26296.0,32652.0,4814.0,37466.0,1,11171.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,2,Khulna,saline,low,2026-09-27,6425.0,6723.0,13148.0,16326.0,2407.0,18733.0,1,5585.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,2,Mymensingh,ors,base,2026-09-27,50259.0,37380.0,87640.0,107340.0,21088.0,128428.0,1,40789.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,2,Mymensingh,ors,high,2026-09-27,136252.0,107015.0,243267.0,296010.0,58629.0,354639.0,1,111372.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,2,Mymensingh,ors,low,2026-09-27,13624.0,9517.0,23141.0,28536.0,5569.0,34105.0,1,10963.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,2,Mymensingh,repellent,base,2026-09-27,948434.0,332959.0,1281393.0,1191615.0,351962.0,1543577.0,1,262184.0,0,coil packets,simulated stock and demand
+repeat_last_week,2,Mymensingh,repellent,high,2026-09-27,2376762.0,513080.0,2889841.0,2122856.0,1065755.0,3188611.0,1,298770.0,0,coil packets,simulated stock and demand
+repeat_last_week,2,Mymensingh,repellent,low,2026-09-27,391895.0,209708.0,601603.0,690394.0,98937.0,789331.0,1,187728.0,0,coil packets,simulated stock and demand
+repeat_last_week,2,Mymensingh,saline,base,2026-09-27,3249.0,2717.0,5966.0,7200.0,1443.0,8643.0,1,2677.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,2,Mymensingh,saline,high,2026-09-27,4874.0,4075.0,8949.0,10800.0,2165.0,12965.0,1,4016.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,2,Mymensingh,saline,low,2026-09-27,2437.0,2038.0,4475.0,5400.0,1083.0,6483.0,1,2008.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,2,Rajshahi,ors,base,2026-09-27,82903.0,21410.0,104313.0,139890.0,23742.0,163632.0,1,59318.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,2,Rajshahi,ors,high,2026-09-27,238072.0,51316.0,289388.0,387135.0,66690.0,453825.0,1,164438.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,2,Rajshahi,ors,low,2026-09-27,21016.0,6551.0,27567.0,37044.0,6204.0,43248.0,1,15681.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,2,Rajshahi,repellent,base,2026-09-27,2158212.0,423924.0,2582136.0,2394716.0,748402.0,3143118.0,1,560982.0,0,coil packets,simulated stock and demand
+repeat_last_week,2,Rajshahi,repellent,high,2026-09-27,5667460.0,415972.0,6083432.0,4648234.0,2266188.0,6914422.0,1,830990.0,0,coil packets,simulated stock and demand
+repeat_last_week,2,Rajshahi,repellent,low,2026-09-27,829287.0,320831.0,1150117.0,1307258.0,201997.0,1509255.0,1,359138.0,0,coil packets,simulated stock and demand
+repeat_last_week,2,Rajshahi,saline,base,2026-09-27,6065.0,1029.0,7094.0,9456.0,1664.0,11120.0,1,4025.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,2,Rajshahi,saline,high,2026-09-27,9098.0,1543.0,10641.0,14184.0,2495.0,16679.0,1,6038.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,2,Rajshahi,saline,low,2026-09-27,4549.0,771.0,5321.0,7092.0,1248.0,8340.0,1,3019.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,2,Rangpur,ors,base,2026-09-27,51481.0,25697.0,77179.0,72630.0,14433.0,87063.0,1,9885.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,2,Rangpur,ors,high,2026-09-27,152997.0,62257.0,215255.0,199395.0,41274.0,240669.0,1,25415.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,2,Rangpur,ors,low,2026-09-27,12510.0,7764.0,20274.0,19404.0,3691.0,23095.0,1,2822.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,2,Rangpur,repellent,base,2026-09-27,2407757.0,811954.0,3219711.0,2294118.0,766720.0,3060838.0,0,0.0,0,coil packets,simulated stock and demand
+repeat_last_week,2,Rangpur,repellent,high,2026-09-27,6559246.0,2079797.0,8639043.0,4752078.0,2321656.0,7073734.0,0,0.0,0,coil packets,simulated stock and demand
+repeat_last_week,2,Rangpur,repellent,low,2026-09-27,795308.0,403012.0,1198320.0,1189566.0,202628.0,1392194.0,1,193874.0,0,coil packets,simulated stock and demand
+repeat_last_week,2,Rangpur,saline,base,2026-09-27,4041.0,1268.0,5309.0,4824.0,1050.0,5874.0,1,564.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,2,Rangpur,saline,high,2026-09-27,6062.0,1902.0,7964.0,7236.0,1574.0,8810.0,1,846.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,2,Rangpur,saline,low,2026-09-27,3031.0,951.0,3982.0,3618.0,787.0,4405.0,1,423.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,2,Sylhet,ors,base,2026-09-27,7580.0,0.0,7580.0,9180.0,2169.0,11349.0,1,3769.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,2,Sylhet,ors,high,2026-09-27,22045.0,0.0,22045.0,25695.0,6229.0,31924.0,1,9879.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,2,Sylhet,ors,low,2026-09-27,1893.0,135.0,2028.0,2400.0,554.0,2954.0,1,926.0,0,sachets,"simulated stock, assumption based demand"
+repeat_last_week,2,Sylhet,repellent,base,2026-09-27,954620.0,12743.0,967363.0,1164255.0,273496.0,1437751.0,1,470388.0,0,coil packets,simulated stock and demand
+repeat_last_week,2,Sylhet,repellent,high,2026-09-27,2414790.0,0.0,2414790.0,2452819.0,828156.0,3280975.0,1,866185.0,0,coil packets,simulated stock and demand
+repeat_last_week,2,Sylhet,repellent,low,2026-09-27,367409.0,87676.0,455085.0,595061.0,83944.0,679006.0,1,223921.0,0,coil packets,simulated stock and demand
+repeat_last_week,2,Sylhet,saline,base,2026-09-27,569.0,0.0,569.0,636.0,160.0,796.0,1,226.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,2,Sylhet,saline,high,2026-09-27,854.0,0.0,854.0,954.0,239.0,1193.0,1,339.0,0,bags,"simulated stock, actual admissions x assumed bags"
+repeat_last_week,2,Sylhet,saline,low,2026-09-27,427.0,0.0,427.0,477.0,120.0,597.0,1,170.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,1,Barishal,ors,base,2026-09-27,81597.0,0.0,81597.0,104110.0,48951.0,153061.0,1,71464.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,1,Barishal,ors,high,2026-09-27,224716.0,0.0,224716.0,287040.0,134718.0,421758.0,1,197042.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,1,Barishal,ors,low,2026-09-27,21732.0,0.0,21732.0,27684.0,13050.0,40734.0,1,19002.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,1,Barishal,repellent,base,2026-09-27,510247.0,0.0,510247.0,553385.0,220640.0,774025.0,1,263778.0,0,coil packets,simulated stock and demand
+same_week_last_year,1,Barishal,repellent,high,2026-09-27,1185483.0,0.0,1185483.0,956541.0,668106.0,1624647.0,1,439165.0,0,coil packets,simulated stock and demand
+same_week_last_year,1,Barishal,repellent,low,2026-09-27,231184.0,0.0,231184.0,326771.0,63726.0,390496.0,1,159312.0,0,coil packets,simulated stock and demand
+same_week_last_year,1,Barishal,saline,base,2026-09-27,5459.0,0.0,5459.0,6980.0,3271.0,10251.0,1,4792.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,1,Barishal,saline,high,2026-09-27,8189.0,0.0,8189.0,10470.0,4906.0,15376.0,1,7188.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,1,Barishal,saline,low,2026-09-27,4094.0,0.0,4094.0,5235.0,2453.0,7688.0,1,3594.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,1,Chattogram,ors,base,2026-09-27,53467.0,0.0,53467.0,69670.0,43478.0,113148.0,1,59680.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,1,Chattogram,ors,high,2026-09-27,148841.0,0.0,148841.0,191430.0,121593.0,313023.0,1,164182.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,1,Chattogram,ors,low,2026-09-27,14073.0,0.0,14073.0,18596.0,11384.0,29980.0,1,15906.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,1,Chattogram,repellent,base,2026-09-27,1069405.0,0.0,1069405.0,1623621.0,805464.0,2429085.0,1,1359680.0,0,coil packets,simulated stock and demand
+same_week_last_year,1,Chattogram,repellent,high,2026-09-27,2015749.0,0.0,2015749.0,2471485.0,2438976.0,4910462.0,1,2894712.0,0,coil packets,simulated stock and demand
+same_week_last_year,1,Chattogram,repellent,low,2026-09-27,587096.0,0.0,587096.0,1029044.0,225362.0,1254405.0,1,667309.0,0,coil packets,simulated stock and demand
+same_week_last_year,1,Chattogram,saline,base,2026-09-27,3663.0,0.0,3663.0,4636.0,3008.0,7644.0,1,3981.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,1,Chattogram,saline,high,2026-09-27,5494.0,0.0,5494.0,6954.0,4513.0,11467.0,1,5972.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,1,Chattogram,saline,low,2026-09-27,2747.0,0.0,2747.0,3477.0,2256.0,5733.0,1,2986.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,1,Dhaka,ors,base,2026-09-27,186389.0,0.0,186389.0,241690.0,155332.0,397022.0,1,210633.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,1,Dhaka,ors,high,2026-09-27,512641.0,0.0,512641.0,668835.0,430249.0,1099084.0,1,586444.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,1,Dhaka,ors,low,2026-09-27,49718.0,0.0,49718.0,64004.0,41111.0,105115.0,1,55397.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,1,Dhaka,repellent,base,2026-09-27,2492847.0,0.0,2492847.0,2790366.0,1369962.0,4160328.0,1,1667482.0,0,coil packets,simulated stock and demand
+same_week_last_year,1,Dhaka,repellent,high,2026-09-27,5663473.0,0.0,5663473.0,4679414.0,4148296.0,8827710.0,1,3164237.0,0,coil packets,simulated stock and demand
+same_week_last_year,1,Dhaka,repellent,low,2026-09-27,1147201.0,0.0,1147201.0,1677876.0,397800.0,2075676.0,1,928475.0,0,coil packets,simulated stock and demand
+same_week_last_year,1,Dhaka,saline,base,2026-09-27,12436.0,0.0,12436.0,16336.0,10525.0,26861.0,1,14425.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,1,Dhaka,saline,high,2026-09-27,18654.0,0.0,18654.0,24504.0,15788.0,40292.0,1,21638.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,1,Dhaka,saline,low,2026-09-27,9327.0,0.0,9327.0,12252.0,7894.0,20146.0,1,10819.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,1,Khulna,ors,base,2026-09-27,45575.0,0.0,45575.0,23060.0,91937.0,114997.0,1,69422.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,1,Khulna,ors,high,2026-09-27,126890.0,0.0,126890.0,64815.0,255332.0,320147.0,1,193257.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,1,Khulna,ors,low,2026-09-27,11987.0,0.0,11987.0,6000.0,24253.0,30253.0,1,18266.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,1,Khulna,repellent,base,2026-09-27,969997.0,0.0,969997.0,1353606.0,552474.0,1906080.0,1,936084.0,0,coil packets,simulated stock and demand
+same_week_last_year,1,Khulna,repellent,high,2026-09-27,2213726.0,0.0,2213726.0,2651849.0,1672912.0,4324761.0,1,2111035.0,0,coil packets,simulated stock and demand
+same_week_last_year,1,Khulna,repellent,low,2026-09-27,442206.0,0.0,442206.0,728820.0,157478.0,886297.0,1,444091.0,0,coil packets,simulated stock and demand
+same_week_last_year,1,Khulna,saline,base,2026-09-27,3121.0,0.0,3121.0,1612.0,6264.0,7876.0,1,4754.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,1,Khulna,saline,high,2026-09-27,4682.0,0.0,4682.0,2418.0,9395.0,11813.0,1,7131.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,1,Khulna,saline,low,2026-09-27,2341.0,0.0,2341.0,1209.0,4698.0,5907.0,1,3566.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,1,Mymensingh,ors,base,2026-09-27,24372.0,0.0,24372.0,23330.0,27180.0,50510.0,1,26138.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,1,Mymensingh,ors,high,2026-09-27,67035.0,0.0,67035.0,65145.0,75446.0,140591.0,1,73556.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,1,Mymensingh,ors,low,2026-09-27,6500.0,0.0,6500.0,6116.0,7175.0,13291.0,1,6791.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,1,Mymensingh,repellent,base,2026-09-27,923512.0,0.0,923512.0,1092436.0,271003.0,1363439.0,1,439928.0,0,coil packets,simulated stock and demand
+same_week_last_year,1,Mymensingh,repellent,high,2026-09-27,2301295.0,0.0,2301295.0,2317673.0,820607.0,3138280.0,1,836985.0,0,coil packets,simulated stock and demand
+same_week_last_year,1,Mymensingh,repellent,low,2026-09-27,386188.0,0.0,386188.0,554963.0,76095.0,631058.0,1,244870.0,0,coil packets,simulated stock and demand
+same_week_last_year,1,Mymensingh,saline,base,2026-09-27,1626.0,0.0,1626.0,1608.0,1850.0,3458.0,1,1832.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,1,Mymensingh,saline,high,2026-09-27,2439.0,0.0,2439.0,2412.0,2775.0,5187.0,1,2747.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,1,Mymensingh,saline,low,2026-09-27,1220.0,0.0,1220.0,1206.0,1387.0,2593.0,1,1374.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,1,Rajshahi,ors,base,2026-09-27,24537.0,0.0,24537.0,25710.0,28150.0,53860.0,1,29323.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,1,Rajshahi,ors,high,2026-09-27,67719.0,0.0,67719.0,71115.0,78514.0,149629.0,1,81910.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,1,Rajshahi,ors,low,2026-09-27,6517.0,0.0,6517.0,6812.0,7394.0,14206.0,1,7689.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,1,Rajshahi,repellent,base,2026-09-27,1274399.0,0.0,1274399.0,1376624.0,679005.0,2055629.0,1,781230.0,0,coil packets,simulated stock and demand
+same_week_last_year,1,Rajshahi,repellent,high,2026-09-27,2991242.0,0.0,2991242.0,2433098.0,2056052.0,4489150.0,1,1497908.0,0,coil packets,simulated stock and demand
+same_week_last_year,1,Rajshahi,repellent,low,2026-09-27,554478.0,0.0,554478.0,801646.0,186894.0,988539.0,1,434062.0,0,coil packets,simulated stock and demand
+same_week_last_year,1,Rajshahi,saline,base,2026-09-27,1649.0,0.0,1649.0,1736.0,1937.0,3673.0,1,2024.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,1,Rajshahi,saline,high,2026-09-27,2473.0,0.0,2473.0,2604.0,2905.0,5509.0,1,3036.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,1,Rajshahi,saline,low,2026-09-27,1236.0,0.0,1236.0,1302.0,1452.0,2754.0,1,1518.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,1,Rangpur,ors,base,2026-09-27,12287.0,0.0,12287.0,7930.0,16918.0,24848.0,1,12561.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,1,Rangpur,ors,high,2026-09-27,34162.0,0.0,34162.0,22020.0,47266.0,69286.0,1,35124.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,1,Rangpur,ors,low,2026-09-27,3236.0,0.0,3236.0,2092.0,4435.0,6527.0,1,3291.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,1,Rangpur,repellent,base,2026-09-27,1278600.0,0.0,1278600.0,1612108.0,339992.0,1952101.0,1,673501.0,0,coil packets,simulated stock and demand
+same_week_last_year,1,Rangpur,repellent,high,2026-09-27,3140117.0,0.0,3140117.0,3418461.0,1029509.0,4447970.0,1,1307853.0,0,coil packets,simulated stock and demand
+same_week_last_year,1,Rangpur,repellent,low,2026-09-27,511380.0,0.0,511380.0,815910.0,91241.0,907151.0,1,395771.0,0,coil packets,simulated stock and demand
+same_week_last_year,1,Rangpur,saline,base,2026-09-27,839.0,0.0,839.0,540.0,1168.0,1708.0,1,869.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,1,Rangpur,saline,high,2026-09-27,1258.0,0.0,1258.0,810.0,1752.0,2562.0,1,1304.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,1,Rangpur,saline,low,2026-09-27,629.0,0.0,629.0,405.0,876.0,1281.0,1,652.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,1,Sylhet,ors,base,2026-09-27,1759.0,0.0,1759.0,2060.0,1699.0,3759.0,1,1999.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,1,Sylhet,ors,high,2026-09-27,4782.0,0.0,4782.0,5715.0,4765.0,10480.0,1,5698.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,1,Sylhet,ors,low,2026-09-27,475.0,0.0,475.0,544.0,444.0,988.0,1,513.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,1,Sylhet,repellent,base,2026-09-27,461161.0,0.0,461161.0,671442.0,169235.0,840677.0,1,379517.0,0,coil packets,simulated stock and demand
+same_week_last_year,1,Sylhet,repellent,high,2026-09-27,1038882.0,0.0,1038882.0,1318092.0,512451.0,1830543.0,1,791661.0,0,coil packets,simulated stock and demand
+same_week_last_year,1,Sylhet,repellent,low,2026-09-27,214883.0,0.0,214883.0,363430.0,47249.0,410679.0,1,195796.0,0,coil packets,simulated stock and demand
+same_week_last_year,1,Sylhet,saline,base,2026-09-27,115.0,0.0,115.0,140.0,118.0,258.0,1,144.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,1,Sylhet,saline,high,2026-09-27,172.0,0.0,172.0,210.0,178.0,388.0,1,216.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,1,Sylhet,saline,low,2026-09-27,86.0,0.0,86.0,105.0,89.0,194.0,1,108.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,2,Barishal,ors,base,2026-09-27,83673.0,78866.0,162539.0,158130.0,72937.0,231067.0,1,68528.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,2,Barishal,ors,high,2026-09-27,229059.0,220926.0,449985.0,434370.0,200674.0,635044.0,1,185059.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,2,Barishal,ors,low,2026-09-27,22432.0,20600.0,43032.0,42220.0,19448.0,61668.0,1,18636.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,2,Barishal,repellent,base,2026-09-27,547221.0,341865.0,889085.0,799003.0,295132.0,1094135.0,1,205049.0,0,coil packets,simulated stock and demand
+same_week_last_year,2,Barishal,repellent,high,2026-09-27,1297440.0,675614.0,1973054.0,1340715.0,893671.0,2234386.0,1,261332.0,0,coil packets,simulated stock and demand
+same_week_last_year,2,Barishal,repellent,low,2026-09-27,242916.0,184064.0,426980.0,480282.0,87353.0,567634.0,1,140654.0,0,coil packets,simulated stock and demand
+same_week_last_year,2,Barishal,saline,base,2026-09-27,5525.0,5474.0,10998.0,10516.0,4870.0,15386.0,1,4388.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,2,Barishal,saline,high,2026-09-27,8287.0,8210.0,16497.0,15774.0,7305.0,23079.0,1,6581.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,2,Barishal,saline,low,2026-09-27,4144.0,4105.0,8249.0,7887.0,3652.0,11539.0,1,3291.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,2,Chattogram,ors,base,2026-09-27,50999.0,50279.0,101278.0,109200.0,59253.0,168453.0,1,67175.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,2,Chattogram,ors,high,2026-09-27,139903.0,138063.0,277965.0,301350.0,165547.0,466897.0,1,188932.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,2,Chattogram,ors,low,2026-09-27,13648.0,13427.0,27075.0,29008.0,15531.0,44539.0,1,17464.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,2,Chattogram,repellent,base,2026-09-27,1122170.0,1035465.0,2157635.0,2558055.0,1097373.0,3655427.0,1,1497793.0,0,coil packets,simulated stock and demand
+same_week_last_year,2,Chattogram,repellent,high,2026-09-27,2175522.0,1912978.0,4088500.0,4078537.0,3322886.0,7401423.0,1,3312922.0,0,coil packets,simulated stock and demand
+same_week_last_year,2,Chattogram,repellent,low,2026-09-27,571134.0,586005.0,1157139.0,1582530.0,306616.0,1889147.0,1,732007.0,0,coil packets,simulated stock and demand
+same_week_last_year,2,Chattogram,saline,base,2026-09-27,3385.0,3340.0,6725.0,7336.0,4091.0,11427.0,1,4702.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,2,Chattogram,saline,high,2026-09-27,5077.0,5011.0,10088.0,11004.0,6137.0,17141.0,1,7053.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,2,Chattogram,saline,low,2026-09-27,2539.0,2505.0,5044.0,5502.0,3068.0,8570.0,1,3526.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,2,Dhaka,ors,base,2026-09-27,176425.0,206456.0,382881.0,403220.0,222014.0,625234.0,1,242353.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,2,Dhaka,ors,high,2026-09-27,484197.0,575341.0,1059538.0,1118580.0,615034.0,1733614.0,1,674076.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,2,Dhaka,ors,low,2026-09-27,47150.0,54243.0,101393.0,106488.0,58743.0,165231.0,1,63838.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,2,Dhaka,repellent,base,2026-09-27,3103995.0,1502351.0,4606346.0,4491790.0,1920177.0,6411967.0,1,1805621.0,0,coil packets,simulated stock and demand
+same_week_last_year,2,Dhaka,repellent,high,2026-09-27,7514054.0,2664214.0,10178268.0,7946429.0,5814367.0,13760796.0,1,3582528.0,0,coil packets,simulated stock and demand
+same_week_last_year,2,Dhaka,repellent,low,2026-09-27,1314106.0,878794.0,2192899.0,2614124.0,554728.0,3168853.0,1,975953.0,0,coil packets,simulated stock and demand
+same_week_last_year,2,Dhaka,saline,base,2026-09-27,11710.0,14168.0,25877.0,27400.0,15046.0,42446.0,1,16569.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,2,Dhaka,saline,high,2026-09-27,17564.0,21251.0,38816.0,41100.0,22569.0,63669.0,1,24853.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,2,Dhaka,saline,low,2026-09-27,8782.0,10626.0,19408.0,20550.0,11284.0,31834.0,1,12427.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,2,Khulna,ors,base,2026-09-27,40727.0,51787.0,92515.0,42790.0,128663.0,171453.0,1,78938.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,2,Khulna,ors,high,2026-09-27,108798.0,145655.0,254454.0,120060.0,357622.0,477682.0,1,223228.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,2,Khulna,ors,low,2026-09-27,11206.0,13464.0,24671.0,11156.0,33909.0,45065.0,1,20394.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,2,Khulna,repellent,base,2026-09-27,1193526.0,869489.0,2063015.0,2235775.0,763222.0,2998997.0,1,935981.0,0,coil packets,simulated stock and demand
+same_week_last_year,2,Khulna,repellent,high,2026-09-27,2890580.0,1909386.0,4799966.0,4599627.0,2311065.0,6910692.0,1,2110726.0,0,coil packets,simulated stock and demand
+same_week_last_year,2,Khulna,repellent,low,2026-09-27,507856.0,423991.0,931847.0,1153964.0,219758.0,1373722.0,1,441875.0,0,coil packets,simulated stock and demand
+same_week_last_year,2,Khulna,saline,base,2026-09-27,2588.0,3625.0,6214.0,2980.0,8781.0,11761.0,1,5548.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,2,Khulna,saline,high,2026-09-27,3882.0,5438.0,9320.0,4470.0,13172.0,17642.0,1,8322.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,2,Khulna,saline,low,2026-09-27,1941.0,2719.0,4660.0,2235.0,6586.0,8821.0,1,4161.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,2,Mymensingh,ors,base,2026-09-27,20637.0,24828.0,45465.0,37270.0,38188.0,75458.0,1,29993.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,2,Mymensingh,ors,high,2026-09-27,56368.0,70010.0,126378.0,103680.0,106093.0,209773.0,1,83395.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,2,Mymensingh,ors,low,2026-09-27,5547.0,6435.0,11982.0,9812.0,10070.0,19882.0,1,7900.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,2,Mymensingh,repellent,base,2026-09-27,1160372.0,417008.0,1577380.0,1554013.0,366407.0,1920421.0,1,343041.0,0,coil packets,simulated stock and demand
+same_week_last_year,2,Mymensingh,repellent,high,2026-09-27,3018517.0,767583.0,3786100.0,3220212.0,1109495.0,4329707.0,1,543607.0,0,coil packets,simulated stock and demand
+same_week_last_year,2,Mymensingh,repellent,low,2026-09-27,456979.0,236590.0,693569.0,805549.0,103539.0,909088.0,1,215519.0,0,coil packets,simulated stock and demand
+same_week_last_year,2,Mymensingh,saline,base,2026-09-27,1356.0,1747.0,3104.0,2548.0,2604.0,5152.0,1,2048.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,2,Mymensingh,saline,high,2026-09-27,2034.0,2621.0,4655.0,3822.0,3906.0,7728.0,1,3072.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,2,Mymensingh,saline,low,2026-09-27,1017.0,1311.0,2328.0,1911.0,1953.0,3864.0,1,1536.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,2,Rajshahi,ors,base,2026-09-27,21617.0,30283.0,51900.0,41780.0,38147.0,79927.0,1,28027.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,2,Rajshahi,ors,high,2026-09-27,59640.0,85307.0,144947.0,115245.0,106498.0,221743.0,1,76796.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,2,Rajshahi,ors,low,2026-09-27,5744.0,7849.0,13593.0,11104.0,10008.0,21112.0,1,7519.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,2,Rajshahi,repellent,base,2026-09-27,1394636.0,1010749.0,2405386.0,2103550.0,996443.0,3099993.0,1,694608.0,0,coil packets,simulated stock and demand
+same_week_last_year,2,Rajshahi,repellent,high,2026-09-27,3355326.0,2192901.0,5548226.0,3766572.0,3017267.0,6783838.0,1,1235612.0,0,coil packets,simulated stock and demand
+same_week_last_year,2,Rajshahi,repellent,low,2026-09-27,593850.0,484562.0,1078412.0,1214738.0,272438.0,1487176.0,1,408764.0,0,coil packets,simulated stock and demand
+same_week_last_year,2,Rajshahi,saline,base,2026-09-27,1451.0,2047.0,3498.0,2804.0,2630.0,5434.0,1,1935.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,2,Rajshahi,saline,high,2026-09-27,2177.0,3070.0,5247.0,4206.0,3944.0,8150.0,1,2903.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,2,Rajshahi,saline,low,2026-09-27,1089.0,1535.0,2624.0,2103.0,1972.0,4075.0,1,1452.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,2,Rangpur,ors,base,2026-09-27,7170.0,11000.0,18170.0,13850.0,22576.0,36426.0,1,18256.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,2,Rangpur,ors,high,2026-09-27,19741.0,31440.0,51181.0,38550.0,63142.0,101692.0,1,50510.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,2,Rangpur,ors,low,2026-09-27,1912.0,2806.0,4718.0,3644.0,5909.0,9553.0,1,4835.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,2,Rangpur,repellent,base,2026-09-27,1230608.0,1027595.0,2258203.0,2458179.0,433114.0,2891293.0,1,633090.0,0,coil packets,simulated stock and demand
+same_week_last_year,2,Rangpur,repellent,high,2026-09-27,2994795.0,2380064.0,5374859.0,5248861.0,1311486.0,6560347.0,1,1185488.0,0,coil packets,simulated stock and demand
+same_week_last_year,2,Rangpur,repellent,low,2026-09-27,484860.0,485960.0,970820.0,1238286.0,120044.0,1358330.0,1,387510.0,0,coil packets,simulated stock and demand
+same_week_last_year,2,Rangpur,saline,base,2026-09-27,480.0,797.0,1277.0,948.0,1562.0,2510.0,1,1233.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,2,Rangpur,saline,high,2026-09-27,720.0,1195.0,1915.0,1422.0,2343.0,3765.0,1,1850.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,2,Rangpur,saline,low,2026-09-27,360.0,597.0,957.0,711.0,1171.0,1882.0,1,925.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,2,Sylhet,ors,base,2026-09-27,1318.0,1899.0,3217.0,3380.0,2226.0,5606.0,1,2389.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,2,Sylhet,ors,high,2026-09-27,3554.0,5420.0,8974.0,9345.0,6268.0,15613.0,1,6639.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,2,Sylhet,ors,low,2026-09-27,360.0,485.0,845.0,896.0,579.0,1475.0,1,630.0,0,sachets,"simulated stock, assumption based demand"
+same_week_last_year,2,Sylhet,repellent,base,2026-09-27,468880.0,440893.0,909773.0,1001297.0,214372.0,1215668.0,1,305895.0,0,coil packets,simulated stock and demand
+same_week_last_year,2,Sylhet,repellent,high,2026-09-27,1062258.0,977510.0,2039767.0,1959375.0,649125.0,2608501.0,1,568733.0,0,coil packets,simulated stock and demand
+same_week_last_year,2,Sylhet,repellent,low,2026-09-27,217198.0,214306.0,431504.0,543280.0,59835.0,603115.0,1,171611.0,0,coil packets,simulated stock and demand
+same_week_last_year,2,Sylhet,saline,base,2026-09-27,84.0,137.0,221.0,228.0,156.0,384.0,1,163.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,2,Sylhet,saline,high,2026-09-27,127.0,206.0,332.0,342.0,235.0,577.0,1,244.0,0,bags,"simulated stock, actual admissions x assumed bags"
+same_week_last_year,2,Sylhet,saline,low,2026-09-27,63.0,103.0,166.0,171.0,117.0,288.0,1,122.0,0,bags,"simulated stock, actual admissions x assumed bags"

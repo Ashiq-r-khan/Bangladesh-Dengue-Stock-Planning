@@ -1,0 +1,4 @@
+level,units,import_bags,ratio,passed
+low,948345.0,2000000,0.474,True
+base,1264460.0,2000000,0.632,True
+high,1896690.0,2000000,0.948,True

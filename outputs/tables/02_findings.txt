@@ -1,0 +1,9 @@
+Source: dengue repo commit 81d3461ebc73ebfd0a522b785c9bc2fccc005e60, downloaded 2026-12-26.
+Admissions: 1560 division weeks, 195 weeks from 2023-01-01 to 2026-09-20, 119 adjusted in the source.
+Ensemble forecasts: 2912 past rows covering 2025 and 2026 at horizons 1 to 4, 32 future rows.
+National admissions 592,614, division table 591,809, difference 805.
+Difference by year (national minus divisions): 2023: +791, 2024: +21, 2025: -3, 2026: -4.
+2023: 791 admissions that the dengue repo logs as unassigned after repair.
+2024 to 2026: 18 weeks where the division chart and the national count differ, largest 1.92% of the week, net +14.
+Division totals equal the dengue repo for every year and division, so division figures are used and the difference is not spread across divisions.
+Population: BBS Census 2022 preliminary report, enumerated counts.

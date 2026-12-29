@@ -1,0 +1,121 @@
+# Step 1. Every number in the method has a line here. Sources opened 26 Dec 2026.
+# kind: sourced | derived | assumed | simulated. checked: true only after the source was opened and the number seen (or, for derived, recomputed).
+sources:
+  dghs_2018: https://www.rcmc.com.bd/wp-content/uploads/2019/01/Dengue-Guideline-2018-.pdf
+  dghs_pocket: https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-dghs/2024/12/9bef3ce862c94ba7a65a6f76eb252d35.pdf
+  sarker_2023: https://pmc.ncbi.nlm.nih.gov/articles/PMC10723663/
+  new_age_2026: https://www.newagebd.net/post/miscellany/317744/saline-shortage-hits-rmch-patients-hard
+  daily_star_import: https://www.thedailystar.net/health/disease/news/tackling-dengue-govt-buy-2m-bags-iv-fluids-india-3423096
+  daily_star_repellent: https://www.thedailystar.net/business/economy/news/mosquito-coils-sprays-nets-see-rising-demand-3366001
+  dhaka_tribune_2023: https://www.dhakatribune.com/bangladesh/313816/mosquito-repellent-prices-soar-amid-dengue-spike
+  coil_survey: https://www.banglajol.info/index.php/BPJ/article/view/71159/47789
+  ors_listing_2026: online shop listing, checked December 2026
+  ors_product_page: ORS product page, checked December 2026
+  bbs_prelim_2022: https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-bbs/2024/12/d9d2c443940a4f1fb6045854688eb6db.pdf
+  tbs_2020: https://www.tbsnews.net/feature/panorama/how-much-do-we-spend-our-war-against-mosquitoes-128920
+  dhaka_tribune_2021: https://www.dhakatribune.com/business/254141/demand-for-mosquito-repellent-rises-as-dengue
+  coil_listing_a_2026: online shop listing, checked December 2026
+  coil_listing_b_2026: online shop listing, checked December 2026
+  dengue_repo: https://github.com/Ashiq-r-khan/Bangladesh-Dengue-Forecasting-Analysis
+
+clinical:
+  adult_weight: {value: 60, unit: kg, kind: sourced, source: dghs_2018, checked: true, note: "ideal body weight row used by the plan. Many patients are younger or children, so per admission volumes may be high"}
+  maintenance_ml_60kg: {value: 2300, unit: ml per day, kind: sourced, source: dghs_2018, checked: true}
+  deficit_5pct_ml_per_kg: {value: 50, unit: ml per kg up to 50 kg, kind: sourced, source: dghs_2018, checked: true, note: "the rule says up to 50 kg, but the guideline table gives 5300 ml at 60 kg, which is 2300 + 60 x 50. The plan follows the table"}
+  fluid_ml_per_adult_48h: {value: 5300, unit: ml, kind: sourced, source: dghs_2018, checked: true, note: "M+5% deficit over the 48 hour critical phase. The guideline counts oral and IV fluid together"}
+  length_of_stay: {value: 6.63, unit: days, kind: sourced, source: sarker_2023, checked: true}
+  severe_share: {value: 0.126, unit: share of admissions, kind: sourced, source: sarker_2023, checked: true, note: "DHF or DSS, 38 of 302 patients, four Dhaka hospitals"}
+  icu_share: {value: 0.04, unit: share of admissions, kind: sourced, source: sarker_2023, checked: true, note: "12 of 302 patients. Not used by any formula so far"}
+
+forecast:
+  horizon_weeks: {value: 4, unit: weeks, kind: sourced, source: dengue_repo, checked: true}
+  interval_low_quantile: {value: 0.10, unit: quantile, kind: sourced, source: dengue_repo, checked: true, note: "lower_80 column. Seen in the local copy of the forecast code. Ensemble bound is the median of the four members that give a range, not an exact ensemble quantile"}
+  point_quantile: {value: 0.50, unit: quantile, kind: sourced, source: dengue_repo, checked: true, note: "P50 is the forecast column. XGBoost and negative binomial give the 0.5 quantile. The ensemble value is the median of five point forecasts, so it only approximates P50"}
+  interval_high_quantile: {value: 0.90, unit: quantile, kind: sourced, source: dengue_repo, checked: true, note: "upper_80 column, same basis as the low bound"}
+  settings_year: {value: 2025, unit: year, kind: sourced, source: dengue_repo, checked: true}
+  test_year: {value: 2026, unit: year, kind: sourced, source: dengue_repo, checked: true, note: "partial year, series ends the week of 20 Sep 2026"}
+
+saline:
+  bag_size: {value: 1000, unit: ml, kind: sourced, source: new_age_2026, checked: true}
+  bags_per_admission: {low: 3, base: 4, high: 6, unit: bags, kind: assumed, source: assumed, checked: false, note: "Plan values, anchored on dghs_2018 but not computed from it. 5300 ml is 5.3 bags of oral plus IV, so base 4 means about three quarters given IV. High allows for longer or 7 to 10% deficit treatment in severe cases"}
+  import_2023: {value: 2000000, unit: bags, kind: sourced, source: daily_star_import, checked: true, note: "1.2m sodium chloride and 0.8m glucose saline, decision of Sep 2023 for a market wide shortage. Not a measure of dengue use alone. Check value only, never used to tune"}
+  import_match_factor: {value: 10, unit: times, kind: assumed, source: assumed, checked: false, note: "Ashik, 26 Dec 2026: 2023 demand passes if low, base and high are within this factor of the import, the same order of magnitude. Set before demand was computed"}
+
+ors:
+  outpatient_multiplier: {low: 3, base: 5, high: 10, unit: outpatients per admission, kind: assumed, source: assumed, checked: false, note: "plan values. DGHS counts admissions only"}
+  home_fluid_ml_per_day: {value: 2500, unit: ml, kind: sourced, source: dghs_pocket, checked: true, note: "all fluids for an average adult, 8 to 10 glasses, ORS is one option among several"}
+  sachet_volume_ml: {value: 500, unit: ml, kind: sourced, source: ors_product_page, checked: true, note: "product page: disperse the sachet in 500 mL of water"}
+  sachets_per_patient: {low: 4, base: 10, high: 15, unit: sachets, kind: assumed, source: assumed, checked: false, note: "1, 2 and 3 sachets a day over 4, 5 and 5 days. 3 a day is 1500 of the 2500 ml. The guideline gives a 2 to 7 day febrile phase but no sachet count"}
+  discharge_lag_weeks: {value: 1, unit: weeks, kind: derived, source: sarker_2023, checked: true, note: "stay of 6.63 days rounds to 1 week"}
+
+repellent:
+  household_size:
+    value: 4.0
+    by_division: {Barishal: 4.1, Chattogram: 4.4, Dhaka: 3.8, Khulna: 3.9, Mymensingh: 4.0, Rajshahi: 3.8, Rangpur: 3.9, Sylhet: 5.0}
+    unit: persons
+    kind: sourced
+    source: bbs_prelim_2022
+    checked: true
+    note: "preliminary report. Households per division = population / size, with population from census_2022_division.csv in the dengue repo (BBS preliminary report)"
+  coil_market_value: {value: 14800000000, unit: Tk per year, kind: sourced, source: tbs_2020, checked: true, note: "Tk 1,480 crore for coils, an industry insider quoted 6 Sep 2020. dhaka_tribune_2021 repeats it, probably the same industry figure, and in the same article puts all repellents above only Tk 600 crore, which sits oddly with the coil figure. Value basis, retail or trade, is not stated"}
+  coil_market_year: {value: 2020, unit: year, kind: sourced, source: tbs_2020, checked: true}
+  reported_market_growth: {low: 0.18, base: 0.19, high: 0.20, unit: share per year, kind: sourced, source: tbs_2020, checked: true, note: "all repellents, value growth for the few years before 2020. base is the midpoint"}
+  market_growth_since_2020: {low: 0.0, base: 0.095, high: 0.19, unit: share per year, kind: assumed, source: assumed, checked: false, note: "extrapolated, no published figure after 2020 was found. low: no growth in value. high: the reported midpoint continues. base: half way"}
+  regular_price: {value: 85, unit: Tk per unit, kind: sourced, source: coil_listing_a_2026, checked: true, note: "10 coil packet listed in Dec 2026, also Tk 85 at coil_listing_b_2026. Not an outbreak price. dhaka_tribune_2021 gives most coils Tk 50 to 80 in Aug 2021, up Tk 5 to 10 on 2020"}
+  market_reference_year: {value: 2025, unit: year, kind: assumed, source: assumed, checked: false, note: "one baseline for all demand years, set on the settings year. The 2026 price is used for 2025"}
+  market_mean_uplift: {value: 1.2, unit: times baseline, kind: derived, source: dengue_repo, checked: true, note: "mean base uplift over 2025 actual admissions. The market value includes outbreak sales, so it is divided out of the baseline to avoid counting uplift twice"}
+  unit_coils: {value: 10, unit: coils per unit, kind: assumed, source: assumed, checked: false, note: "one repellent unit is one coil packet. Aerosol and vaporiser are not modelled"}
+  coil_user_share: {low: 0.5, base: 0.6, high: 0.75, unit: share of households, kind: assumed, source: assumed, checked: false, note: "not used by any formula, kept for the rejected survey alternative. coil_survey (130 people, mostly young and urban) reports 68% use a repellent and coil is the main type"}
+  coils_per_user_week: {value: 5, unit: coils per week, kind: derived, source: coil_survey, checked: false, note: "not used by any formula, kept for the rejected survey alternative. two readings in the same survey table. Uses per week (44% 0 to 4, 52% 5 to 9, 5% 10 or more) give about 5. Coils used per day (130 answers, mean 1.4) give about 9.8 a week. Base keeps 5, the 9.8 reading set the high of the rejected survey reading"}
+  baseline_weekly_rate: {low: 0.068, base: 0.107, high: 0.162, unit: units per household per week, kind: simulated, source: assumed, checked: false, note: "PROPOSAL for Ashik. rate = coil_market_value x (1 + market_growth_since_2020) ^ (2025 - 2020) / regular_price / households (41.0m) / 52 / market_mean_uplift. Rejected alternative: the coil survey reading 0.15, 0.30, 0.60 (share of households x coils a week / 10), because survey users are mostly young and urban and it implies a market several times the published one"}
+  uplift_cap: {low: 1.4, base: 2, high: 3, unit: times normal, kind: derived, source: daily_star_repellent, checked: true, note: "checked covers base only: sales of anti-mosquito products more than doubled at Dhaka markets. low and high are judgement. Same article: one retail chain up 40% on the previous month (anti-mosquito and insect products), a manufacturer 5 to 7%, coils in villages about 10%. One shop: spray cans 6 to 18 or 20 a week, coil packets about 3.5 times"}
+  uplift_slope: {low: 0.5, base: 1.0, high: 2.0, unit: uplift per unit case growth, kind: assumed, source: assumed, checked: false, note: "uplift = min(cap, 1 + slope x max(0, growth)). At base, doubled cases give the doubled sales cap"}
+  growth_window_weeks: {value: 4, unit: weeks, kind: assumed, source: assumed, checked: false, note: "plan definition. growth in week t = admissions of t / mean of the 4 weeks before t, minus 1. A forecast estimates the same quantity: observed weeks up to the origin, P50 forecasts for later weeks before t"}
+  growth_base_floor: {value: 10, unit: admissions per week, kind: assumed, source: assumed, checked: false, note: "assumed modelling choice. The base is never taken below this, so a jump from 0 to 3 admissions in a small division gives no uplift"}
+
+inventory:
+  service_level: {value: 0.95, unit: share, kind: assumed, source: assumed, checked: false}
+  service_z: {value: 1.65, unit: z score, kind: derived, source: normal distribution, checked: true, note: "1.645 rounded as in the plan"}
+  p90_z: {value: 1.28, unit: z score, kind: derived, source: normal distribution, checked: true}
+  lead_time: {low: 1, base: 1, high: 2, unit: weeks, kind: simulated, source: assumed, checked: false, note: "plan says 1 to 2 weeks. 2 is the stress case"}
+  review_period: {value: 1, unit: weeks, kind: simulated, source: assumed, checked: false, note: "decided in the plan. Orders are weekly and the protection period is lead time + review period, L + R"}
+  opening_stock: {low: 1, base: 2, high: 3, unit: weeks of demand, kind: simulated, source: assumed, checked: false, note: "same for all four ordering rules. Starting stock = this many weeks of that level's own demand (plan decision 13)"}
+  supply_capacity: {low: 0.6, base: 0.8, high: 1.0, unit: share of national need available, kind: simulated, source: assumed, checked: false, note: "current plan for the order week of 27 September 2026 only (plan decision 32): supply is this share of that week's total need, per product, rule, lead time and level. Never used together with the peak week cap"}
+
+  error_window_orders: {value: 52, unit: orders, kind: assumed, source: assumed, checked: false, note: "plan decision 5. Error based safety stock uses the last 52 orders whose full outcome was known at the order week"}
+  error_min_orders: {value: 26, unit: orders, kind: assumed, source: assumed, checked: false, note: "plan decision 5. Fewer than this and safety stock stays missing"}
+  opening_stock_window_weeks: {value: 4, unit: weeks, kind: assumed, source: assumed, checked: false, note: "plan decision 13. Starting stock = opening_stock base x mean demand of this many weeks before the year starts"}
+
+scoring:
+  stockout_threshold: {value: 0.5, unit: units, kind: assumed, source: assumed, checked: false, note: "plan decision 19. A division week more than this short is a stockout week"}
+  small_fill_gap: {value: 0.01, unit: share, kind: assumed, source: assumed, checked: false, note: "plan decision 26. A fill rate gap below this is described as small"}
+  match_tolerance: {value: 0.005, unit: share of reference stock, kind: assumed, source: assumed, checked: false, note: "plan decision 17"}
+  match_z_max: {value: 30, unit: z score, kind: assumed, source: assumed, checked: false, note: "plan decision 17. Matching searches z between 0 and this"}
+  z_curve: {value: [0, 0.5, 1, 1.65, 2.5, 3.5, 5, 7, 10, 14, 20, 30], unit: z score, kind: assumed, source: assumed, checked: false, note: "plan decision 17"}
+  affected_weeks:
+    value:
+      1: [2025-04-06, 2025-04-13, 2025-06-15, 2025-06-22, 2025-07-13, 2025-07-20, 2025-07-27]
+      2: [2025-04-06, 2025-04-13, 2025-04-20, 2025-06-15, 2025-06-22, 2025-06-29, 2025-07-13, 2025-07-20, 2025-07-27, 2025-08-03]
+    unit: demand weeks by lead time
+    kind: derived
+    source: dengue_repo
+    checked: true
+    note: "plan decision 8. Demand weeks reached by orders that used an incomplete 2024 week as last year's value"
+
+  in_season_months: {value: {June to September: [6, 9], July to September: [7, 9]}, unit: first and last month of the week start, kind: assumed, source: assumed, checked: false, note: "plan decision 29. Diagnostic added after scoring, decides nothing"}
+  concentration_top_weeks: {value: 3, unit: weeks, kind: assumed, source: assumed, checked: false, note: "added after scoring with the step 6 review. Share of the saved units that falls in this many weeks, decides nothing"}
+
+cost:
+  saline_mrp: {value: 91, unit: Tk per bag, kind: sourced, source: new_age_2026, checked: true}
+  saline_shortage_price: {value: 120, unit: Tk per bag, kind: sourced, source: new_age_2026, checked: true, note: "one patient relative's report of one pharmacy"}
+  ors_price: {value: 6, unit: Tk per sachet, kind: sourced, source: ors_listing_2026, checked: true, note: "listed MRP of one 10.5 g ORS sachet, selling at Tk 5.42"}
+  repellent_price: {low: 50, base: 85, high: 140, unit: Tk per unit, kind: derived, source: coil_listing_a_2026, checked: true, note: "cost only. base: regular 10 coil packet, two online grocery listings of one branded product, Dec 2026. low: lower end of most coils Tk 50 to 80 in dhaka_tribune_2021. high: judgement inside the 2023 outbreak range in dhaka_tribune_2023"}
+  shortage_premium: {low: 0.2, base: 0.32, high: 0.5, unit: share of unit price, kind: derived, source: new_age_2026, checked: true, note: "checked covers base only, (120 - 91) / 91 for saline. Using it for ORS and repellent, and low and high, are judgement"}
+  holding_rate: {low: 0.0025, base: 0.005, high: 0.01, unit: share of unit price per week, kind: simulated, source: assumed, checked: false, note: "about 13%, 26% and 52% a year"}
+
+scenarios:
+  outbreak_2023_size: {by_year: {2025: 3.075, 2026: 2.760}, unit: scale factor, kind: derived, source: dengue_repo, checked: true, note: "2023 total over the same weeks / the year total, from the admissions table: 316115 / 102791 for the 52 weeks of 2025, 198562 / 71953 for the first 39 weeks of 2026. Used by two tests: missed_outbreak scales admissions only, fixed_supply scales admissions and forecasts and caps weekly national supply"}
+  missed_outbreak: {value: admissions only, unit: what is scaled, kind: assumed, source: assumed, checked: false, note: "plan decision 9. Forecasts stay as made, so the test is one sided by design"}
+  fixed_supply: {value: unscaled peak week, unit: weekly national supply cap, kind: assumed, source: assumed, checked: false, note: "plan decision 9. Admissions and forecasts are both scaled, weekly national supply stays capped at that year's unscaled peak week of demand. Runs in step 7"}
+  repeat_last_week_lag_weeks: {value: 1, unit: weeks, kind: assumed, source: assumed, checked: false, note: "latest week observed at ordering time, for the repeat last week rule"}
+  same_week_lag_weeks: {value: 52, unit: weeks, kind: assumed, source: assumed, checked: false, note: "lag for the same week last year rule"}

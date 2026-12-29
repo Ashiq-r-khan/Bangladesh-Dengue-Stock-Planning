@@ -1,0 +1,10 @@
+Inventory simulation. 44,928 weekly rows. Each year starts from 2 weeks of that level's own mean demand with nothing on order. Stock, lead times and sales are simulated, units may be fractional, unmet demand is lost. Nothing is scored here.
+forecast_rmse is not run for 2025, it lacks error history for about half of that year.
+Forecast horizons filled from the last available one of the same origin: lead 1, order weeks 2026-09-20; lead 2, order weeks 2026-09-13, 2026-09-20. Those orders arrive after 2026-09-20. Column used_filled_forecast in 05_current_plan.csv marks the rows that rest on them.
+Current plan, forecast_range, base, order week 2026-09-27, national totals from simulated stock carried forward. No demand is served that week:
+  lead 1, ors: on hand 1,378,118, on order 0, reorder point 2,491,729, order 1,113,611 sachets, 8 of 8 divisions flagged order now
+  lead 1, repellent: on hand 10,702,054, on order 0, reorder point 16,911,883, order 6,209,829 coil packets, 8 of 8 divisions flagged order now
+  lead 1, saline: on hand 102,149, on order 0, reorder point 173,730, order 71,581 bags, 8 of 8 divisions flagged order now
+  lead 2, ors: on hand 1,848,827, on order 344,592, reorder point 3,708,560, order 1,515,141 sachets, 8 of 8 divisions flagged order now
+  lead 2, repellent: on hand 11,386,731, on order 6,581,716, reorder point 23,607,690, order 5,639,243 coil packets, 8 of 8 divisions flagged order now
+  lead 2, saline: on hand 130,207, on order 28,949, reorder point 254,422, order 95,267 bags, 8 of 8 divisions flagged order now

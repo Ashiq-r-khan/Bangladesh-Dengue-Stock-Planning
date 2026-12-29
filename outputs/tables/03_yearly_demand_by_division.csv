@@ -1,0 +1,289 @@
+epi_year,division,product,level,units,unit,basis
+2023,Barishal,ors,base,2190580.0,sachets,assumption based
+2023,Barishal,ors,high,6025320.0,sachets,assumption based
+2023,Barishal,ors,low,584024.0,sachets,assumption based
+2023,Barishal,repellent,base,13442904.0,coil packets,simulated
+2023,Barishal,repellent,high,23446496.0,coil packets,simulated
+2023,Barishal,repellent,low,7795758.0,coil packets,simulated
+2023,Barishal,saline,base,146108.0,bags,actual admissions x assumed bags
+2023,Barishal,saline,high,219162.0,bags,actual admissions x assumed bags
+2023,Barishal,saline,low,109581.0,bags,actual admissions x assumed bags
+2023,Chattogram,ors,base,2610930.0,sachets,assumption based
+2023,Chattogram,ors,high,7182045.0,sachets,assumption based
+2023,Chattogram,ors,low,696036.0,sachets,assumption based
+2023,Chattogram,repellent,base,46753490.0,coil packets,simulated
+2023,Chattogram,repellent,high,82893752.0,coil packets,simulated
+2023,Chattogram,repellent,low,26760792.0,coil packets,simulated
+2023,Chattogram,saline,base,174184.0,bags,actual admissions x assumed bags
+2023,Chattogram,saline,high,261276.0,bags,actual admissions x assumed bags
+2023,Chattogram,saline,low,130638.0,bags,actual admissions x assumed bags
+2023,Dhaka,ors,base,10131890.0,sachets,assumption based
+2023,Dhaka,ors,high,27865935.0,sachets,assumption based
+2023,Dhaka,ors,low,2701492.0,sachets,assumption based
+2023,Dhaka,repellent,base,78225164.0,coil packets,simulated
+2023,Dhaka,repellent,high,146390650.0,coil packets,simulated
+2023,Dhaka,repellent,low,42896358.0,coil packets,simulated
+2023,Dhaka,saline,base,676028.0,bags,actual admissions x assumed bags
+2023,Dhaka,saline,high,1014042.0,bags,actual admissions x assumed bags
+2023,Dhaka,saline,low,507021.0,bags,actual admissions x assumed bags
+2023,Khulna,ors,base,2014060.0,sachets,assumption based
+2023,Khulna,ors,high,5539665.0,sachets,assumption based
+2023,Khulna,ors,low,536976.0,sachets,assumption based
+2023,Khulna,repellent,base,26781099.0,coil packets,simulated
+2023,Khulna,repellent,high,46368058.0,coil packets,simulated
+2023,Khulna,repellent,low,15654589.0,coil packets,simulated
+2023,Khulna,saline,base,134324.0,bags,actual admissions x assumed bags
+2023,Khulna,saline,high,201486.0,bags,actual admissions x assumed bags
+2023,Khulna,saline,low,100743.0,bags,actual admissions x assumed bags
+2023,Mymensingh,ors,base,459940.0,sachets,assumption based
+2023,Mymensingh,ors,high,1265310.0,sachets,assumption based
+2023,Mymensingh,ors,low,122600.0,sachets,assumption based
+2023,Mymensingh,repellent,base,17361263.0,coil packets,simulated
+2023,Mymensingh,repellent,high,28804185.0,coil packets,simulated
+2023,Mymensingh,repellent,low,10421533.0,coil packets,simulated
+2023,Mymensingh,saline,base,30692.0,bags,actual admissions x assumed bags
+2023,Mymensingh,saline,high,46038.0,bags,actual admissions x assumed bags
+2023,Mymensingh,saline,low,23019.0,bags,actual admissions x assumed bags
+2023,Rajshahi,ors,base,1129920.0,sachets,assumption based
+2023,Rajshahi,ors,high,3107880.0,sachets,assumption based
+2023,Rajshahi,ors,low,301248.0,sachets,assumption based
+2023,Rajshahi,repellent,base,31849853.0,coil packets,simulated
+2023,Rajshahi,repellent,high,54793638.0,coil packets,simulated
+2023,Rajshahi,repellent,low,18679536.0,coil packets,simulated
+2023,Rajshahi,saline,base,75360.0,bags,actual admissions x assumed bags
+2023,Rajshahi,saline,high,113040.0,bags,actual admissions x assumed bags
+2023,Rajshahi,saline,low,56520.0,bags,actual admissions x assumed bags
+2023,Rangpur,ors,base,332780.0,sachets,assumption based
+2023,Rangpur,ors,high,915270.0,sachets,assumption based
+2023,Rangpur,ors,low,88728.0,sachets,assumption based
+2023,Rangpur,repellent,base,25441515.0,coil packets,simulated
+2023,Rangpur,repellent,high,41924323.0,coil packets,simulated
+2023,Rangpur,repellent,low,15330902.0,coil packets,simulated
+2023,Rangpur,saline,base,22192.0,bags,actual admissions x assumed bags
+2023,Rangpur,saline,high,33288.0,bags,actual admissions x assumed bags
+2023,Rangpur,saline,low,16644.0,bags,actual admissions x assumed bags
+2023,Sylhet,ors,base,83540.0,sachets,assumption based
+2023,Sylhet,ors,high,229785.0,sachets,assumption based
+2023,Sylhet,ors,low,22272.0,sachets,assumption based
+2023,Sylhet,repellent,base,12280861.0,coil packets,simulated
+2023,Sylhet,repellent,high,20025487.0,coil packets,simulated
+2023,Sylhet,repellent,low,7459087.0,coil packets,simulated
+2023,Sylhet,saline,base,5572.0,bags,actual admissions x assumed bags
+2023,Sylhet,saline,high,8358.0,bags,actual admissions x assumed bags
+2023,Sylhet,saline,low,4179.0,bags,actual admissions x assumed bags
+2024,Barishal,ors,base,523240.0,sachets,assumption based
+2024,Barishal,ors,high,1439010.0,sachets,assumption based
+2024,Barishal,ors,low,139520.0,sachets,assumption based
+2024,Barishal,repellent,base,15338663.0,coil packets,simulated
+2024,Barishal,repellent,high,27748663.0,coil packets,simulated
+2024,Barishal,repellent,low,8724203.0,coil packets,simulated
+2024,Barishal,saline,base,34888.0,bags,actual admissions x assumed bags
+2024,Barishal,saline,high,52332.0,bags,actual admissions x assumed bags
+2024,Barishal,saline,low,26166.0,bags,actual admissions x assumed bags
+2024,Chattogram,ors,base,925470.0,sachets,assumption based
+2024,Chattogram,ors,high,2544405.0,sachets,assumption based
+2024,Chattogram,ors,low,246860.0,sachets,assumption based
+2024,Chattogram,repellent,base,51783927.0,coil packets,simulated
+2024,Chattogram,repellent,high,93236304.0,coil packets,simulated
+2024,Chattogram,repellent,low,29534776.0,coil packets,simulated
+2024,Chattogram,saline,base,61664.0,bags,actual admissions x assumed bags
+2024,Chattogram,saline,high,92496.0,bags,actual admissions x assumed bags
+2024,Chattogram,saline,low,46248.0,bags,actual admissions x assumed bags
+2024,Dhaka,ors,base,3479870.0,sachets,assumption based
+2024,Dhaka,ors,high,9571230.0,sachets,assumption based
+2024,Dhaka,ors,low,927796.0,sachets,assumption based
+2024,Dhaka,repellent,base,83196807.0,coil packets,simulated
+2024,Dhaka,repellent,high,153905130.0,coil packets,simulated
+2024,Dhaka,repellent,low,46515164.0,coil packets,simulated
+2024,Dhaka,saline,base,232076.0,bags,actual admissions x assumed bags
+2024,Dhaka,saline,high,348114.0,bags,actual admissions x assumed bags
+2024,Dhaka,saline,low,174057.0,bags,actual admissions x assumed bags
+2024,Khulna,ors,base,597760.0,sachets,assumption based
+2024,Khulna,ors,high,1643715.0,sachets,assumption based
+2024,Khulna,ors,low,159416.0,sachets,assumption based
+2024,Khulna,repellent,base,30966961.0,coil packets,simulated
+2024,Khulna,repellent,high,56149164.0,coil packets,simulated
+2024,Khulna,repellent,low,17551722.0,coil packets,simulated
+2024,Khulna,saline,base,39844.0,bags,actual admissions x assumed bags
+2024,Khulna,saline,high,59766.0,bags,actual admissions x assumed bags
+2024,Khulna,saline,low,29883.0,bags,actual admissions x assumed bags
+2024,Mymensingh,ors,base,184610.0,sachets,assumption based
+2024,Mymensingh,ors,high,507465.0,sachets,assumption based
+2024,Mymensingh,ors,low,49252.0,sachets,assumption based
+2024,Mymensingh,repellent,base,20179317.0,coil packets,simulated
+2024,Mymensingh,repellent,high,35356827.0,coil packets,simulated
+2024,Mymensingh,repellent,low,11658223.0,coil packets,simulated
+2024,Mymensingh,saline,base,12296.0,bags,actual admissions x assumed bags
+2024,Mymensingh,saline,high,18444.0,bags,actual admissions x assumed bags
+2024,Mymensingh,saline,low,9222.0,bags,actual admissions x assumed bags
+2024,Rajshahi,ors,base,234880.0,sachets,assumption based
+2024,Rajshahi,ors,high,645795.0,sachets,assumption based
+2024,Rajshahi,ors,low,62648.0,sachets,assumption based
+2024,Rajshahi,repellent,base,35186660.0,coil packets,simulated
+2024,Rajshahi,repellent,high,61426871.0,coil packets,simulated
+2024,Rajshahi,repellent,low,20422669.0,coil packets,simulated
+2024,Rajshahi,saline,base,15652.0,bags,actual admissions x assumed bags
+2024,Rajshahi,saline,high,23478.0,bags,actual admissions x assumed bags
+2024,Rajshahi,saline,low,11739.0,bags,actual admissions x assumed bags
+2024,Rangpur,ors,base,90560.0,sachets,assumption based
+2024,Rangpur,ors,high,248940.0,sachets,assumption based
+2024,Rangpur,ors,low,24160.0,sachets,assumption based
+2024,Rangpur,repellent,base,27646698.0,coil packets,simulated
+2024,Rangpur,repellent,high,45675569.0,coil packets,simulated
+2024,Rangpur,repellent,low,16645740.0,coil packets,simulated
+2024,Rangpur,saline,base,6032.0,bags,actual admissions x assumed bags
+2024,Rangpur,saline,high,9048.0,bags,actual admissions x assumed bags
+2024,Rangpur,saline,low,4524.0,bags,actual admissions x assumed bags
+2024,Sylhet,ors,base,20240.0,sachets,assumption based
+2024,Sylhet,ors,high,55635.0,sachets,assumption based
+2024,Sylhet,ors,low,5400.0,sachets,assumption based
+2024,Sylhet,repellent,base,13147231.0,coil packets,simulated
+2024,Sylhet,repellent,high,21218771.0,coil packets,simulated
+2024,Sylhet,repellent,low,8049538.0,coil packets,simulated
+2024,Sylhet,saline,base,1348.0,bags,actual admissions x assumed bags
+2024,Sylhet,saline,high,2022.0,bags,actual admissions x assumed bags
+2024,Sylhet,saline,low,1011.0,bags,actual admissions x assumed bags
+2025,Barishal,ors,base,1293630.0,sachets,assumption based
+2025,Barishal,ors,high,3557445.0,sachets,assumption based
+2025,Barishal,ors,low,344972.0,sachets,assumption based
+2025,Barishal,repellent,base,15250769.0,coil packets,simulated
+2025,Barishal,repellent,high,27482518.0,coil packets,simulated
+2025,Barishal,repellent,low,8691559.0,coil packets,simulated
+2025,Barishal,saline,base,86240.0,bags,actual admissions x assumed bags
+2025,Barishal,saline,high,129360.0,bags,actual admissions x assumed bags
+2025,Barishal,saline,low,64680.0,bags,actual admissions x assumed bags
+2025,Chattogram,ors,base,900620.0,sachets,assumption based
+2025,Chattogram,ors,high,2477280.0,sachets,assumption based
+2025,Chattogram,ors,low,240104.0,sachets,assumption based
+2025,Chattogram,repellent,base,51634201.0,coil packets,simulated
+2025,Chattogram,repellent,high,92782928.0,coil packets,simulated
+2025,Chattogram,repellent,low,29497503.0,coil packets,simulated
+2025,Chattogram,saline,base,60072.0,bags,actual admissions x assumed bags
+2025,Chattogram,saline,high,90108.0,bags,actual admissions x assumed bags
+2025,Chattogram,saline,low,45054.0,bags,actual admissions x assumed bags
+2025,Dhaka,ors,base,2945650.0,sachets,assumption based
+2025,Dhaka,ors,high,8099850.0,sachets,assumption based
+2025,Dhaka,ors,low,785580.0,sachets,assumption based
+2025,Dhaka,repellent,base,81430527.0,coil packets,simulated
+2025,Dhaka,repellent,high,148556770.0,coil packets,simulated
+2025,Dhaka,repellent,low,46130294.0,coil packets,simulated
+2025,Dhaka,saline,base,196340.0,bags,actual admissions x assumed bags
+2025,Dhaka,saline,high,294510.0,bags,actual admissions x assumed bags
+2025,Dhaka,saline,low,147255.0,bags,actual admissions x assumed bags
+2025,Khulna,ors,base,329350.0,sachets,assumption based
+2025,Khulna,ors,high,905400.0,sachets,assumption based
+2025,Khulna,ors,low,87860.0,sachets,assumption based
+2025,Khulna,repellent,base,28956237.0,coil packets,simulated
+2025,Khulna,repellent,high,50060614.0,coil packets,simulated
+2025,Khulna,repellent,low,16963142.0,coil packets,simulated
+2025,Khulna,saline,base,21940.0,bags,actual admissions x assumed bags
+2025,Khulna,saline,high,32910.0,bags,actual admissions x assumed bags
+2025,Khulna,saline,low,16455.0,bags,actual admissions x assumed bags
+2025,Mymensingh,ors,base,257980.0,sachets,assumption based
+2025,Mymensingh,ors,high,709845.0,sachets,assumption based
+2025,Mymensingh,ors,low,68752.0,sachets,assumption based
+2025,Mymensingh,repellent,base,20462547.0,coil packets,simulated
+2025,Mymensingh,repellent,high,36214460.0,coil packets,simulated
+2025,Mymensingh,repellent,low,11863714.0,coil packets,simulated
+2025,Mymensingh,saline,base,17220.0,bags,actual admissions x assumed bags
+2025,Mymensingh,saline,high,25830.0,bags,actual admissions x assumed bags
+2025,Mymensingh,saline,low,12915.0,bags,actual admissions x assumed bags
+2025,Rajshahi,ors,base,351210.0,sachets,assumption based
+2025,Rajshahi,ors,high,966015.0,sachets,assumption based
+2025,Rajshahi,ors,low,93636.0,sachets,assumption based
+2025,Rajshahi,repellent,base,33913989.0,coil packets,simulated
+2025,Rajshahi,repellent,high,57573176.0,coil packets,simulated
+2025,Rajshahi,repellent,low,20122147.0,coil packets,simulated
+2025,Rajshahi,saline,base,23424.0,bags,actual admissions x assumed bags
+2025,Rajshahi,saline,high,35136.0,bags,actual admissions x assumed bags
+2025,Rajshahi,saline,low,17568.0,bags,actual admissions x assumed bags
+2025,Rangpur,ors,base,63410.0,sachets,assumption based
+2025,Rangpur,ors,high,174390.0,sachets,assumption based
+2025,Rangpur,ors,low,16908.0,sachets,assumption based
+2025,Rangpur,repellent,base,28849350.0,coil packets,simulated
+2025,Rangpur,repellent,high,49317246.0,coil packets,simulated
+2025,Rangpur,repellent,low,17085892.0,coil packets,simulated
+2025,Rangpur,saline,base,4228.0,bags,actual admissions x assumed bags
+2025,Rangpur,saline,high,6342.0,bags,actual admissions x assumed bags
+2025,Rangpur,saline,low,3171.0,bags,actual admissions x assumed bags
+2025,Sylhet,ors,base,25480.0,sachets,assumption based
+2025,Sylhet,ors,high,70095.0,sachets,assumption based
+2025,Sylhet,ors,low,6792.0,sachets,assumption based
+2025,Sylhet,repellent,base,13384951.0,coil packets,simulated
+2025,Sylhet,repellent,high,21938596.0,coil packets,simulated
+2025,Sylhet,repellent,low,8150087.0,coil packets,simulated
+2025,Sylhet,saline,base,1700.0,bags,actual admissions x assumed bags
+2025,Sylhet,saline,high,2550.0,bags,actual admissions x assumed bags
+2025,Sylhet,saline,low,1275.0,bags,actual admissions x assumed bags
+2026,Barishal,ors,base,569080.0,sachets,assumption based
+2026,Barishal,ors,high,1578120.0,sachets,assumption based
+2026,Barishal,ors,low,150352.0,sachets,assumption based
+2026,Barishal,repellent,base,12379724.0,coil packets,simulated
+2026,Barishal,repellent,high,23463231.0,coil packets,simulated
+2026,Barishal,repellent,low,6786293.0,coil packets,simulated
+2026,Barishal,saline,base,38640.0,bags,actual admissions x assumed bags
+2026,Barishal,saline,high,57960.0,bags,actual admissions x assumed bags
+2026,Barishal,saline,low,28980.0,bags,actual admissions x assumed bags
+2026,Chattogram,ors,base,621800.0,sachets,assumption based
+2026,Chattogram,ors,high,1730775.0,sachets,assumption based
+2026,Chattogram,ors,low,163592.0,sachets,assumption based
+2026,Chattogram,repellent,base,42123499.0,coil packets,simulated
+2026,Chattogram,repellent,high,79876008.0,coil packets,simulated
+2026,Chattogram,repellent,low,23171162.0,coil packets,simulated
+2026,Chattogram,saline,base,42564.0,bags,actual admissions x assumed bags
+2026,Chattogram,saline,high,63846.0,bags,actual admissions x assumed bags
+2026,Chattogram,saline,low,31923.0,bags,actual admissions x assumed bags
+2026,Dhaka,ors,base,1698020.0,sachets,assumption based
+2026,Dhaka,ors,high,4720680.0,sachets,assumption based
+2026,Dhaka,ors,low,447352.0,sachets,assumption based
+2026,Dhaka,repellent,base,66270864.0,coil packets,simulated
+2026,Dhaka,repellent,high,127157221.0,coil packets,simulated
+2026,Dhaka,repellent,low,36072488.0,coil packets,simulated
+2026,Dhaka,saline,base,115928.0,bags,actual admissions x assumed bags
+2026,Dhaka,saline,high,173892.0,bags,actual admissions x assumed bags
+2026,Dhaka,saline,low,86946.0,bags,actual admissions x assumed bags
+2026,Khulna,ors,base,686830.0,sachets,assumption based
+2026,Khulna,ors,high,1910895.0,sachets,assumption based
+2026,Khulna,ors,low,180796.0,sachets,assumption based
+2026,Khulna,repellent,base,25462428.0,coil packets,simulated
+2026,Khulna,repellent,high,48886217.0,coil packets,simulated
+2026,Khulna,repellent,low,13829903.0,coil packets,simulated
+2026,Khulna,saline,base,46968.0,bags,actual admissions x assumed bags
+2026,Khulna,saline,high,70452.0,bags,actual admissions x assumed bags
+2026,Khulna,saline,low,35226.0,bags,actual admissions x assumed bags
+2026,Mymensingh,ors,base,233820.0,sachets,assumption based
+2026,Mymensingh,ors,high,649830.0,sachets,assumption based
+2026,Mymensingh,ors,low,61624.0,sachets,assumption based
+2026,Mymensingh,repellent,base,16400864.0,coil packets,simulated
+2026,Mymensingh,repellent,high,30352254.0,coil packets,simulated
+2026,Mymensingh,repellent,low,9162559.0,coil packets,simulated
+2026,Mymensingh,saline,base,15952.0,bags,actual admissions x assumed bags
+2026,Mymensingh,saline,high,23928.0,bags,actual admissions x assumed bags
+2026,Mymensingh,saline,low,11964.0,bags,actual admissions x assumed bags
+2026,Rajshahi,ors,base,259110.0,sachets,assumption based
+2026,Rajshahi,ors,high,721740.0,sachets,assumption based
+2026,Rajshahi,ors,low,68116.0,sachets,assumption based
+2026,Rajshahi,repellent,base,29502125.0,coil packets,simulated
+2026,Rajshahi,repellent,high,55493798.0,coil packets,simulated
+2026,Rajshahi,repellent,low,16214325.0,coil packets,simulated
+2026,Rajshahi,saline,base,17764.0,bags,actual admissions x assumed bags
+2026,Rajshahi,saline,high,26646.0,bags,actual admissions x assumed bags
+2026,Rajshahi,saline,low,13323.0,bags,actual admissions x assumed bags
+2026,Rangpur,ors,base,125850.0,sachets,assumption based
+2026,Rangpur,ors,high,351075.0,sachets,assumption based
+2026,Rangpur,ors,low,33028.0,sachets,assumption based
+2026,Rangpur,repellent,base,22512097.0,coil packets,simulated
+2026,Rangpur,repellent,high,39637723.0,coil packets,simulated
+2026,Rangpur,repellent,low,12987570.0,coil packets,simulated
+2026,Rangpur,saline,base,8656.0,bags,actual admissions x assumed bags
+2026,Rangpur,saline,high,12984.0,bags,actual admissions x assumed bags
+2026,Rangpur,saline,low,6492.0,bags,actual admissions x assumed bags
+2026,Sylhet,ors,base,19610.0,sachets,assumption based
+2026,Sylhet,ors,high,54540.0,sachets,assumption based
+2026,Sylhet,ors,low,5164.0,sachets,assumption based
+2026,Sylhet,repellent,base,10301628.0,coil packets,simulated
+2026,Sylhet,repellent,high,17250063.0,coil packets,simulated
+2026,Sylhet,repellent,low,6184853.0,coil packets,simulated
+2026,Sylhet,saline,base,1340.0,bags,actual admissions x assumed bags
+2026,Sylhet,saline,high,2010.0,bags,actual admissions x assumed bags
+2026,Sylhet,saline,low,1005.0,bags,actual admissions x assumed bags

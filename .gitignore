@@ -1,0 +1,20 @@
+.claude/
+graphify-out/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+*.duckdb
+*.duckdb.wal
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/download_manifest.csv
+dashboard/_work/
+dashboard/Dengue Stock Planning Dashboard/
+_build/
+*.pbip
+*.Report/
+*.SemanticModel/
+.pbi/
+CLAUDE.md
+dengue-stock-planning-plan.md

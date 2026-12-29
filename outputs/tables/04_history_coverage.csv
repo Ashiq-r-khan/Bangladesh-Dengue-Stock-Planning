@@ -1,0 +1,17 @@
+rule,lead_time,epi_year,order_weeks,short_history,filled_horizon
+forecast_range,1,2025,52,0,0
+forecast_range,1,2026,40,0,1
+forecast_range,2,2025,52,0,0
+forecast_range,2,2026,40,0,2
+forecast_rmse,1,2025,52,27,0
+forecast_rmse,1,2026,40,0,1
+forecast_rmse,2,2025,52,28,0
+forecast_rmse,2,2026,40,0,2
+repeat_last_week,1,2025,52,0,0
+repeat_last_week,1,2026,40,0,0
+repeat_last_week,2,2025,52,0,0
+repeat_last_week,2,2026,40,0,0
+same_week_last_year,1,2025,52,0,0
+same_week_last_year,1,2026,40,0,0
+same_week_last_year,2,2025,52,0,0
+same_week_last_year,2,2026,40,0,0

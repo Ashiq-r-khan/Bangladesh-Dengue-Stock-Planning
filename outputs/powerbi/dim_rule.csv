@@ -1,0 +1,5 @@
+rule,rule_label,rule_type,rule_order
+forecast_range,"Forecast, range buffer",forecast,1
+forecast_rmse,"Forecast, past error buffer",forecast,2
+repeat_last_week,Repeat last week,simple,3
+same_week_last_year,Same week last year,simple,4

@@ -1,0 +1,13 @@
+epi_year,lead_time,product,rule,national_cap,basis
+2025,1,ors,forecast_range,403910.0,"simulated stock, lead times and sales"
+2025,1,repellent,forecast_range,7858877.8793,"simulated stock, lead times and sales"
+2025,1,saline,forecast_range,27340.0,"simulated stock, lead times and sales"
+2025,2,ors,forecast_range,403910.0,"simulated stock, lead times and sales"
+2025,2,repellent,forecast_range,7858877.8793,"simulated stock, lead times and sales"
+2025,2,saline,forecast_range,27340.0,"simulated stock, lead times and sales"
+2026,1,ors,forecast_range,658880.0,"simulated stock, lead times and sales"
+2026,1,repellent,forecast_range,8190695.6404,"simulated stock, lead times and sales"
+2026,1,saline,forecast_range,44628.0,"simulated stock, lead times and sales"
+2026,2,ors,forecast_range,658880.0,"simulated stock, lead times and sales"
+2026,2,repellent,forecast_range,8190695.6404,"simulated stock, lead times and sales"
+2026,2,saline,forecast_range,44628.0,"simulated stock, lead times and sales"

@@ -1,0 +1,37 @@
+epi_year,product,level,units,division_weeks,unit,basis
+2023,ors,base,18953640.0,408,sachets,assumption based
+2023,ors,high,52131210.0,408,sachets,assumption based
+2023,ors,low,5053376.0,408,sachets,assumption based
+2023,repellent,base,252136150.0,384,coil packets,simulated
+2023,repellent,high,444646588.0,384,coil packets,simulated
+2023,repellent,low,144998555.0,384,coil packets,simulated
+2023,saline,base,1264460.0,416,bags,actual admissions x assumed bags
+2023,saline,high,1896690.0,416,bags,actual admissions x assumed bags
+2023,saline,low,948345.0,416,bags,actual admissions x assumed bags
+2024,ors,base,6056630.0,416,sachets,assumption based
+2024,ors,high,16656195.0,416,sachets,assumption based
+2024,ors,low,1615052.0,416,sachets,assumption based
+2024,repellent,base,277446264.0,416,coil packets,simulated
+2024,repellent,high,494717299.0,416,coil packets,simulated
+2024,repellent,low,159102034.0,416,coil packets,simulated
+2024,saline,base,403800.0,416,bags,actual admissions x assumed bags
+2024,saline,high,605700.0,416,bags,actual admissions x assumed bags
+2024,saline,low,302850.0,416,bags,actual admissions x assumed bags
+2025,ors,base,6167330.0,416,sachets,assumption based
+2025,ors,high,16960320.0,416,sachets,assumption based
+2025,ors,low,1644604.0,416,sachets,assumption based
+2025,repellent,base,273882572.0,416,coil packets,simulated
+2025,repellent,high,483926309.0,416,coil packets,simulated
+2025,repellent,low,158504339.0,416,coil packets,simulated
+2025,saline,base,411164.0,416,bags,actual admissions x assumed bags
+2025,saline,high,616746.0,416,bags,actual admissions x assumed bags
+2025,saline,low,308373.0,416,bags,actual admissions x assumed bags
+2026,ors,base,4214120.0,312,sachets,assumption based
+2026,ors,high,11717655.0,312,sachets,assumption based
+2026,ors,low,1110024.0,312,sachets,assumption based
+2026,repellent,base,224953228.0,312,coil packets,simulated
+2026,repellent,high,422116515.0,312,coil packets,simulated
+2026,repellent,low,124409153.0,312,coil packets,simulated
+2026,saline,base,287812.0,312,bags,actual admissions x assumed bags
+2026,saline,high,431718.0,312,bags,actual admissions x assumed bags
+2026,saline,low,215859.0,312,bags,actual admissions x assumed bags

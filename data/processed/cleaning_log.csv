@@ -1,0 +1,8 @@
+table,rule,rows_in,rows_touched
+admissions,"kept key, admission and flag columns, dropped weather and derived columns",1560,0
+admissions,"adjusted in the dengue repo, kept and flagged in column repaired",1560,119
+admissions,"incomplete weeks, kept and flagged in column complete_week",1560,120
+forecasts,removed rows of models other than the ensemble,23552,20608
+forecasts,"future rows have no actual yet, left missing",2944,32
+national,"kept week, year and admissions columns",195,0
+population,"used as published, BBS Census 2022 preliminary report, enumerated counts",8,0

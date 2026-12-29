@@ -1,0 +1,24 @@
+Safety stock and reorder points. 52,992 rows: 4 rules, 2 lead times, 8 divisions, 3 products, 3 levels, 92 order weeks from 2024-12-29 to 2026-09-27. The last order week is the current plan.
+Service z 1.65. Error based safety stock uses the last 52 orders with a known outcome, at least 26. Nothing is scored here.
+Order weeks with no safety stock or reorder point (missing, not zero) or with a filled forecast horizon, by rule, lead time and year:
+  forecast_range, lead 1, 2026: 0 of 40 with too little error history, 1 with a filled horizon
+  forecast_range, lead 2, 2026: 0 of 40 with too little error history, 2 with a filled horizon
+  forecast_rmse, lead 1, 2025: 27 of 52 with too little error history, 0 with a filled horizon
+  forecast_rmse, lead 1, 2026: 0 of 40 with too little error history, 1 with a filled horizon
+  forecast_rmse, lead 2, 2025: 28 of 52 with too little error history, 0 with a filled horizon
+  forecast_rmse, lead 2, 2026: 0 of 40 with too little error history, 2 with a filled horizon
+Rules and years not listed have neither. Filled horizons are forecast rules only: the dengue repo forecasts have no row for target weeks after 2026-09-20 except from the last origin, so each missing horizon repeats the last available one from the same origin. Each of these orders arrives after 2026-09-20.
+Current plan, forecast_range, base, order week 2026-09-27, national totals:
+  lead 1, ors: expected 1,441,900, safety stock 1,049,829, reorder point 2,491,729 sachets over 2 weeks
+  lead 1, repellent: expected 10,735,171, safety stock 6,176,711, reorder point 16,911,883 coil packets over 2 weeks
+  lead 1, saline: expected 97,137, safety stock 76,593, reorder point 173,730 bags over 2 weeks
+  lead 2, ors: expected 2,223,473, safety stock 1,485,087, reorder point 3,708,560 sachets over 3 weeks
+  lead 2, repellent: expected 15,768,473, safety stock 7,839,217, reorder point 23,607,690 coil packets over 3 weeks
+  lead 2, saline: expected 149,525, safety stock 104,897, reorder point 254,422 bags over 3 weeks
+Order now flags are illustrative: they compare the reorder point with the year's starting stock formula (2 weeks of that level's own mean demand in the 4 weeks before the year), not with real stock. For the current plan that starting stock dates from the start of 2026, so it is not a live signal.
+Repellent, forecast_range, base: safety stock is zero in 27% of rows with a value.
+forecast_range, base, share of rows where safety stock is above expected demand: ors 63%, repellent 0%, saline 69%. Nothing was adjusted.
+Why the forecast_range buffer is large (saline, base, lead 1, current plan, national): 76,593 bags against 8,363 for forecast_rmse, 9.2 times. Level of demand accounts for 5.0 times: expected demand is 97,137 bags over 2 weeks, while the 52 orders behind the error based buffer averaged 19,335, and an error in bags from smaller weeks trails the demand level. Relative width accounts for 1.8 times: spread over expected demand is 0.48, past error over past demand is 0.26. The range is skewed upwards (P90 minus P50 is 1.8 times P50 minus P10) and the buffer uses the upper half. Adding weeks as independent does not cause it: a straight sum would be 1.39 times higher still.
+Current plan: 48 of 48 forecast_range rows are flagged order now, so the illustrative flag says little there.
+same_week_last_year safety stock in 2025 rests partly on errors of 2024 orders, which were forecast from 2023, a much larger dengue year.
+Saline rests on assumed bags per admission, ORS on assumed multiplier and sachets, and repellent is simulated.

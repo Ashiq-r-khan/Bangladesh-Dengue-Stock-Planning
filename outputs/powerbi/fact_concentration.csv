@@ -1,0 +1,197 @@
+reference,lead_time,part,item,units_saved,share_of_net,fill_gap_points,stockout_weeks_gap,note,basis
+forecast_range,1,all,all weeks and divisions,3765.232892,1.0,1.308227,-1,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,top weeks,3 weeks with the most units saved,3155.384584,0.838032,3.722728,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2025-12-28,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-01-04,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-01-11,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-01-18,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-01-25,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-02-01,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-02-08,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-02-15,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-02-22,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-03-01,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-03-08,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-03-15,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-03-22,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-03-29,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-04-05,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-04-12,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-04-19,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-04-26,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-05-03,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-05-10,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-05-17,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-05-24,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-05-31,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-06-07,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-06-14,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-06-21,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-06-28,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-07-05,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-07-12,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-07-19,-30.080568,-0.007989,-0.286155,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-07-26,-50.030324,-0.013287,-0.411298,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-08-02,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-08-09,522.423614,0.138749,2.902353,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-08-16,305.480176,0.081132,1.553184,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-08-23,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-08-30,661.290799,0.175631,2.220289,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-09-06,1971.670171,0.523652,5.332297,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-09-13,180.981402,0.048066,0.447841,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,week,2026-09-20,203.497621,0.054046,0.455986,-1,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,without division,Barishal,3765.232892,1.0,1.511098,-1,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,without division,Chattogram,3019.571117,0.801961,1.231232,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,without division,Dhaka,2781.100327,0.738626,1.61801,-1,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,without division,Khulna,2740.248736,0.727777,1.137769,-2,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,without division,Mymensingh,3765.232892,1.0,1.38499,-1,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,without division,Rajshahi,2981.285116,0.791793,1.103983,-1,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,without division,Rangpur,3550.334228,0.942926,1.27181,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,1,without division,Sylhet,3753.624935,0.996917,1.310294,-1,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,all,all weeks and divisions,9705.627136,1.0,3.372211,-11,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,top weeks,3 weeks with the most units saved,7690.852265,0.792412,8.062704,-6,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2025-12-28,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-01-04,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-01-11,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-01-18,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-01-25,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-02-01,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-02-08,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-02-15,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-02-22,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-03-01,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-03-08,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-03-15,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-03-22,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-03-29,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-04-05,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-04-12,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-04-19,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-04-26,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-05-03,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-05-10,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-05-17,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-05-24,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-05-31,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-06-07,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-06-14,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-06-21,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-06-28,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-07-05,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-07-12,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-07-19,404.485218,0.041675,3.847843,-1,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-07-26,67.268487,0.006931,0.553013,-1,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-08-02,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-08-09,1017.675279,0.104854,5.653752,-2,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-08-16,400.797521,0.041295,2.037815,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-08-23,926.074565,0.095416,4.212493,-2,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-08-30,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-09-06,4171.137867,0.429765,11.280663,-2,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-09-13,2502.039119,0.257793,6.191327,-2,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,week,2026-09-20,216.149079,0.02227,0.484335,-1,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,without division,Barishal,9205.819634,0.948503,3.694564,-8,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,without division,Chattogram,8461.511029,0.871815,3.450186,-9,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,without division,Dhaka,7586.567881,0.781667,4.413772,-10,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,without division,Khulna,6744.553107,0.694912,2.800382,-9,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,without division,Mymensingh,9129.021782,0.940591,3.357986,-9,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,without division,Rajshahi,7897.076101,0.81366,2.924323,-10,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,without division,Rangpur,9248.139111,0.952864,3.312893,-11,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_range,2,without division,Sylhet,9666.701308,0.995989,3.374397,-11,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,all,all weeks and divisions,6271.507366,1.0,2.179029,-6,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,top weeks,3 weeks with the most units saved,4040.328935,0.644236,4.162884,-3,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2025-12-28,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-01-04,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-01-11,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-01-18,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-01-25,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-02-01,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-02-08,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-02-15,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-02-22,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-03-01,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-03-08,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-03-15,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-03-22,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-03-29,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-04-05,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-04-12,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-04-19,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-04-26,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-05-03,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-05-10,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-05-17,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-05-24,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-05-31,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-06-07,-37.863803,-0.006037,-2.048907,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-06-14,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-06-21,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-06-28,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-07-05,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-07-12,332.05925,0.052947,4.071349,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-07-19,-185.118399,-0.029517,-1.76102,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-07-26,248.817044,0.039674,2.04552,-2,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-08-02,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-08-09,506.6423,0.080785,2.814679,-1,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-08-16,911.635286,0.145361,4.635119,-2,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-08-23,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-08-30,854.191382,0.136202,2.867954,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-09-06,1984.576306,0.316443,5.367201,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-09-13,1144.117344,0.182431,2.831133,-1,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,week,2026-09-20,512.450657,0.081711,1.148272,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,without division,Barishal,5923.594532,0.944525,2.377311,-7,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,without division,Chattogram,4998.108337,0.796955,2.037981,-3,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,without division,Dhaka,4475.400418,0.713608,2.603733,-5,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,without division,Khulna,4419.09901,0.704631,1.834839,-6,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,without division,Mymensingh,6144.179636,0.979697,2.260053,-4,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,without division,Rajshahi,5497.61992,0.876603,2.035794,-5,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,without division,Rangpur,6169.659139,0.98376,2.210112,-6,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,1,without division,Sylhet,6272.890571,1.000221,2.189705,-6,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,all,all weeks and divisions,16974.256939,1.0,5.897689,-13,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,top weeks,3 weeks with the most units saved,11832.254294,0.697071,11.90703,-2,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2025-12-28,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-01-04,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-01-11,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-01-18,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-01-25,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-02-01,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-02-08,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-02-15,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-02-22,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-03-01,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-03-08,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-03-15,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-03-22,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-03-29,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-04-05,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-04-12,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-04-19,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-04-26,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-05-03,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-05-10,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-05-17,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-05-24,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-05-31,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-06-07,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-06-14,201.842334,0.011891,8.218336,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-06-21,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-06-28,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-07-05,0.0,0.0,0.0,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-07-12,384.79772,0.022669,4.717971,-1,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-07-19,1061.673993,0.062546,10.099638,-2,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-07-26,683.842637,0.040287,5.621857,-1,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-08-02,276.553142,0.016293,2.310772,-1,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-08-09,1748.326029,0.102999,9.712922,-2,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-08-16,247.415033,0.014576,1.257957,-1,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-08-23,3316.743639,0.195398,15.08708,-2,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-08-30,211.373251,0.012453,0.709687,-2,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-09-06,6572.834098,0.387224,17.775947,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-09-13,1942.676556,0.114448,4.807177,0,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,week,2026-09-20,326.178506,0.019216,0.730883,-1,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,without division,Barishal,15260.752796,0.899053,6.124586,-13,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,without division,Chattogram,14432.213211,0.850241,5.884742,-10,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,without division,Dhaka,11072.818655,0.65233,6.44203,-11,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,without division,Khulna,13327.896719,0.785183,5.53383,-9,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,without division,Mymensingh,15993.868124,0.942243,5.883127,-12,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,without division,Rajshahi,15117.475971,0.890612,5.59807,-10,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,without division,Rangpur,16674.643294,0.982349,5.973235,-13,"diagnostic added after scoring, decides nothing",simulated stock and lead times
+forecast_rmse,2,without division,Sylhet,16940.129805,0.997989,5.913363,-13,"diagnostic added after scoring, decides nothing",simulated stock and lead times

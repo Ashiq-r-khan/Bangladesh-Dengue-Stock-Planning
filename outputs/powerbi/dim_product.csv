@@ -1,0 +1,4 @@
+product,product_label,product_order,unit,demand_basis
+saline,IV saline,1,bags,actual admissions x assumed bags
+ors,ORS,2,sachets,assumption based
+repellent,Repellent (simulated),3,coil packets,simulated

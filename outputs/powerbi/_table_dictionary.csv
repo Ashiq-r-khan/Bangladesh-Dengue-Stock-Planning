@@ -1,0 +1,310 @@
+table,column,type,is_key,rows,source
+dim_division,division,object,1,9,data/processed/population.parquet
+dim_division,population_2022,int64,0,9,data/processed/population.parquet
+dim_division,is_total,int64,0,9,data/processed/population.parquet
+dim_division,division_order,int64,0,9,data/processed/population.parquet
+dim_product,product,object,1,3,outputs/tables/03_yearly_demand.csv
+dim_product,product_label,object,0,3,outputs/tables/03_yearly_demand.csv
+dim_product,product_order,int64,0,3,outputs/tables/03_yearly_demand.csv
+dim_product,unit,object,0,3,outputs/tables/03_yearly_demand.csv
+dim_product,demand_basis,object,0,3,outputs/tables/03_yearly_demand.csv
+dim_week,week_start,object,1,199,weeks present in the fact tables
+dim_week,epi_year,int32,0,199,weeks present in the fact tables
+dim_week,week_label,object,0,199,weeks present in the fact tables
+dim_week,week_of_year,int64,0,199,weeks present in the fact tables
+dim_week,period,object,0,199,weeks present in the fact tables
+dim_week,is_last_observed,int32,0,199,weeks present in the fact tables
+dim_rule,rule,object,1,4,labels written in src/export_powerbi.py
+dim_rule,rule_label,object,0,4,labels written in src/export_powerbi.py
+dim_rule,rule_type,object,0,4,labels written in src/export_powerbi.py
+dim_rule,rule_order,int64,0,4,labels written in src/export_powerbi.py
+dim_level,level,object,1,3,labels written in src/export_powerbi.py
+dim_level,level_label,object,0,3,labels written in src/export_powerbi.py
+dim_level,level_order,int64,0,3,labels written in src/export_powerbi.py
+dim_lead,lead_time,int64,1,2,labels written in src/export_powerbi.py
+dim_lead,lead_label,object,0,2,labels written in src/export_powerbi.py
+dim_z,z,float64,1,12,outputs/tables/06_z_curve.csv
+dim_z,is_operating,int32,0,12,outputs/tables/06_z_curve.csv
+fact_demand_actual,division,object,1,13920,data/processed/demand_actual.parquet (rows with missing demand dropped)
+fact_demand_actual,week_start,object,1,13920,data/processed/demand_actual.parquet (rows with missing demand dropped)
+fact_demand_actual,epi_year,int32,0,13920,data/processed/demand_actual.parquet (rows with missing demand dropped)
+fact_demand_actual,product,object,1,13920,data/processed/demand_actual.parquet (rows with missing demand dropped)
+fact_demand_actual,level,object,1,13920,data/processed/demand_actual.parquet (rows with missing demand dropped)
+fact_demand_actual,demand,float64,0,13920,data/processed/demand_actual.parquet (rows with missing demand dropped)
+fact_demand_actual,basis,object,0,13920,data/processed/demand_actual.parquet (rows with missing demand dropped)
+fact_demand_forecast,division,object,1,26496,data/processed/demand_forecast.parquet
+fact_demand_forecast,origin_week,object,1,26496,data/processed/demand_forecast.parquet
+fact_demand_forecast,target_week,object,1,26496,data/processed/demand_forecast.parquet
+fact_demand_forecast,horizon_weeks,int64,0,26496,data/processed/demand_forecast.parquet
+fact_demand_forecast,split,object,0,26496,data/processed/demand_forecast.parquet
+fact_demand_forecast,product,object,1,26496,data/processed/demand_forecast.parquet
+fact_demand_forecast,level,object,1,26496,data/processed/demand_forecast.parquet
+fact_demand_forecast,lag_filled,int32,0,26496,data/processed/demand_forecast.parquet
+fact_demand_forecast,p10,float64,0,26496,data/processed/demand_forecast.parquet
+fact_demand_forecast,p50,float64,0,26496,data/processed/demand_forecast.parquet
+fact_demand_forecast,p90,float64,0,26496,data/processed/demand_forecast.parquet
+fact_demand_forecast,basis,object,0,26496,data/processed/demand_forecast.parquet
+fact_next_four_weeks,division,object,1,288,outputs/tables/03_next_four_weeks.csv
+fact_next_four_weeks,target_week,object,1,288,outputs/tables/03_next_four_weeks.csv
+fact_next_four_weeks,horizon_weeks,int64,0,288,outputs/tables/03_next_four_weeks.csv
+fact_next_four_weeks,product,object,1,288,outputs/tables/03_next_four_weeks.csv
+fact_next_four_weeks,level,object,1,288,outputs/tables/03_next_four_weeks.csv
+fact_next_four_weeks,p10,float64,0,288,outputs/tables/03_next_four_weeks.csv
+fact_next_four_weeks,p50,float64,0,288,outputs/tables/03_next_four_weeks.csv
+fact_next_four_weeks,p90,float64,0,288,outputs/tables/03_next_four_weeks.csv
+fact_next_four_weeks,unit,object,0,288,outputs/tables/03_next_four_weeks.csv
+fact_next_four_weeks,basis,object,0,288,outputs/tables/03_next_four_weeks.csv
+fact_current_plan,rule,object,1,576,outputs/tables/05_current_plan.csv
+fact_current_plan,lead_time,int64,1,576,outputs/tables/05_current_plan.csv
+fact_current_plan,division,object,1,576,outputs/tables/05_current_plan.csv
+fact_current_plan,product,object,1,576,outputs/tables/05_current_plan.csv
+fact_current_plan,level,object,1,576,outputs/tables/05_current_plan.csv
+fact_current_plan,order_week,object,1,576,outputs/tables/05_current_plan.csv
+fact_current_plan,on_hand,float64,0,576,outputs/tables/05_current_plan.csv
+fact_current_plan,on_order,float64,0,576,outputs/tables/05_current_plan.csv
+fact_current_plan,position,float64,0,576,outputs/tables/05_current_plan.csv
+fact_current_plan,demand_lr,float64,0,576,outputs/tables/05_current_plan.csv
+fact_current_plan,ss,float64,0,576,outputs/tables/05_current_plan.csv
+fact_current_plan,rop,float64,0,576,outputs/tables/05_current_plan.csv
+fact_current_plan,order_now,int32,0,576,outputs/tables/05_current_plan.csv
+fact_current_plan,order_qty,float64,0,576,outputs/tables/05_current_plan.csv
+fact_current_plan,used_filled_forecast,int32,0,576,outputs/tables/05_current_plan.csv
+fact_current_plan,unit,object,0,576,outputs/tables/05_current_plan.csv
+fact_current_plan,basis,object,0,576,outputs/tables/05_current_plan.csv
+fact_stock_weekly,rule,object,1,44928,"data/processed/simulation.parquet, ss from stock_policy.parquet"
+fact_stock_weekly,lead_time,int64,1,44928,"data/processed/simulation.parquet, ss from stock_policy.parquet"
+fact_stock_weekly,epi_year,int32,0,44928,"data/processed/simulation.parquet, ss from stock_policy.parquet"
+fact_stock_weekly,division,object,1,44928,"data/processed/simulation.parquet, ss from stock_policy.parquet"
+fact_stock_weekly,product,object,1,44928,"data/processed/simulation.parquet, ss from stock_policy.parquet"
+fact_stock_weekly,level,object,1,44928,"data/processed/simulation.parquet, ss from stock_policy.parquet"
+fact_stock_weekly,order_week,object,1,44928,"data/processed/simulation.parquet, ss from stock_policy.parquet"
+fact_stock_weekly,opening_stock,float64,0,44928,"data/processed/simulation.parquet, ss from stock_policy.parquet"
+fact_stock_weekly,arrivals,float64,0,44928,"data/processed/simulation.parquet, ss from stock_policy.parquet"
+fact_stock_weekly,position,float64,0,44928,"data/processed/simulation.parquet, ss from stock_policy.parquet"
+fact_stock_weekly,rop,float64,0,44928,"data/processed/simulation.parquet, ss from stock_policy.parquet"
+fact_stock_weekly,order_now,int32,0,44928,"data/processed/simulation.parquet, ss from stock_policy.parquet"
+fact_stock_weekly,order_qty,float64,0,44928,"data/processed/simulation.parquet, ss from stock_policy.parquet"
+fact_stock_weekly,demand,float64,0,44928,"data/processed/simulation.parquet, ss from stock_policy.parquet"
+fact_stock_weekly,supplied,float64,0,44928,"data/processed/simulation.parquet, ss from stock_policy.parquet"
+fact_stock_weekly,short,float64,0,44928,"data/processed/simulation.parquet, ss from stock_policy.parquet"
+fact_stock_weekly,closing_stock,float64,0,44928,"data/processed/simulation.parquet, ss from stock_policy.parquet"
+fact_stock_weekly,on_order,float64,0,44928,"data/processed/simulation.parquet, ss from stock_policy.parquet"
+fact_stock_weekly,ss,float64,0,44928,"data/processed/simulation.parquet, ss from stock_policy.parquet"
+fact_stock_weekly,basis,object,0,44928,"data/processed/simulation.parquet, ss from stock_policy.parquet"
+fact_allocation_current,supply_share,float64,1,1728,outputs/tables/07_current_allocation.csv
+fact_allocation_current,rule,object,1,1728,outputs/tables/07_current_allocation.csv
+fact_allocation_current,lead_time,int64,1,1728,outputs/tables/07_current_allocation.csv
+fact_allocation_current,division,object,1,1728,outputs/tables/07_current_allocation.csv
+fact_allocation_current,product,object,1,1728,outputs/tables/07_current_allocation.csv
+fact_allocation_current,level,object,1,1728,outputs/tables/07_current_allocation.csv
+fact_allocation_current,order_week,object,1,1728,outputs/tables/07_current_allocation.csv
+fact_allocation_current,need,float64,0,1728,outputs/tables/07_current_allocation.csv
+fact_allocation_current,national_supply,float64,0,1728,outputs/tables/07_current_allocation.csv
+fact_allocation_current,allocation,float64,0,1728,outputs/tables/07_current_allocation.csv
+fact_allocation_current,unmet_need,float64,0,1728,outputs/tables/07_current_allocation.csv
+fact_allocation_current,used_filled_forecast,int32,0,1728,outputs/tables/07_current_allocation.csv
+fact_allocation_current,unit,object,0,1728,outputs/tables/07_current_allocation.csv
+fact_allocation_current,basis,object,0,1728,outputs/tables/07_current_allocation.csv
+fact_fixed_supply_kpi,rule,object,1,756,outputs/tables/07_fixed_supply_kpi.csv
+fact_fixed_supply_kpi,epi_year,int64,1,756,outputs/tables/07_fixed_supply_kpi.csv
+fact_fixed_supply_kpi,lead_time,int64,1,756,outputs/tables/07_fixed_supply_kpi.csv
+fact_fixed_supply_kpi,product,object,1,756,outputs/tables/07_fixed_supply_kpi.csv
+fact_fixed_supply_kpi,level,object,1,756,outputs/tables/07_fixed_supply_kpi.csv
+fact_fixed_supply_kpi,division,object,1,756,outputs/tables/07_fixed_supply_kpi.csv
+fact_fixed_supply_kpi,demand,float64,0,756,outputs/tables/07_fixed_supply_kpi.csv
+fact_fixed_supply_kpi,supplied,float64,0,756,outputs/tables/07_fixed_supply_kpi.csv
+fact_fixed_supply_kpi,short,float64,0,756,outputs/tables/07_fixed_supply_kpi.csv
+fact_fixed_supply_kpi,stockout_weeks,int64,0,756,outputs/tables/07_fixed_supply_kpi.csv
+fact_fixed_supply_kpi,division_weeks,int64,0,756,outputs/tables/07_fixed_supply_kpi.csv
+fact_fixed_supply_kpi,average_stock,float64,0,756,outputs/tables/07_fixed_supply_kpi.csv
+fact_fixed_supply_kpi,closing_stock_end,float64,0,756,outputs/tables/07_fixed_supply_kpi.csv
+fact_fixed_supply_kpi,holding_cost_low_cost,float64,0,756,outputs/tables/07_fixed_supply_kpi.csv
+fact_fixed_supply_kpi,shortage_cost_low_cost,float64,0,756,outputs/tables/07_fixed_supply_kpi.csv
+fact_fixed_supply_kpi,holding_cost,float64,0,756,outputs/tables/07_fixed_supply_kpi.csv
+fact_fixed_supply_kpi,shortage_cost,float64,0,756,outputs/tables/07_fixed_supply_kpi.csv
+fact_fixed_supply_kpi,holding_cost_high_cost,float64,0,756,outputs/tables/07_fixed_supply_kpi.csv
+fact_fixed_supply_kpi,shortage_cost_high_cost,float64,0,756,outputs/tables/07_fixed_supply_kpi.csv
+fact_fixed_supply_kpi,fill_rate,float64,0,756,outputs/tables/07_fixed_supply_kpi.csv
+fact_fixed_supply_kpi,service_level_reached,float64,0,756,outputs/tables/07_fixed_supply_kpi.csv
+fact_fixed_supply_kpi,lowest_division_fill_rate,float64,0,756,outputs/tables/07_fixed_supply_kpi.csv
+fact_fixed_supply_kpi,case,object,1,756,outputs/tables/07_fixed_supply_kpi.csv
+fact_fixed_supply_kpi,weeks_cap_binds,float64,0,756,outputs/tables/07_fixed_supply_kpi.csv
+fact_fixed_supply_kpi,unit,object,0,756,outputs/tables/07_fixed_supply_kpi.csv
+fact_fixed_supply_kpi,basis,object,0,756,outputs/tables/07_fixed_supply_kpi.csv
+fact_fixed_supply_weekly,case,object,1,8736,outputs/tables/07_fixed_supply_weekly.csv
+fact_fixed_supply_weekly,rule,object,1,8736,outputs/tables/07_fixed_supply_weekly.csv
+fact_fixed_supply_weekly,epi_year,int32,1,8736,outputs/tables/07_fixed_supply_weekly.csv
+fact_fixed_supply_weekly,lead_time,int64,1,8736,outputs/tables/07_fixed_supply_weekly.csv
+fact_fixed_supply_weekly,product,object,1,8736,outputs/tables/07_fixed_supply_weekly.csv
+fact_fixed_supply_weekly,division,object,1,8736,outputs/tables/07_fixed_supply_weekly.csv
+fact_fixed_supply_weekly,order_week,object,1,8736,outputs/tables/07_fixed_supply_weekly.csv
+fact_fixed_supply_weekly,need,float64,0,8736,outputs/tables/07_fixed_supply_weekly.csv
+fact_fixed_supply_weekly,cap_binds,int32,0,8736,outputs/tables/07_fixed_supply_weekly.csv
+fact_fixed_supply_weekly,allocation,float64,0,8736,outputs/tables/07_fixed_supply_weekly.csv
+fact_fixed_supply_weekly,arrivals,float64,0,8736,outputs/tables/07_fixed_supply_weekly.csv
+fact_fixed_supply_weekly,demand,float64,0,8736,outputs/tables/07_fixed_supply_weekly.csv
+fact_fixed_supply_weekly,supplied,float64,0,8736,outputs/tables/07_fixed_supply_weekly.csv
+fact_fixed_supply_weekly,short,float64,0,8736,outputs/tables/07_fixed_supply_weekly.csv
+fact_fixed_supply_weekly,closing_stock,float64,0,8736,outputs/tables/07_fixed_supply_weekly.csv
+fact_fixed_supply_weekly,basis,object,0,8736,outputs/tables/07_fixed_supply_weekly.csv
+fact_supply_cap,epi_year,int32,1,12,outputs/tables/07_fixed_supply_weekly.csv (capped rows)
+fact_supply_cap,lead_time,int64,1,12,outputs/tables/07_fixed_supply_weekly.csv (capped rows)
+fact_supply_cap,product,object,1,12,outputs/tables/07_fixed_supply_weekly.csv (capped rows)
+fact_supply_cap,rule,object,1,12,outputs/tables/07_fixed_supply_weekly.csv (capped rows)
+fact_supply_cap,national_cap,float64,0,12,outputs/tables/07_fixed_supply_weekly.csv (capped rows)
+fact_supply_cap,basis,object,0,12,outputs/tables/07_fixed_supply_weekly.csv (capped rows)
+fact_backtest_kpi,rule,object,1,3078,outputs/tables/06_kpi.csv
+fact_backtest_kpi,epi_year,int64,1,3078,outputs/tables/06_kpi.csv
+fact_backtest_kpi,lead_time,int64,1,3078,outputs/tables/06_kpi.csv
+fact_backtest_kpi,product,object,1,3078,outputs/tables/06_kpi.csv
+fact_backtest_kpi,level,object,1,3078,outputs/tables/06_kpi.csv
+fact_backtest_kpi,division,object,1,3078,outputs/tables/06_kpi.csv
+fact_backtest_kpi,demand,float64,0,3078,outputs/tables/06_kpi.csv
+fact_backtest_kpi,supplied,float64,0,3078,outputs/tables/06_kpi.csv
+fact_backtest_kpi,short,float64,0,3078,outputs/tables/06_kpi.csv
+fact_backtest_kpi,stockout_weeks,int64,0,3078,outputs/tables/06_kpi.csv
+fact_backtest_kpi,division_weeks,int64,0,3078,outputs/tables/06_kpi.csv
+fact_backtest_kpi,average_stock,float64,0,3078,outputs/tables/06_kpi.csv
+fact_backtest_kpi,closing_stock_end,float64,0,3078,outputs/tables/06_kpi.csv
+fact_backtest_kpi,holding_cost_low_cost,float64,0,3078,outputs/tables/06_kpi.csv
+fact_backtest_kpi,shortage_cost_low_cost,float64,0,3078,outputs/tables/06_kpi.csv
+fact_backtest_kpi,holding_cost,float64,0,3078,outputs/tables/06_kpi.csv
+fact_backtest_kpi,shortage_cost,float64,0,3078,outputs/tables/06_kpi.csv
+fact_backtest_kpi,holding_cost_high_cost,float64,0,3078,outputs/tables/06_kpi.csv
+fact_backtest_kpi,shortage_cost_high_cost,float64,0,3078,outputs/tables/06_kpi.csv
+fact_backtest_kpi,fill_rate,float64,0,3078,outputs/tables/06_kpi.csv
+fact_backtest_kpi,service_level_reached,float64,0,3078,outputs/tables/06_kpi.csv
+fact_backtest_kpi,scenario,object,1,3078,outputs/tables/06_kpi.csv
+fact_backtest_kpi,variant,object,1,3078,outputs/tables/06_kpi.csv
+fact_backtest_kpi,basis,object,0,3078,outputs/tables/06_kpi.csv
+fact_z_curve,rule,object,1,2592,outputs/tables/06_z_curve.csv
+fact_z_curve,epi_year,int64,1,2592,outputs/tables/06_z_curve.csv
+fact_z_curve,lead_time,int64,1,2592,outputs/tables/06_z_curve.csv
+fact_z_curve,product,object,1,2592,outputs/tables/06_z_curve.csv
+fact_z_curve,level,object,1,2592,outputs/tables/06_z_curve.csv
+fact_z_curve,division,object,1,2592,outputs/tables/06_z_curve.csv
+fact_z_curve,demand,float64,0,2592,outputs/tables/06_z_curve.csv
+fact_z_curve,supplied,float64,0,2592,outputs/tables/06_z_curve.csv
+fact_z_curve,short,float64,0,2592,outputs/tables/06_z_curve.csv
+fact_z_curve,stockout_weeks,int64,0,2592,outputs/tables/06_z_curve.csv
+fact_z_curve,division_weeks,int64,0,2592,outputs/tables/06_z_curve.csv
+fact_z_curve,average_stock,float64,0,2592,outputs/tables/06_z_curve.csv
+fact_z_curve,closing_stock_end,float64,0,2592,outputs/tables/06_z_curve.csv
+fact_z_curve,holding_cost_low_cost,float64,0,2592,outputs/tables/06_z_curve.csv
+fact_z_curve,shortage_cost_low_cost,float64,0,2592,outputs/tables/06_z_curve.csv
+fact_z_curve,holding_cost,float64,0,2592,outputs/tables/06_z_curve.csv
+fact_z_curve,shortage_cost,float64,0,2592,outputs/tables/06_z_curve.csv
+fact_z_curve,holding_cost_high_cost,float64,0,2592,outputs/tables/06_z_curve.csv
+fact_z_curve,shortage_cost_high_cost,float64,0,2592,outputs/tables/06_z_curve.csv
+fact_z_curve,fill_rate,float64,0,2592,outputs/tables/06_z_curve.csv
+fact_z_curve,service_level_reached,float64,0,2592,outputs/tables/06_z_curve.csv
+fact_z_curve,z,float64,1,2592,outputs/tables/06_z_curve.csv
+fact_z_curve,basis,object,0,2592,outputs/tables/06_z_curve.csv
+fact_matched_stock,rule,object,1,1296,outputs/tables/06_matched_stock.csv
+fact_matched_stock,epi_year,int64,1,1296,outputs/tables/06_matched_stock.csv
+fact_matched_stock,lead_time,int64,1,1296,outputs/tables/06_matched_stock.csv
+fact_matched_stock,product,object,1,1296,outputs/tables/06_matched_stock.csv
+fact_matched_stock,level,object,1,1296,outputs/tables/06_matched_stock.csv
+fact_matched_stock,division,object,1,1296,outputs/tables/06_matched_stock.csv
+fact_matched_stock,demand,float64,0,1296,outputs/tables/06_matched_stock.csv
+fact_matched_stock,supplied,float64,0,1296,outputs/tables/06_matched_stock.csv
+fact_matched_stock,short,float64,0,1296,outputs/tables/06_matched_stock.csv
+fact_matched_stock,stockout_weeks,int64,0,1296,outputs/tables/06_matched_stock.csv
+fact_matched_stock,division_weeks,int64,0,1296,outputs/tables/06_matched_stock.csv
+fact_matched_stock,average_stock,float64,0,1296,outputs/tables/06_matched_stock.csv
+fact_matched_stock,closing_stock_end,float64,0,1296,outputs/tables/06_matched_stock.csv
+fact_matched_stock,holding_cost_low_cost,float64,0,1296,outputs/tables/06_matched_stock.csv
+fact_matched_stock,shortage_cost_low_cost,float64,0,1296,outputs/tables/06_matched_stock.csv
+fact_matched_stock,holding_cost,float64,0,1296,outputs/tables/06_matched_stock.csv
+fact_matched_stock,shortage_cost,float64,0,1296,outputs/tables/06_matched_stock.csv
+fact_matched_stock,holding_cost_high_cost,float64,0,1296,outputs/tables/06_matched_stock.csv
+fact_matched_stock,shortage_cost_high_cost,float64,0,1296,outputs/tables/06_matched_stock.csv
+fact_matched_stock,fill_rate,float64,0,1296,outputs/tables/06_matched_stock.csv
+fact_matched_stock,service_level_reached,float64,0,1296,outputs/tables/06_matched_stock.csv
+fact_matched_stock,reference,object,1,1296,outputs/tables/06_matched_stock.csv
+fact_matched_stock,opening_weeks,int64,1,1296,outputs/tables/06_matched_stock.csv
+fact_matched_stock,z,float64,0,1296,outputs/tables/06_matched_stock.csv
+fact_matched_stock,reference_stock,float64,0,1296,outputs/tables/06_matched_stock.csv
+fact_matched_stock,stock_gap,float64,0,1296,outputs/tables/06_matched_stock.csv
+fact_matched_stock,reachable,int32,0,1296,outputs/tables/06_matched_stock.csv
+fact_matched_stock,basis,object,0,1296,outputs/tables/06_matched_stock.csv
+fact_in_season,rule,object,1,864,outputs/tables/06_in_season.csv
+fact_in_season,epi_year,int64,1,864,outputs/tables/06_in_season.csv
+fact_in_season,lead_time,int64,1,864,outputs/tables/06_in_season.csv
+fact_in_season,product,object,1,864,outputs/tables/06_in_season.csv
+fact_in_season,level,object,1,864,outputs/tables/06_in_season.csv
+fact_in_season,division,object,1,864,outputs/tables/06_in_season.csv
+fact_in_season,demand,float64,0,864,outputs/tables/06_in_season.csv
+fact_in_season,supplied,float64,0,864,outputs/tables/06_in_season.csv
+fact_in_season,short,float64,0,864,outputs/tables/06_in_season.csv
+fact_in_season,stockout_weeks,int64,0,864,outputs/tables/06_in_season.csv
+fact_in_season,division_weeks,int64,0,864,outputs/tables/06_in_season.csv
+fact_in_season,average_stock,float64,0,864,outputs/tables/06_in_season.csv
+fact_in_season,closing_stock_end,float64,0,864,outputs/tables/06_in_season.csv
+fact_in_season,holding_cost_low_cost,float64,0,864,outputs/tables/06_in_season.csv
+fact_in_season,shortage_cost_low_cost,float64,0,864,outputs/tables/06_in_season.csv
+fact_in_season,holding_cost,float64,0,864,outputs/tables/06_in_season.csv
+fact_in_season,shortage_cost,float64,0,864,outputs/tables/06_in_season.csv
+fact_in_season,holding_cost_high_cost,float64,0,864,outputs/tables/06_in_season.csv
+fact_in_season,shortage_cost_high_cost,float64,0,864,outputs/tables/06_in_season.csv
+fact_in_season,fill_rate,float64,0,864,outputs/tables/06_in_season.csv
+fact_in_season,service_level_reached,float64,0,864,outputs/tables/06_in_season.csv
+fact_in_season,reference,object,1,864,outputs/tables/06_in_season.csv
+fact_in_season,opening_weeks,int64,0,864,outputs/tables/06_in_season.csv
+fact_in_season,z,float64,0,864,outputs/tables/06_in_season.csv
+fact_in_season,reference_stock,float64,0,864,outputs/tables/06_in_season.csv
+fact_in_season,stock_gap,float64,0,864,outputs/tables/06_in_season.csv
+fact_in_season,reachable,int32,0,864,outputs/tables/06_in_season.csv
+fact_in_season,window,object,1,864,outputs/tables/06_in_season.csv
+fact_in_season,note,object,0,864,outputs/tables/06_in_season.csv
+fact_in_season,basis,object,0,864,outputs/tables/06_in_season.csv
+fact_comparisons,reference,object,1,108,outputs/tables/06_comparisons.csv
+fact_comparisons,lead_time,int64,1,108,outputs/tables/06_comparisons.csv
+fact_comparisons,opening_weeks,int64,1,108,outputs/tables/06_comparisons.csv
+fact_comparisons,product,object,1,108,outputs/tables/06_comparisons.csv
+fact_comparisons,fill_rate_a,float64,0,108,outputs/tables/06_comparisons.csv
+fact_comparisons,stockout_weeks_a,int64,0,108,outputs/tables/06_comparisons.csv
+fact_comparisons,average_stock_a,float64,0,108,outputs/tables/06_comparisons.csv
+fact_comparisons,reachable_a,int32,0,108,outputs/tables/06_comparisons.csv
+fact_comparisons,fill_rate_b,float64,0,108,outputs/tables/06_comparisons.csv
+fact_comparisons,stockout_weeks_b,int64,0,108,outputs/tables/06_comparisons.csv
+fact_comparisons,average_stock_b,float64,0,108,outputs/tables/06_comparisons.csv
+fact_comparisons,reachable_b,int32,0,108,outputs/tables/06_comparisons.csv
+fact_comparisons,divisions_a_ahead,int64,0,108,outputs/tables/06_comparisons.csv
+fact_comparisons,divisions_b_ahead,int64,0,108,outputs/tables/06_comparisons.csv
+fact_comparisons,divisions_tied,int64,0,108,outputs/tables/06_comparisons.csv
+fact_comparisons,rule_a,object,1,108,outputs/tables/06_comparisons.csv
+fact_comparisons,rule_b,object,1,108,outputs/tables/06_comparisons.csv
+fact_comparisons,fill_gap_points,float64,0,108,outputs/tables/06_comparisons.csv
+fact_comparisons,stockout_weeks_gap,int64,0,108,outputs/tables/06_comparisons.csv
+fact_comparisons,small_gap,int32,0,108,outputs/tables/06_comparisons.csv
+fact_comparisons,a_beats_b,int32,0,108,outputs/tables/06_comparisons.csv
+fact_comparisons,measures_disagree,int32,0,108,outputs/tables/06_comparisons.csv
+fact_comparisons,basis,object,0,108,outputs/tables/06_comparisons.csv
+fact_verdict,reference,object,1,36,outputs/tables/06_verdict.csv
+fact_verdict,lead_time,int64,1,36,outputs/tables/06_verdict.csv
+fact_verdict,opening_weeks,int64,1,36,outputs/tables/06_verdict.csv
+fact_verdict,product,object,1,36,outputs/tables/06_verdict.csv
+fact_verdict,verdict,object,0,36,outputs/tables/06_verdict.csv
+fact_verdict,measures_disagree,int32,0,36,outputs/tables/06_verdict.csv
+fact_verdict,basis,object,0,36,outputs/tables/06_verdict.csv
+fact_concentration,reference,object,1,196,outputs/tables/06_concentration.csv
+fact_concentration,lead_time,int64,1,196,outputs/tables/06_concentration.csv
+fact_concentration,part,object,1,196,outputs/tables/06_concentration.csv
+fact_concentration,item,object,1,196,outputs/tables/06_concentration.csv
+fact_concentration,units_saved,float64,0,196,outputs/tables/06_concentration.csv
+fact_concentration,share_of_net,float64,0,196,outputs/tables/06_concentration.csv
+fact_concentration,fill_gap_points,float64,0,196,outputs/tables/06_concentration.csv
+fact_concentration,stockout_weeks_gap,int64,0,196,outputs/tables/06_concentration.csv
+fact_concentration,note,object,0,196,outputs/tables/06_concentration.csv
+fact_concentration,basis,object,0,196,outputs/tables/06_concentration.csv
+ref_assumptions,section,object,1,67,config/assumptions.yaml
+ref_assumptions,assumption,object,1,67,config/assumptions.yaml
+ref_assumptions,low,object,0,67,config/assumptions.yaml
+ref_assumptions,base,object,0,67,config/assumptions.yaml
+ref_assumptions,high,object,0,67,config/assumptions.yaml
+ref_assumptions,unit,object,0,67,config/assumptions.yaml
+ref_assumptions,kind,object,0,67,config/assumptions.yaml
+ref_assumptions,checked,object,0,67,config/assumptions.yaml
+ref_assumptions,source,object,0,67,config/assumptions.yaml
+ref_assumptions,note,object,0,67,config/assumptions.yaml

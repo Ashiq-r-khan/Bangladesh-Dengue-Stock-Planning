@@ -1,0 +1,10 @@
+pandas
+numpy
+scipy
+pyarrow
+duckdb
+pulp
+pyyaml
+requests
+matplotlib
+jupyter

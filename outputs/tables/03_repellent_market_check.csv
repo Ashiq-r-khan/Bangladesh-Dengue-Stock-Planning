@@ -1,0 +1,13 @@
+epi_year,level,units,weeks,value_tk,value_at_outbreak_price_tk,published_tk,published_year,ratio_to_published,basis
+2023,base,252136150.0,48,21431572779.0,35299061048.0,14800000000,2020,1.45,"simulated, rate built from the published value"
+2023,high,444646588.0,48,37794960017.0,62250522381.0,14800000000,2020,2.55,"simulated, rate built from the published value"
+2023,low,144998555.0,48,12324877214.0,20299797765.0,14800000000,2020,0.83,"simulated, rate built from the published value"
+2024,base,277446264.0,52,23582932399.0,38842476893.0,14800000000,2020,1.59,"simulated, rate built from the published value"
+2024,high,494717299.0,52,42050970410.0,69260421852.0,14800000000,2020,2.84,"simulated, rate built from the published value"
+2024,low,159102034.0,52,13523672886.0,22274284753.0,14800000000,2020,0.91,"simulated, rate built from the published value"
+2025,base,273882572.0,52,23280018641.0,38343560114.0,14800000000,2020,1.57,"simulated, rate built from the published value"
+2025,high,483926309.0,52,41133736226.0,67749683196.0,14800000000,2020,2.78,"simulated, rate built from the published value"
+2025,low,158504339.0,52,13472868812.0,22190607456.0,14800000000,2020,0.91,"simulated, rate built from the published value"
+2026,base,224953228.0,39,19121024393.0,31493451942.0,14800000000,2020,1.29,"simulated, rate built from the published value"
+2026,high,422116515.0,39,35879903793.0,59096312130.0,14800000000,2020,2.42,"simulated, rate built from the published value"
+2026,low,124409153.0,39,10574778033.0,17417281466.0,14800000000,2020,0.71,"simulated, rate built from the published value"

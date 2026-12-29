@@ -1,0 +1,28 @@
+2023 saline against the 2,000,000 bag import, each level must be within a factor of 10:
+  low: 948,345 bags, 0.47 of the import, pass
+  base: 1,264,460 bags, 0.63 of the import, pass
+  high: 1,896,690 bags, 0.95 of the import, pass
+The dengue estimate is below the import at every level. The import answered a market-wide shortage, so it is not a measure of dengue use alone. No assumption was changed to close the gap.
+Saline rests on assumed bags per admission. ORS rests on assumed multiplier and sachets. Repellent is simulated.
+Yearly units, low / base / high:
+  2023 ors: 5,053,376 / 18,953,640 / 52,131,210 sachets
+  2023 repellent: 144,998,555 / 252,136,150 / 444,646,588 coil packets
+  2023 saline: 948,345 / 1,264,460 / 1,896,690 bags
+  2024 ors: 1,615,052 / 6,056,630 / 16,656,195 sachets
+  2024 repellent: 159,102,034 / 277,446,264 / 494,717,299 coil packets
+  2024 saline: 302,850 / 403,800 / 605,700 bags
+  2025 ors: 1,644,604 / 6,167,330 / 16,960,320 sachets
+  2025 repellent: 158,504,339 / 273,882,572 / 483,926,309 coil packets
+  2025 saline: 308,373 / 411,164 / 616,746 bags
+  2026 ors: 1,110,024 / 4,214,120 / 11,717,655 sachets
+  2026 repellent: 124,409,153 / 224,953,228 / 422,116,515 coil packets
+  2026 saline: 215,859 / 287,812 / 431,718 bags
+2026 is a partial year, to the week of 2026-09-20. 2025 was used to choose forecast settings.
+Missing by rule, not zero: ORS for the first 1 week and repellent for the first 4 weeks of 2023, so 2023 totals for these two exclude them.
+Repellent uplift: growth base floored at 10 admissions in 36% of division weeks. 38% of repellent rows are above baseline.
+Forecast rows where the origin week actual stands in for a forecast that does not exist: 216 of 26496, origins up to 2024-12-15.
+Demand uses the division table. National admissions no division carries get no demand, see 02_findings.txt.
+120 division weeks up to 2024 have incomplete reporting and are used as observed.
+Repellent value against the published market (not a check): 2025 base is 274 million packets, Tk 23.3 billion at Tk 85. It is 1.57 times the Tk 14.8 billion published for 2020 only because the rate was built from that figure with 9.5% growth a year, so it confirms nothing about the level. At the outbreak price of Tk 140 it would be Tk 38.3 billion.
+Limitation: repellent hardly reacts to outbreak size, because uplift follows case growth and not case level. Multiplying admissions by 3.075 changes 2025 base repellent demand by +2%.
+Limitation: 30% of base repellent forecast rows have P90 equal to P50, because no uplift is forecast, so they add nothing to safety stock and a protection period made only of them gets none. The simulation has no random variation in baseline repellent sales, which real sales would have.

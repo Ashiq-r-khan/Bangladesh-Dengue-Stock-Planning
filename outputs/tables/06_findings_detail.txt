@@ -1,0 +1,122 @@
+Full run list behind 06_findings.txt. Matched z is chosen with hindsight and is not a setting to use. A verdict of forecasts help refers to one simulated season and does not hold in the missed outbreak case.
+The result is mixed. Test year 2026, base, lead 1, matched stock, verdict by plan decision 18 (forecast_rmse must beat both simple rules).
+  saline: forecasts help (forecast_range stock), forecasts help (forecast_rmse stock)
+  ors: forecasts help (forecast_range stock), forecasts help (forecast_rmse stock)
+  repellent: forecasts do not win (forecast_range stock), forecasts help (forecast_rmse stock) (supporting product)
+Stock, lead times and sales are simulated. 2026 is one season to the week of 2026-09-20, so no significance is claimed.
+saline, 2026, base, lead 1, every rule at z = 1.65 with its own stock:
+  forecast_range: fill rate 99.5%, 8 of 312 stockout weeks, average stock 15,205, closing stock at the last week 66,827, units short 1,414
+  forecast_rmse: fill rate 94.3%, 25 of 312 stockout weeks, average stock 8,565, closing stock at the last week 6,731, units short 16,480
+  repeat_last_week: fill rate 92.4%, 30 of 312 stockout weeks, average stock 8,751, closing stock at the last week 4,881, units short 21,908
+  same_week_last_year: fill rate 78.0%, 44 of 312 stockout weeks, average stock 17,451, closing stock at the last week 832, units short 63,278
+saline at matched stock, reference forecast_range at 15,205:
+  forecast_range: z 1.65, fill rate 99.5%, 8 of 312 stockout weeks, average stock 15,205, closing stock at the last week 66,827, units short 1,414
+  forecast_rmse: z 3.74, fill rate 98.1%, 13 of 312 stockout weeks, average stock 15,205, closing stock at the last week 15,479, units short 5,599
+  repeat_last_week: z 2.95, fill rate 96.7%, 14 of 312 stockout weeks, average stock 15,205, closing stock at the last week 11,977, units short 9,364
+  same_week_last_year: z 1.41, fill rate 75.4%, 49 of 312 stockout weeks, average stock 15,205, closing stock at the last week 349, units short 70,871
+  forecast_rmse against repeat_last_week: fill rate gap +1.31 points, stockout weeks -1, divisions ahead on fill rate 6 against 0, tied 2
+  forecast_rmse against same_week_last_year: fill rate gap +22.68 points, stockout weeks -36, divisions ahead on fill rate 7 against 0, tied 1
+  forecast_range against forecast_rmse: fill rate gap +1.45 points, stockout weeks -5, divisions ahead on fill rate 6 against 2, tied 0, buffer method comparison, read it with the in season lines below
+saline at matched stock, reference forecast_rmse at 8,565:
+  forecast_range: z 0.61, fill rate 97.3%, 24 of 312 stockout weeks, average stock 8,565, closing stock at the last week 23,814, units short 7,645
+  forecast_rmse: z 1.65, fill rate 94.3%, 25 of 312 stockout weeks, average stock 8,565, closing stock at the last week 6,731, units short 16,480
+  repeat_last_week: z 1.60, fill rate 92.1%, 31 of 312 stockout weeks, average stock 8,565, closing stock at the last week 4,623, units short 22,752
+  same_week_last_year: z 0.48, fill rate 61.8%, 73 of 312 stockout weeks, average stock 8,565, closing stock at the last week 0, units short 109,876
+  forecast_rmse against repeat_last_week: fill rate gap +2.18 points, stockout weeks -6, divisions ahead on fill rate 7 against 1, tied 0
+  forecast_rmse against same_week_last_year: fill rate gap +32.45 points, stockout weeks -48, divisions ahead on fill rate 8 against 0, tied 0
+  forecast_range against forecast_rmse: fill rate gap +3.07 points, stockout weeks -1, divisions ahead on fill rate 8 against 0, tied 0, buffer method comparison, read it with the in season lines below
+ors, 2026, base, lead 1, every rule at z = 1.65 with its own stock:
+  forecast_range: fill rate 99.5%, 8 of 312 stockout weeks, average stock 220,895, closing stock at the last week 914,317, units short 19,280
+  forecast_rmse: fill rate 94.8%, 26 of 312 stockout weeks, average stock 127,633, closing stock at the last week 91,118, units short 220,300
+  repeat_last_week: fill rate 92.9%, 31 of 312 stockout weeks, average stock 127,399, closing stock at the last week 46,556, units short 297,835
+  same_week_last_year: fill rate 78.4%, 44 of 312 stockout weeks, average stock 261,954, closing stock at the last week 11,590, units short 908,899
+ors at matched stock, reference forecast_range at 220,895:
+  forecast_range: z 1.65, fill rate 99.5%, 8 of 312 stockout weeks, average stock 220,895, closing stock at the last week 914,317, units short 19,280
+  forecast_rmse: z 3.98, fill rate 98.5%, 11 of 312 stockout weeks, average stock 220,895, closing stock at the last week 224,860, units short 62,212
+  repeat_last_week: z 3.02, fill rate 97.3%, 14 of 312 stockout weeks, average stock 220,895, closing stock at the last week 151,110, units short 115,621
+  same_week_last_year: z 1.35, fill rate 75.0%, 52 of 312 stockout weeks, average stock 220,895, closing stock at the last week 2,491, units short 1,052,219
+  forecast_rmse against repeat_last_week: fill rate gap +1.27 points, stockout weeks -3, divisions ahead on fill rate 6 against 0, tied 2
+  forecast_rmse against same_week_last_year: fill rate gap +23.49 points, stockout weeks -41, divisions ahead on fill rate 7 against 0, tied 1
+  forecast_range against forecast_rmse: fill rate gap +1.02 points, stockout weeks -3, divisions ahead on fill rate 6 against 2, tied 0, buffer method comparison, read it with the in season lines below
+ors at matched stock, reference forecast_rmse at 127,633:
+  forecast_range: z 0.58, fill rate 97.4%, 23 of 312 stockout weeks, average stock 127,633, closing stock at the last week 305,892, units short 110,840
+  forecast_rmse: z 1.65, fill rate 94.8%, 26 of 312 stockout weeks, average stock 127,633, closing stock at the last week 91,118, units short 220,300
+  repeat_last_week: z 1.66, fill rate 93.0%, 31 of 312 stockout weeks, average stock 127,633, closing stock at the last week 46,947, units short 296,708
+  same_week_last_year: z 0.40, fill rate 60.9%, 74 of 312 stockout weeks, average stock 127,633, closing stock at the last week 0, units short 1,648,724
+  forecast_rmse against repeat_last_week: fill rate gap +1.81 points, stockout weeks -5, divisions ahead on fill rate 8 against 0, tied 0
+  forecast_rmse against same_week_last_year: fill rate gap +33.90 points, stockout weeks -48, divisions ahead on fill rate 8 against 0, tied 0
+  forecast_range against forecast_rmse: fill rate gap +2.60 points, stockout weeks -3, divisions ahead on fill rate 6 against 2, tied 0, buffer method comparison, read it with the in season lines below
+repellent, 2026, base, lead 1, every rule at z = 1.65 with its own stock:
+  forecast_range: fill rate 98.4%, 21 of 312 stockout weeks, average stock 2,508,287, closing stock at the last week 4,162,472, units short 3,542,353
+  forecast_rmse: fill rate 97.6%, 34 of 312 stockout weeks, average stock 2,747,438, closing stock at the last week 2,851,150, units short 5,488,875
+  repeat_last_week: fill rate 98.1%, 25 of 312 stockout weeks, average stock 3,887,740, closing stock at the last week 6,070,511, units short 4,255,411
+  same_week_last_year: fill rate 98.0%, 19 of 312 stockout weeks, average stock 4,073,486, closing stock at the last week 3,574,443, units short 4,425,285
+repellent at matched stock, reference forecast_range at 2,508,287:
+  forecast_range: z 1.65, fill rate 98.4%, 21 of 312 stockout weeks, average stock 2,508,287, closing stock at the last week 4,162,472, units short 3,542,353
+  forecast_rmse: z 1.49, fill rate 97.0%, 41 of 312 stockout weeks, average stock 2,508,287, closing stock at the last week 2,560,561, units short 6,657,358
+  repeat_last_week: z 0.88, fill rate 95.4%, 39 of 312 stockout weeks, average stock 2,508,287, closing stock at the last week 4,417,134, units short 10,415,205
+  same_week_last_year: z 0.98, fill rate 95.3%, 50 of 312 stockout weeks, average stock 2,508,287, closing stock at the last week 2,070,572, units short 10,585,483
+  forecast_rmse against repeat_last_week: fill rate gap +1.67 points, stockout weeks +2, divisions ahead on fill rate 7 against 1, tied 0, the two measures disagree
+  forecast_rmse against same_week_last_year: fill rate gap +1.75 points, stockout weeks -9, divisions ahead on fill rate 6 against 2, tied 0
+  forecast_range against forecast_rmse: fill rate gap +1.38 points, stockout weeks -20, divisions ahead on fill rate 6 against 2, tied 0, buffer method comparison, read it with the in season lines below
+repellent at matched stock, reference forecast_rmse at 2,747,438:
+  forecast_range: z 1.79, fill rate 98.6%, 15 of 312 stockout weeks, average stock 2,747,438, closing stock at the last week 4,503,704, units short 3,047,842
+  forecast_rmse: z 1.65, fill rate 97.6%, 34 of 312 stockout weeks, average stock 2,747,438, closing stock at the last week 2,851,150, units short 5,488,875
+  repeat_last_week: z 1.02, fill rate 95.9%, 36 of 312 stockout weeks, average stock 2,747,438, closing stock at the last week 4,720,335, units short 9,153,392
+  same_week_last_year: z 1.09, fill rate 95.9%, 42 of 312 stockout weeks, average stock 2,747,438, closing stock at the last week 2,315,773, units short 9,284,043
+  forecast_rmse against repeat_last_week: fill rate gap +1.63 points, stockout weeks -2, divisions ahead on fill rate 8 against 0, tied 0
+  forecast_rmse against same_week_last_year: fill rate gap +1.69 points, stockout weeks -8, divisions ahead on fill rate 6 against 2, tied 0
+  forecast_range against forecast_rmse: fill rate gap +1.09 points, stockout weeks -19, divisions ahead on fill rate 6 against 2, tied 0, buffer method comparison, read it with the in season lines below
+In season matching, diagnostic added after scoring, decides nothing, saline, lead 1, forecast_range stock: June to September: forecast_rmse minus repeat_last_week +0.31 points, stockout weeks -1; July to September: forecast_rmse minus repeat_last_week +0.18 points, stockout weeks -2; June to September: forecast_rmse minus same_week_last_year +11.35 points, stockout weeks -32; July to September: forecast_rmse minus same_week_last_year +4.19 points, stockout weeks -19; June to September: forecast_range minus forecast_rmse -0.22 points, stockout weeks +6; July to September: forecast_range minus forecast_rmse -0.49 points, stockout weeks +8; June to September: forecast_range minus repeat_last_week +0.09 points, stockout weeks +5; July to September: forecast_range minus repeat_last_week -0.31 points, stockout weeks +6
+In season matching, diagnostic added after scoring, decides nothing, saline, lead 1, forecast_rmse stock: June to September: forecast_rmse minus repeat_last_week +1.19 points, stockout weeks -1; July to September: forecast_rmse minus repeat_last_week +0.40 points, stockout weeks +1; June to September: forecast_rmse minus same_week_last_year +33.54 points, stockout weeks -51; July to September: forecast_rmse minus same_week_last_year +25.98 points, stockout weeks -37; June to September: forecast_range minus forecast_rmse +0.95 points, stockout weeks +11; July to September: forecast_range minus forecast_rmse -0.47 points, stockout weeks +16; June to September: forecast_range minus repeat_last_week +2.13 points, stockout weeks +10; July to September: forecast_range minus repeat_last_week -0.07 points, stockout weeks +17
+Verdict in every run (stress: longer lead time. Sensitivity: opening stock):
+  lead 1, opening weeks 1, saline: forecasts help (forecast_range stock), forecasts help (forecast_rmse stock)
+  lead 1, opening weeks 1, ors: forecasts help (forecast_range stock), forecasts help (forecast_rmse stock)
+  lead 1, opening weeks 1, repellent: forecasts do not win (forecast_range stock), forecasts help (forecast_rmse stock)
+  lead 1, opening weeks 2, saline: forecasts help (forecast_range stock), forecasts help (forecast_rmse stock)
+  lead 1, opening weeks 2, ors: forecasts help (forecast_range stock), forecasts help (forecast_rmse stock)
+  lead 1, opening weeks 2, repellent: forecasts do not win (forecast_range stock), forecasts help (forecast_rmse stock)
+  lead 1, opening weeks 3, saline: forecasts help (forecast_range stock), forecasts help (forecast_rmse stock)
+  lead 1, opening weeks 3, ors: forecasts help (forecast_range stock), forecasts do not win (forecast_rmse stock)
+  lead 1, opening weeks 3, repellent: forecasts do not win (forecast_range stock), forecasts help (forecast_rmse stock)
+  lead 2, opening weeks 1, saline: forecasts help (forecast_range stock), forecasts help (forecast_rmse stock)
+  lead 2, opening weeks 1, ors: forecasts help (forecast_range stock), forecasts help (forecast_rmse stock)
+  lead 2, opening weeks 1, repellent: forecasts help (forecast_range stock), forecasts help (forecast_rmse stock)
+  lead 2, opening weeks 2, saline: forecasts help (forecast_range stock), forecasts help (forecast_rmse stock)
+  lead 2, opening weeks 2, ors: forecasts help (forecast_range stock), forecasts help (forecast_rmse stock)
+  lead 2, opening weeks 2, repellent: forecasts help (forecast_range stock), forecasts help (forecast_rmse stock)
+  lead 2, opening weeks 3, saline: forecasts help (forecast_range stock), forecasts help (forecast_rmse stock)
+  lead 2, opening weeks 3, ors: forecasts help (forecast_range stock), forecasts help (forecast_rmse stock)
+  lead 2, opening weeks 3, repellent: forecasts help (forecast_range stock), forecasts help (forecast_rmse stock)
+Fill rate and stockout weeks point opposite ways in 4 of 108 comparisons, marked in 06_comparisons.csv.
+  forecast_rmse against repeat_last_week, repellent, forecast_range stock, lead 1, opening weeks 1
+  forecast_rmse against repeat_last_week, repellent, forecast_range stock, lead 1, opening weeks 2
+  forecast_rmse against repeat_last_week, ors, forecast_rmse stock, lead 1, opening weeks 3
+  forecast_rmse against repeat_last_week, repellent, forecast_range stock, lead 1, opening weeks 3
+Matches not reachable within 0.5%: 0 of 144.
+Low, base and high at z = 1.65, 2026: of 30 rule comparisons, the direction is the same at all three levels for fill rate in 25, stockout weeks in 28, stock held in 29. Matching is done at base only.
+  differs: forecast_rmse against repeat_last_week, lead 1, ors: stock held
+  differs: forecast_range against repeat_last_week, lead 1, repellent: stockout weeks
+  differs: forecast_range against forecast_rmse, lead 2, repellent: fill rate
+  differs: forecast_range against repeat_last_week, lead 2, repellent: fill rate
+  differs: forecast_range against same_week_last_year, lead 2, repellent: fill rate
+  differs: forecast_rmse against repeat_last_week, lead 2, repellent: fill rate
+  differs: forecast_rmse against same_week_last_year, lead 2, repellent: fill rate, stockout weeks
+Saline levels only rescale demand, forecasts, safety stock and starting stock together, so its fill rates differ by at most 0.00 points between levels. The three levels do not test saline service.
+Missed 2023 sized outbreak (admissions times 2.76, forecasts unchanged, one sided by design), saline, base, lead 1, z = 1.65:
+  forecast_range: fill rate 63.7%, 160 of 312 stockout weeks, average stock 1,355, closing stock at the last week 745, units short 288,066, service level reached 48.7%
+  forecast_rmse: fill rate 56.5%, 104 of 312 stockout weeks, average stock 3,861, closing stock at the last week 0, units short 345,411, service level reached 66.7%
+  repeat_last_week: fill rate 87.0%, 51 of 312 stockout weeks, average stock 8,481, closing stock at the last week 7,037, units short 103,399, service level reached 83.7%
+  same_week_last_year: fill rate 50.0%, 83 of 312 stockout weeks, average stock 12,614, closing stock at the last week 0, units short 397,321, service level reached 73.4%
+Summed safety stock, correlated errors, saline, base, lead 1, z = 1.65:
+  forecast_range: fill rate 99.7%, 5 of 312 stockout weeks, average stock 19,347, closing stock at the last week 93,478, units short 845, service level reached 98.4%
+2025, all weeks, saline, base, lead 1, z = 1.65:
+  forecast_range: fill rate 99.3%, 6 of 416 stockout weeks, average stock 18,862, closing stock at the last week 17,254, units short 2,800, service level reached 98.6%
+  repeat_last_week: fill rate 98.3%, 19 of 416 stockout weeks, average stock 11,837, closing stock at the last week 23,813, units short 6,787, service level reached 95.4%
+  same_week_last_year: fill rate 99.6%, 7 of 416 stockout weeks, average stock 76,420, closing stock at the last week 21,707, units short 1,467, service level reached 98.3%
+2025, without the weeks reached by incomplete 2024 weeks (direct effect only), saline, base, lead 1, z = 1.65:
+  forecast_range: fill rate 100.0%, 1 of 360 stockout weeks, average stock 18,375, closing stock at the last week 17,254, units short 41, service level reached 99.7%
+  repeat_last_week: fill rate 98.6%, 16 of 360 stockout weeks, average stock 12,095, closing stock at the last week 23,813, units short 5,304, service level reached 95.6%
+  same_week_last_year: fill rate 99.6%, 7 of 360 stockout weeks, average stock 74,239, closing stock at the last week 21,707, units short 1,467, service level reached 98.1%
+Service level reached with the independent safety stock, forecast_range, 2026, saline, base, lead 1: 97.4%.
+No delivery can arrive in the first L weeks, so what is supplied then is the same for every rule. Cost is in the CSVs as a supporting measure and does not decide which rule is better.
